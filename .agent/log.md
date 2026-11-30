@@ -13,7 +13,7 @@
 8. 'Verify it yourself' page: how a reader can confirm no audio leaves the Mac (network monitor steps, spctl notarization check, permissions list). Reason: we are closed source, and both LLM self-explanations (owner, 2026-11-30) rank technical verifiability and independent corroboration highly. Use only facts the owner confirms.
 9. Structure audit of the 20+ posts: direct answer paragraph at the top, comparison table, H2/H3 per question, visible 'Last updated' date matching dateModified in JSON-LD. Report which posts lack each.
 10. Independent corroboration (owner submits): AlternativeTo, directories, genuine Reddit/GitHub discussion. Prepare, never post.
-11. PRIORITY (owner live audits, 2026-11-30): title the new list page like the cited ones: 'Best free no-bot meeting recorders for Mac (2026)'. Open with one literal sentence ('Free Mac meeting recorder. No bot joins the call. Transcription stays on your Mac.'), state free-tier limits plainly (caps, OS, languages), and add the year to titles of comparison posts. Owner must confirm there are no usage caps.
+11. PRIORITY (owner live audits, 2026-11-30): title the new list page like the cited ones: 'Best free no-bot meeting recorders for Mac (2026)'. Open with one literal sentence ('Free Mac meeting recorder. No bot joins the call. Transcription stays on your Mac.'), state free-tier limits plainly (caps, OS, languages), and add the year to titles of comparison posts. Owner confirmed on 2026-11-30: no limits on recordings, minutes or meetings, so the page may say 'no caps'.
 
 ## 2026-11-25 (first run, no earlier log)
 Observed (facts):
