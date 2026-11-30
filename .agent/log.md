@@ -14,6 +14,8 @@
 9. Structure audit of the 20+ posts: direct answer paragraph at the top, comparison table, H2/H3 per question, visible 'Last updated' date matching dateModified in JSON-LD. Report which posts lack each.
 10. Independent corroboration (owner submits): AlternativeTo, directories, genuine Reddit/GitHub discussion. Prepare, never post.
 11. PRIORITY (owner live audits, 2026-11-30): title the new list page like the cited ones: 'Best free no-bot meeting recorders for Mac (2026)'. Open with one literal sentence ('Free Mac meeting recorder. No bot joins the call. Transcription stays on your Mac.'), state free-tier limits plainly (caps, OS, languages), and add the year to titles of comparison posts. Owner confirmed on 2026-11-30: no limits on recordings, minutes or meetings, so the page may say 'no caps'.
+12. 'Verify it yourself' page (task 8) now has owner facts, see the 2026-11-30 network entry. Claim to use: 'Audio never leaves your Mac, and with local summaries your transcripts do not either.' Never write 'no network calls'.
+13. Audit all posts and translated pages for overclaims ('no server', 'nothing leaves your device', 'no cloud calls at all', 'offline'); fix to the accurate wording. Owner code reading, not live traffic capture.
 
 ## 2026-11-25 (first run, no earlier log)
 Observed (facts):
@@ -85,3 +87,15 @@ Observed (facts, owner pasted 2026-11-30; each model reported its own queries an
 - Pattern: the cited list pages carry '2026' in the title (meetily, echo99, getweeve, reline, metawhisp). None of our 21 post titles contains 'best', 'free no bot' or a year (repo check, 2026-11-30). Titles are long (see earlier length check).
 - Gemini rejected pages for stated free-tier caps and platform limits, so free-plan terms act as a filter.
 Inference (not proven): year-in-title, a literal 'free, no bot, Mac' sentence and explicit limits make a page easier to select. Single runs vary, so repeat each query 3 times on different days before drawing firm conclusions.
+
+## 2026-11-30 network behavior (owner read the code; no live traffic capture) and homepage change
+Observed/owner facts:
+- Update check (Sparkle, GitHub) on a timer, so possibly during a meeting; no meeting data.
+- Daily anonymous ping, on by default, at launch, at most once a day: random install ID and app version.
+- First-time model download if not on disk. Parakeet skips download once files exist.
+- Model file checks with Hugging Face when Whisper or the local summary model loads and the Mac is online (confident for the summary model, inferred for Whisper). No transcript sent.
+- Cloud summaries can use Gemini, Claude, ChatGPT or Perplexity; with a cloud provider the transcript text also goes out for daily reports and weekly reviews. Local mode sends none.
+- Opt-in or user-triggered: AI Tools (browser), Team sign-in, a connected AI app.
+- Accurate claim: audio never leaves the Mac; with local summaries transcripts do not either. 'No network calls' is wrong.
+Did (owner approved, 2026-11-30): homepage title now 'Free No-Bot Meeting Recorder for Mac (No Limits) | Routine Meeting'; plain sentence above the intro; README same sentence; removed 'no server' and 'no cloud calls at all' claims from the homepage and JSON-LD; privacy page now lists model file checks, all four cloud providers and the connected AI app; sitemap lastmod for home and privacy set to 2026-11-30.
+Not done: repo description (API write blocked by proxy; current text is already literal); translated homepages and READMEs not changed; app change to load cached models offline is the owner's call (recommended).

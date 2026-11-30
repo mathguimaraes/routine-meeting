@@ -11,7 +11,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-Last updated: November 16, 2026
+Last updated: November 30, 2026
 
 Routine Meeting is a Mac app that records and transcribes your meetings on
 your own computer. This page explains what stays on your Mac, what the app
@@ -61,8 +61,10 @@ recording permission is used only to hear the other participants' audio.
 | Anonymous usage ping | Once a day, on by default | A random ID created on your Mac and the app version. No meeting content, name or email. As with any web request, the server can see your IP address. |
 | Update check | Periodically | A request to GitHub for the update file. The app does not send your data. |
 | Model downloads | When you choose or first use a transcription model (Whisper or Parakeet) | A download of the model files from the model host. |
-| Cloud AI provider (optional) | Only if you turn it on | The transcript text is sent to the provider you choose (for example Google Gemini) using your own API key. Their privacy policy applies to that text. Audio is never sent. |
+| Model file checks | When a Whisper or local summary model loads and your Mac is online | The software the app uses can ask the model host (Hugging Face) which files exist. No audio or transcript is sent. |
+| Cloud AI provider (optional) | Only if you turn it on | The transcript text is sent to the provider you choose (Gemini, Claude, ChatGPT or Perplexity) using your own API key. This also applies to daily reports and weekly reviews. Their privacy policy applies to that text. Audio is never sent. |
 | AI Tools on a meeting (optional) | Only when you click one | A prompt that includes the transcript is copied, and the AI assistant you chose is opened in your browser. The text goes to that assistant, and its privacy policy applies. |
+| Connected AI app (optional) | Only if you connect one | The AI app reads your meetings on your Mac. What that app then sends to its own cloud is covered by its own privacy policy. |
 | Team sign-in (optional) | Only if you click "Sign in with Google" in Settings | Your Google sign-in with the sign-in service used for the Team feature. This feature is not finished. |
 
 If you use a local model for summaries, no transcript text leaves your Mac. Dictation and its optional AI polish also run on your Mac.

@@ -6,6 +6,8 @@
 
 **Meetings happen. Notes shouldn't require you to take them.**
 
+Free Mac meeting recorder. No bot joins the call. Your audio stays on your Mac. No limits on recordings, minutes or meetings.
+
 [Website](https://mathguimaraes.github.io/routine-meeting/) · [Download for macOS](https://github.com/mathguimaraes/routine-meeting/releases/latest) · Apple Silicon · macOS 14.2+
 
 [![en](https://img.shields.io/badge/lang-en-red.svg)](README.md)
