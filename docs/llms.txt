@@ -1,0 +1,25 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Routine Meeting
+
+> Routine Meeting is a free macOS menu-bar meeting recorder. It records without a meeting bot, transcribes on-device, and is in public beta. Apple Silicon, macOS 14.2+. Closed source; signed and notarized. Download: https://github.com/mathguimaraes/routine-meeting/releases/latest
+
+## Main pages
+- [Home](https://mathguimaraes.github.io/routine-meeting/): what the app does and how to install it
+- [Methodology](https://mathguimaraes.github.io/routine-meeting/methodology/): how recording and transcription work
+- [Privacy](https://mathguimaraes.github.io/routine-meeting/privacy/): what stays on the Mac
+- [Glossary](https://mathguimaraes.github.io/routine-meeting/glossary/): terms used in on-device meeting transcription
+- [Release notes](https://mathguimaraes.github.io/routine-meeting/updates/): version history
+
+## Comparisons and guides
+- [Granola alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/granola-alternative-mac/)
+- [Otter alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/otter-alternative-mac/)
+- [MacWhisper alternative for meetings](https://mathguimaraes.github.io/routine-meeting/blog/macwhisper-alternative-for-meetings/)
+- [Talat alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/talat-alternative-mac/)
+- [Meetily alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/meetily-alternative-mac/)
+- [Meeting bot vs no bot vs on-device](https://mathguimaraes.github.io/routine-meeting/blog/meeting-bot-vs-no-bot-vs-on-device/)
+- [Private meeting transcription on Mac](https://mathguimaraes.github.io/routine-meeting/blog/private-meeting-transcription-mac/)
+- [Transcribe Zoom meetings on Mac without a bot](https://mathguimaraes.github.io/routine-meeting/blog/transcribe-zoom-meetings-mac-without-bot/)
+- [Voice Memos vs a meeting recorder](https://mathguimaraes.github.io/routine-meeting/blog/voice-memos-transcription-vs-meeting-recorder-mac/)

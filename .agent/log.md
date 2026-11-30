@@ -43,3 +43,13 @@ Did: new post docs/_posts/2026-11-27-voice-memos-transcription-vs-meeting-record
 Why: covers a "does Mac already transcribe?" query class with a primary source. Inference: small, low-risk; effect on citation unknown.
 Next: retry Fireflies/Fathom/tl;dv pages via web-fetch; Krisp page; find live threads (needs a search tool that returns Reddit content).
 Decisions needed from owner (open, unchanged): GSC indexing report (task 1); submit the kit in .agent/submissions.md (task 3); custom domain (task 5).
+
+## 2026-11-30 (Monday, includes weekly review)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; latest release v1.13.0 (2026-11-16); last push 2026-11-27 (GitHub API, 2026-11-30). README still says macOS 14.2+.
+- Live site fetch from sandbox: curl 000 (4th run); site health UNVERIFIED. No Google access; indexing unknown.
+- Fathom, Fireflies, tl;dv and Krisp pages: all failed in web-fetch (PROVENANCE_REQUIRED, permission timeout) for the 2nd run. No vendor facts obtained; task 4 vendor pages remain blocked.
+Did: added docs/llms.txt (permalink /llms.txt under the project path; summary and link list built only from README and existing pages). Why: cheap, machine-readable entity summary for AI crawlers. Inference: no evidence any AI engine reads llms.txt; effect likely small. Not added to sitemap.
+Next: task 4 only if owner pastes vendor text; otherwise find live threads (task 2) and internal-link audit.
+Weekly review: Goals vs results — (1) AI/Google citation: Routine Meeting absent from WebSearch results on 2026-11-25 and 2026-11-27 (not Google; unverified). (2) Indexing: unknown, GSC needed. (3) Referring domains: none known; submission kit ready, unsubmitted. Worked: 11 comparison/guide posts, schema, kit. Didn't: any measurement. Top 3 for week: (a) get owner to submit kit/GSC report, (b) internal-link audit and README/site fact check, (c) vendor comparison page if text supplied.
+Decisions needed from owner (open, unchanged): GSC indexing report (task 1); submit kit (task 3); custom domain (task 5). New blocker: WebFetch permission for vendor pages is unanswered.
