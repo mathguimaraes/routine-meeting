@@ -9,6 +9,7 @@
 4. Add comparison pages not yet covered (Fireflies/Fathom/tl;dv bot-free alternative, Krisp, Apple Notes/Voice Memos transcription).
 5. Hosting limit: site is a GitHub project page, so robots.txt at domain root is not controllable; consider custom domain (owner decision).
 6. Product fact conflict: run prompt says macOS 13+, repo/site/README say 14.2+ (commit 496b5a7, 2026-11-16). Site left at 14.2+.
+7. PRIORITY (owner research 2026-11-30): write a comparison/list page that answers 'best free no bot meeting recorder for Mac' directly, and test a more descriptive homepage title/H1 ('Free no-bot meeting recorder for Mac'). See 2026-11-30 owner research entry.
 
 ## 2026-11-25 (first run, no earlier log)
 Observed (facts):
@@ -53,3 +54,14 @@ Did: added docs/llms.txt (permalink /llms.txt under the project path; summary an
 Next: task 4 only if owner pastes vendor text; otherwise find live threads (task 2) and internal-link audit.
 Weekly review: Goals vs results — (1) AI/Google citation: Routine Meeting absent from WebSearch results on 2026-11-25 and 2026-11-27 (not Google; unverified). (2) Indexing: unknown, GSC needed. (3) Referring domains: none known; submission kit ready, unsubmitted. Worked: 11 comparison/guide posts, schema, kit. Didn't: any measurement. Top 3 for week: (a) get owner to submit kit/GSC report, (b) internal-link audit and README/site fact check, (c) vendor comparison page if text supplied.
 Decisions needed from owner (open, unchanged): GSC indexing report (task 1); submit kit (task 3); custom domain (task 5). New blocker: WebFetch permission for vendor pages is unanswered.
+
+## 2026-11-30 owner research (added by owner's assistant, not a daily run)
+Observed (facts; one query, one pass, supplied by owner on 2026-11-30):
+Query: "best free no bot meeting recording app for mac".
+- Gemini cited 6 distinct pages: meetily.ai (vendor home), getweeve.io/blog/best-free-meeting-recorder-apps (cited twice), echo99.app/best-bot-free-meeting-recorders-mac (vendor's own list page), owll.ai/blog/ai-meeting-recorder-free (vendor blog), reline.so/blog/best-ai-notetaker-for-mac-2026 (vendor blog), mumr.app/ai-note-taker-without-bot (vendor landing page).
+- ChatGPT cited 3 pages, all vendor homepages: mumr.app, nootle.ai, openparrot.app.
+- Routine Meeting was cited by neither.
+- Pattern: every cited page is vendor-owned. Gemini favoured list/comparison pages whose titles match the query words (best, free, no bot, Mac); ChatGPT favoured product homepages. echo99 and mumr appeared in earlier research too (2026-10-27).
+Our current state (GitHub, 2026-11-30): homepage title is "Routine Meeting: Automatic On-Device Meeting Recorder for Mac"; meta description says "Free Mac app ... No bot, no account"; H1 is a slogan ("Meetings happen. Notes shouldn't require you to take them."); no post titled around "best free" or "no bot".
+Inference (not proven): pages that put the query words in title and H1 are easier for the engines to match; we have neither a list page nor a descriptive homepage headline for this query.
+Next: (a) draft the list page with primary-source facts only, our product listed honestly alongside others, with a methodology note; (b) propose the homepage title/H1 change to the owner as a test (homepage change = report to owner); (c) recheck the same query in both engines after indexing.
