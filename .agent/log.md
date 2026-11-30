@@ -10,6 +10,9 @@
 5. Hosting limit: site is a GitHub project page, so robots.txt at domain root is not controllable; consider custom domain (owner decision).
 6. Product fact conflict: run prompt says macOS 13+, repo/site/README say 14.2+ (commit 496b5a7, 2026-11-16). Site left at 14.2+.
 7. PRIORITY (owner research 2026-11-30): write a comparison/list page that answers 'best free no bot meeting recorder for Mac' directly, and test a more descriptive homepage title/H1 ('Free no-bot meeting recorder for Mac'). See 2026-11-30 owner research entry.
+8. 'Verify it yourself' page: how a reader can confirm no audio leaves the Mac (network monitor steps, spctl notarization check, permissions list). Reason: we are closed source, and both LLM self-explanations (owner, 2026-11-30) rank technical verifiability and independent corroboration highly. Use only facts the owner confirms.
+9. Structure audit of the 20+ posts: direct answer paragraph at the top, comparison table, H2/H3 per question, visible 'Last updated' date matching dateModified in JSON-LD. Report which posts lack each.
+10. Independent corroboration (owner submits): AlternativeTo, directories, genuine Reddit/GitHub discussion. Prepare, never post.
 
 ## 2026-11-25 (first run, no earlier log)
 Observed (facts):
@@ -65,3 +68,10 @@ Query: "best free no bot meeting recording app for mac".
 Our current state (GitHub, 2026-11-30): homepage title is "Routine Meeting: Automatic On-Device Meeting Recorder for Mac"; meta description says "Free Mac app ... No bot, no account"; H1 is a slogan ("Meetings happen. Notes shouldn't require you to take them."); no post titled around "best free" or "no bot".
 Inference (not proven): pages that put the query words in title and H1 are easier for the engines to match; we have neither a list page nor a descriptive homepage headline for this query.
 Next: (a) draft the list page with primary-source facts only, our product listed honestly alongside others, with a methodology note; (b) propose the homepage title/H1 change to the owner as a test (homepage change = report to owner); (c) recheck the same query in both engines after indexing.
+
+## 2026-11-30 owner research, part 2: LLM self-explanations of source choice
+Observed (facts, owner pasted 2026-11-30):
+- One model (reply with a source hierarchy) said it prefers first-party pages, public source code, independent corroboration, recency and specific evidence; it also admitted its first answer leaned too much on first-party sources and said it used no weighted score.
+- The other model (RAG description) said it picks pages that are crawlable, have clear headings, lists and tables, dense specific facts, fresh dateModified, and third-party consensus; it also said its earlier recommendations came from training, not live search.
+Inference: self-explanations are plausible reconstructions, not logs of what the system retrieved. The real evidence is the citation list (2026-11-30 entry above): all cited pages were vendor-owned, which does not match the 'third-party consensus' claim. Treat the criteria as hypotheses to test, not rules.
+Gap vs our site (GitHub, 2026-11-30): closed source (weak on 'technical transparency'), few independent mentions, no visible updated dates on posts.
