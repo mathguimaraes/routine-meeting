@@ -13,6 +13,7 @@
 8. 'Verify it yourself' page: how a reader can confirm no audio leaves the Mac (network monitor steps, spctl notarization check, permissions list). Reason: we are closed source, and both LLM self-explanations (owner, 2026-11-30) rank technical verifiability and independent corroboration highly. Use only facts the owner confirms.
 9. Structure audit of the 20+ posts: direct answer paragraph at the top, comparison table, H2/H3 per question, visible 'Last updated' date matching dateModified in JSON-LD. Report which posts lack each.
 10. Independent corroboration (owner submits): AlternativeTo, directories, genuine Reddit/GitHub discussion. Prepare, never post.
+11. PRIORITY (owner live audits, 2026-11-30): title the new list page like the cited ones: 'Best free no-bot meeting recorders for Mac (2026)'. Open with one literal sentence ('Free Mac meeting recorder. No bot joins the call. Transcription stays on your Mac.'), state free-tier limits plainly (caps, OS, languages), and add the year to titles of comparison posts. Owner must confirm there are no usage caps.
 
 ## 2026-11-25 (first run, no earlier log)
 Observed (facts):
@@ -75,3 +76,12 @@ Observed (facts, owner pasted 2026-11-30):
 - The other model (RAG description) said it picks pages that are crawlable, have clear headings, lists and tables, dense specific facts, fresh dateModified, and third-party consensus; it also said its earlier recommendations came from training, not live search.
 Inference: self-explanations are plausible reconstructions, not logs of what the system retrieved. The real evidence is the citation list (2026-11-30 entry above): all cited pages were vendor-owned, which does not match the 'third-party consensus' claim. Treat the criteria as hypotheses to test, not rules.
 Gap vs our site (GitHub, 2026-11-30): closed source (weak on 'technical transparency'), few independent mentions, no visible updated dates on posts.
+
+## 2026-11-30 owner research, part 3: live search audits (Gemini and ChatGPT, same query)
+Observed (facts, owner pasted 2026-11-30; each model reported its own queries and passages):
+- Gemini ran 3 queries ('best free no bot meeting recording app mac', 'macOS audio recorder transcription app local open source', 'best meeting recorder mac no bot free tier'). Cited: meetily.ai/blog/best-free-meeting-recorder-2026 (vendor list page), echo99.app/best-bot-free-meeting-recorders-mac (vendor list page), github.com/r3dbars/transcripted. Skipped getweeve (free plan capped at 10 recordings), meetlens.ai (free plan capped at 180 min/month, only Zoom/Teams on desktop), metawhisp (dictation focus, intent mismatch).
+- ChatGPT ran 3 queries (added '2026' and 'audio video alternatives'). Opened and cited 6 pages, all vendor homepages or GitHub: mumr.app, github.com/gsamat/amanu, nootle.ai, hynote.ai/mac, sanka.com/flow/recorder, getnarada.app. Quoted passages were single hero or FAQ sentences, for example 'No bot joins the call.'
+- Overlap between the two engines' cited products: none. ChatGPT's shortlist also differed from its own fresh search earlier the same day (Biscotti, Yogurt, Vauta absent; HyNote, Narada new). Routine Meeting appeared in none of them.
+- Pattern: the cited list pages carry '2026' in the title (meetily, echo99, getweeve, reline, metawhisp). None of our 21 post titles contains 'best', 'free no bot' or a year (repo check, 2026-11-30). Titles are long (see earlier length check).
+- Gemini rejected pages for stated free-tier caps and platform limits, so free-plan terms act as a filter.
+Inference (not proven): year-in-title, a literal 'free, no bot, Mac' sentence and explicit limits make a page easier to select. Single runs vary, so repeat each query 3 times on different days before drawing firm conclusions.
