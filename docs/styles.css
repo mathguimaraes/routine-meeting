@@ -694,3 +694,5 @@ footer {
 }
 
 .version-list{list-style:none;padding:0;margin:12px 0 0}.version-list li{padding:12px 0;border-top:1px solid rgba(128,128,128,.25);line-height:1.5}.version-history{margin-top:40px}
+
+.specs-table{width:100%;border-collapse:collapse;margin-top:16px;text-align:left}.specs-table th,.specs-table td{padding:10px 12px;border-bottom:1px solid var(--border,rgba(128,128,128,.25));vertical-align:top}.specs-table th{width:30%;font-weight:600;white-space:nowrap}@media(max-width:640px){.specs-table th{white-space:normal;width:34%}}

@@ -10,10 +10,12 @@ permalink: /llms.txt
 - [Home](https://mathguimaraes.github.io/routine-meeting/): what the app does and how to install it
 - [Methodology](https://mathguimaraes.github.io/routine-meeting/methodology/): how recording and transcription work
 - [Privacy](https://mathguimaraes.github.io/routine-meeting/privacy/): what stays on the Mac
+- [Verify it yourself](https://mathguimaraes.github.io/routine-meeting/verify/): check notarization and network behavior on your own Mac
 - [Glossary](https://mathguimaraes.github.io/routine-meeting/glossary/): terms used in on-device meeting transcription
 - [Release notes](https://mathguimaraes.github.io/routine-meeting/updates/): version history
 
 ## Comparisons and guides
+- [Best free no-bot meeting recorders for Mac (2026)](https://mathguimaraes.github.io/routine-meeting/blog/best-free-no-bot-meeting-recorders-mac-2026/)
 - [Granola alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/granola-alternative-mac/)
 - [Otter alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/otter-alternative-mac/)
 - [MacWhisper alternative for meetings](https://mathguimaraes.github.io/routine-meeting/blog/macwhisper-alternative-for-meetings/)

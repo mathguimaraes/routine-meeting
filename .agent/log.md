@@ -105,3 +105,10 @@ Observed/owner facts:
 - Accurate claim: audio never leaves the Mac; with local summaries transcripts do not either. 'No network calls' is wrong.
 Did (owner approved, 2026-11-30): homepage title now 'Free No-Bot Meeting Recorder for Mac (No Limits) | Routine Meeting'; plain sentence above the intro; README same sentence; removed 'no server' and 'no cloud calls at all' claims from the homepage and JSON-LD; privacy page now lists model file checks, all four cloud providers and the connected AI app; sitemap lastmod for home and privacy set to 2026-11-30.
 Not done: repo description (API write blocked by proxy; current text is already literal); translated homepages and READMEs not changed; app change to load cached models offline is the owner's call (recommended).
+
+## 2026-11-30 tasks 11, 12, 14, 17 done by the owner's assistant (owner asked)
+Did: new post 'Best free no-bot meeting recorders for Mac (2026)' (docs/_posts/2026-11-30-...); new page /verify/; homepage Specs and limits section and footer link; README specs table, FAQ and corrected 'nothing leaves your device' and 'no cloud calls' wording; llms.txt and sitemap updated.
+Competitor facts come only from each project's own page, read 2026-11-30 (mumr.app, nootle.ai, github.com/gsamat/amanu, getnarada.app, github.com/r3dbars/transcripted, echo99.app list page). Amanu price, Narada and echo99 source license were not stated on the pages read, so the post says so. Nothing was installed or tested.
+Not verified: live render of the new pages (no local Jekyll build available); Search Console indexing.
+Open for owner: repo topics via the About editor (no-bot, meeting-transcription, local-first, parakeet); task 1 Search Console resubmit; ask list authors (Weeve, Reline, echo99, Meetily) to include us (owner approval).
+Next run: re-read the live pages, fix any render or front matter problem, then tasks 13 (overclaim audit of older posts and translations), 15, 16.

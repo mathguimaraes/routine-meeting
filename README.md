@@ -56,9 +56,9 @@ You bring your own [Gemini API key](https://aistudio.google.com/apikey) for the 
 
 Most meeting assistants, whether they use a visible bot (Fireflies, Otter) or "botless" capture (Fellow, Fathom), still send your recording and transcript to their servers for processing. Routine Meeting takes a different approach: everything happens on your Mac.
 
-- **Nothing leaves your device.** Recording and transcription run entirely on-device. This is true even compared to tools that market themselves as "botless," since botless just means no visible participant joins the call, not that your data stays local. Unless you explicitly enable cloud AI summaries, Routine Meeting never uploads anything.
+- **Your audio never leaves your Mac.** Recording and transcription run on-device. This is true even compared to tools that market themselves as "botless," since botless just means no visible participant joins the call, not that your data stays local. With local summaries your transcripts stay on your Mac too; if you turn on a cloud AI provider, only the transcript text goes to it.
 - **Works across every app, automatically.** Routine Meeting detects meetings by listening for the mic + system-audio pattern of a real conversation, not by joining as a participant or hooking into a specific app's API. That means Google Meet, Zoom, Teams, Webex, Slack huddles, Discord, FaceTime, or a phone call relayed through your Mac all work the same way, with zero per-app setup.
-- **Bring your own key, or skip the cloud entirely.** AI summaries use your own Gemini API key (the free tier covers personal use), or you can run a fully local model with no key and no cloud calls at all.
+- **Bring your own key, or skip the cloud entirely.** AI summaries use your own Gemini API key (the free tier covers personal use), or you can run a local model with no key so transcripts stay on your Mac. The app does make a few small network calls (update check, one anonymous ping a day, model file checks); see the [privacy page](https://mathguimaraes.github.io/routine-meeting/privacy/).
 - **No account, no subscription.** Routine Meeting is free and doesn't ask you to sign up for anything.
 
 ### What we don't have (yet)
@@ -83,6 +83,31 @@ Written comparisons with dated sources. I build Routine Meeting, so each page sa
 - [Meetily alternatives for Mac](https://mathguimaraes.github.io/routine-meeting/blog/meetily-alternative-mac/)
 - [Meeting transcription without a bot: bot, botless and on-device](https://mathguimaraes.github.io/routine-meeting/blog/meeting-bot-vs-no-bot-vs-on-device/)
 
+## Specs and limits
+
+| | |
+|---|---|
+| **Price** | Free. No account. No limits on recordings, minutes or meetings. |
+| **Works on** | macOS 14.2 or later, Apple Silicon |
+| **Recording** | Microphone and system audio as separate tracks, in any app. No bot joins the call. |
+| **Transcription** | On your Mac with Parakeet v3 (about 0.6 GB, downloaded on first use); Whisper optional. Parakeet can drift between languages in calls that mix Spanish, Portuguese and English. |
+| **Speaker labels** | You versus everyone else. Not individual names. |
+| **Summaries** | A local model, or your own API key for Gemini, Claude, ChatGPT or Perplexity |
+| **Source code** | Closed, by the author's choice. Signed and notarized by Apple. |
+| **Not included** | Team sharing, integrations, compliance certificates, Windows or mobile |
+
+## FAQ
+
+**Is it free?** Yes, with no limits on recordings, minutes or meetings and no account.
+
+**Does it use a meeting bot?** No. It records your microphone and the Mac's system audio. No participant joins the call.
+
+**Is it open source?** No. The source is closed by the author's choice. The app is signed and notarized, and you can [check its network behavior yourself](https://mathguimaraes.github.io/routine-meeting/verify/).
+
+**Does it work with Zoom, Google Meet and Teams?** Yes, and with any other app that plays call audio on your Mac.
+
+**Does audio leave my Mac?** No. Transcripts also stay on your Mac unless you turn on a cloud AI provider.
+
 ## Install
 
 1. Download the latest `RoutineMeeting.dmg` from [Releases](https://github.com/mathguimaraes/routine-meeting/releases/latest).
@@ -96,7 +121,7 @@ Routine Meeting checks for updates automatically (via [Sparkle](https://sparkle-
 
 ## Privacy
 
-Audio and transcripts stay on your Mac. Nothing is sent anywhere unless you turn on a cloud AI provider — and even then, only the transcript text goes out, never raw audio.
+Audio never leaves your Mac. Transcripts stay on your Mac too unless you turn on a cloud AI provider, and then only the transcript text goes out. A few small network calls remain (update check, one anonymous daily ping you can turn off, model file checks); the full list is on the [privacy page](https://mathguimaraes.github.io/routine-meeting/privacy/), and you can [check it yourself](https://mathguimaraes.github.io/routine-meeting/verify/).
 
 The app also sends one anonymous ping per day (a random ID with no meeting content, name, or email) so I can see rough usage. It's on by default; turn it off anytime in Settings → Privacy with no other change in behavior.
 
