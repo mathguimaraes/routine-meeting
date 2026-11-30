@@ -118,3 +118,10 @@ Did: repo topics added: no-bot, meeting-transcription, local-first, parakeet (no
 Verified live (2026-11-30): homepage title and Specs section, /verify/, and the list post all render.
 Next run: tasks 13, 15, 16; re-check Pages builds; do not repeat decisions already open (Search Console resubmit, list-author outreach).
 
+## 2026-11-30 task 1 (owner approved; done by the owner's assistant in the owner's Chrome, Search Console account /u/1)
+Observed (Search Console, 2026-11-30): sitemap '/sitemap.xml' was listed as 'Couldn't fetch' with 0 pages since 2026-10-23. The file at https://mathguimaraes.github.io/routine-meeting/sitemap.xml is valid (36 URLs, application/xml, read in Chrome).
+Did: resubmitted sitemap.xml under the property (submit confirmed; status still showed 'Couldn't fetch' right after submitting, so recheck on 2026-12-01). Requested indexing, each confirmed with 'Indexing requested': best-free-no-bot list post, /verify/, meetily-alternative-mac, talat-alternative-mac, /glossary/. Inspection of each showed 'URL is unknown to Google' before the request.
+Not requested (rely on the sitemap): slack-facetime-discord post, methodology, updates, voice-memos post. Manual requests are limited to about 10 a day.
+Inference: the old 'Couldn't fetch' may come from a path mistake at first submission; unproven.
+Next: owner or run rechecks sitemap status and URL inspection for these pages on 2026-12-01 and 2026-12-03 (needs the owner's Chrome).
+
