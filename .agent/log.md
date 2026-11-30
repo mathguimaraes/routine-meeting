@@ -112,3 +112,9 @@ Competitor facts come only from each project's own page, read 2026-11-30 (mumr.a
 Not verified: live render of the new pages (no local Jekyll build available); Search Console indexing.
 Open for owner: repo topics via the About editor (no-bot, meeting-transcription, local-first, parakeet); task 1 Search Console resubmit; ask list authors (Weeve, Reline, echo99, Meetily) to include us (owner approval).
 Next run: re-read the live pages, fix any render or front matter problem, then tasks 13 (overclaim audit of older posts and translations), 15, 16.
+
+## 2026-11-30 task 17 finished (owner signed in; assistant used the GitHub About editor)
+Did: repo topics added: no-bot, meeting-transcription, local-first, parakeet (now 12 topics). Repo description now: 'Free Mac meeting recorder. No bot joins the call. Your audio stays on your Mac. Auto-detects calls in any app and transcribes on-device.' Verified on the repo page after saving.
+Verified live (2026-11-30): homepage title and Specs section, /verify/, and the list post all render.
+Next run: tasks 13, 15, 16; re-check Pages builds; do not repeat decisions already open (Search Console resubmit, list-author outreach).
+
