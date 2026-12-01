@@ -1,9 +1,25 @@
 ---
 title: "Private meeting transcription on Mac: where your audio actually goes (and 9 apps compared)"
+seo_title: "Private meeting transcription on Mac: 9 apps compared"
 categories: [blog]
 description: "Which Mac meeting transcribers keep audio on your device, which send text or audio to the cloud, and what each one costs. Compared with dated sources."
 date: 2026-10-06
 last_modified_at: 2026-10-08
+faq:
+  - q: "Is it legal to record a meeting on my Mac?"
+    a: "It depends on where you and the other participants are. Many jurisdictions require notice or consent from everyone. Ask first."
+  - q: "Does a no-bot app mean nothing leaves my Mac?"
+    a: "No. Bot-free only describes how the audio is captured. Check where transcription and summaries run."
+  - q: "Can these apps work offline?"
+    a: "Apps that transcribe on your device can transcribe without internet. Summaries need a local model to be fully offline."
+  - q: "Do I need a powerful Mac?"
+    a: "Apple Silicon is the common requirement. Local summary models are the heavy part, so more RAM helps."
+  - q: "Is Apple Notes good enough?"
+    a: "For an occasional recording, possibly. Per Apple's page it records through the Mac's audio input, so it may not capture the other side of a call, and it does not say where transcription runs."
+  - q: "Is local transcription HIPAA compliant?"
+    a: "Not automatically. Local processing keeps audio off vendor servers, but compliance depends on your organization's rules, your device security and any agreements you need. Ask your compliance contact."
+  - q: "Is Routine Meeting free?"
+    a: "Yes, with no account."
 ---
 
 **Short answer:** for private meeting transcription on a Mac, pick an app that records and transcribes on your device, with no bot in the call and no account. MacWhisper, MacParakeet, Biscotti, Meetily, Whisper Notes, Hapi and Routine Meeting all do that, and Apple Notes can record and transcribe for free if you only need it now and then. Cloud-first tools such as Granola send your meeting audio to third-party transcription providers, even though they do not keep the recording. The real differences between the on-device apps are price, how much setup you need, whether the AI summary stays local, and how mature each app is.

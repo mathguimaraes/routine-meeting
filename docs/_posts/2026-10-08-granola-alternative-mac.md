@@ -4,6 +4,17 @@ seo_title: "Granola alternative for Mac: 7 free, local options"
 categories: [blog]
 description: "Granola is bot-free and polished, but it sends audio to third-party providers and limits free history. Seven alternatives for Mac compared on where audio goes, price and what you give up, with dated sources."
 date: 2026-10-08
+faq:
+  - q: "Is there a free alternative to Granola?"
+    a: "Yes. Routine Meeting, Muesli, Meetily and Biscotti are free on a Mac, and Fathom has a free hosted plan."
+  - q: "Does Granola only work on Mac?"
+    a: "No. Per its site, it is available for macOS, Windows, iOS and Android, plus an Apple Watch app."
+  - q: "Does Granola store my audio?"
+    a: "Per its security page, no. It transcribes through third-party providers and keeps notes on its servers."
+  - q: "Is Granola being sued?"
+    a: "A class action alleging consent and data-use violations was reported in August 2026. These are allegations, and I have not read the complaint or Granola's response."
+  - q: "Is there an open-source Granola alternative?"
+    a: "Muesli and Meetily are open source, and MacParakeet is GPL-3.0."
 ---
 
 **Short answer:** if you like Granola's bot-free Mac workflow but want your audio to stay on your Mac, or want something free with no history limit, the closest local options are Routine Meeting, Muesli, Meetily, Biscotti, MacWhisper, Hapi and Whisper Notes. If what you want is a free hosted tool or something for a whole team, Fathom and Fellow are the nearest cloud alternatives. Granola itself is a good product. The reasons people leave are where the audio goes, the free plan's 30-day history, no saved audio, and, for some, recent privacy news. Which alternative fits depends on which of those matters to you.

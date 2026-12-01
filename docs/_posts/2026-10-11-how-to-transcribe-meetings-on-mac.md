@@ -4,6 +4,19 @@ seo_title: "How to transcribe a meeting on a Mac: 5 ways"
 categories: [blog]
 description: "Five ways to transcribe a meeting on a Mac: Notes or Voice Memos, QuickTime with an audio driver, a meeting bot, a desktop app, or a fully automatic app. What each hears, costs and sends away, with dated sources."
 date: 2026-10-11
+faq:
+  - q: "Does a Mac have a built-in way to transcribe a meeting?"
+    a: "Yes, Notes and Voice Memos can transcribe recordings on supported Macs. Per Apple, Notes needs an M1 chip or later and Voice Memos needs macOS 15 or later with Apple silicon. Neither is described as capturing the other side of a call."
+  - q: "How do I record the other people on a call?"
+    a: "You need to capture your Mac's system audio as well as your microphone. A desktop app, an automatic app, or an audio driver does that. A bot does it in the cloud."
+  - q: "Can I transcribe a meeting for free?"
+    a: "Yes: Notes, Voice Memos, QuickTime with a free driver, and free apps such as MacParakeet and Routine Meeting. Free bot tiers usually have minute limits."
+  - q: "Is it private?"
+    a: "It depends on where speech recognition runs. Check each tool, and try it with Wi-Fi off."
+  - q: "Will it work offline?"
+    a: "Apps that transcribe on your Mac work offline once their models are downloaded. Bots and cloud tools do not."
+  - q: "Which is the easiest?"
+    a: "A fully automatic app, because you do nothing during the meeting. The built-in apps are easiest for in-person talks."
 ---
 
 **Short answer:** there are five ways to transcribe a meeting on a Mac, and the difference is what each one can hear and how much you have to do. (1) **Notes or Voice Memos** are free and built in, but record through your Mac's audio input, so they suit in-person talks better than calls. (2) **QuickTime or OBS with an audio driver** can capture a call but needs setup and a separate transcription step. (3) A **meeting bot** joins the call and does everything, but everyone sees it and audio goes to the vendor. (4) A **desktop app you start yourself** records both sides on your Mac. (5) A **fully automatic app**, such as Routine Meeting, starts on its own when a call begins. Whatever you pick, tell people you are recording.

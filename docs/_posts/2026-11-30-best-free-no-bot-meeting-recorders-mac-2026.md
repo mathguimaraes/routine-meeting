@@ -4,6 +4,14 @@ seo_title: "Best free no-bot meeting recorders for Mac (2026)"
 categories: [blog]
 description: "Seven free or mostly free Mac meeting recorders that do not send a bot into your call, compared on price limits, macOS version, local transcription and source code, from each project's own page."
 date: 2026-11-30
+itemlist:
+  - Routine Meeting
+  - Mumr
+  - Nootle
+  - Amanu
+  - Narada
+  - Transcripted
+  - echo99
 ---
 
 **Short answer:** If you want a free Mac meeting recorder with no bot, no account and no usage limits, the apps below all qualify in some form. They differ on macOS version, whether the source is open, what is free and what costs extra, and where summaries are written. Pick on those four things, not on the feature list.

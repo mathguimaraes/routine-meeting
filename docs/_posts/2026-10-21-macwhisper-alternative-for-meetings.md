@@ -1,8 +1,22 @@
 ---
 title: "MacWhisper alternative for meetings: what MacWhisper does, and when an automatic app fits better"
+seo_title: "MacWhisper alternative for meetings on Mac"
 categories: [blog]
 description: "MacWhisper now detects meetings and offers to record them, but you still click Record, and the feature is in beta. How it compares with a fully automatic, on-device app, with dated sources."
 date: 2026-10-21
+faq:
+  - q: "Does MacWhisper record meetings?"
+    a: "Yes. Per its docs it detects meetings in a list of apps and offers to record them, and the feature is in beta."
+  - q: "Is MacWhisper's meeting recording automatic?"
+    a: "It detects meetings automatically, but you click Record in the notification."
+  - q: "Does MacWhisper work with FaceTime?"
+    a: "Its docs say FaceTime is not available because of macOS privacy restrictions."
+  - q: "Does MacWhisper label speakers?"
+    a: "MacWhisper 12 does for transcripts with supported models. In its meeting recorder, per the docs, other participants are grouped as one speaker for now."
+  - q: "Is there a free MacWhisper alternative for meetings?"
+    a: "Yes: Routine Meeting and MacParakeet are free on a Mac."
+  - q: "Is MacWhisper private?"
+    a: "Per its site it transcribes locally and has no bots. Cloud providers and API keys are optional features, so check which model you select."
 ---
 
 **Short answer:** MacWhisper is a strong, mature Mac transcriber, and if you transcribe files, dictate, or want a one-off purchase, you may not need an alternative. For meetings, the difference is small but real: per its docs, MacWhisper **detects a meeting and shows a notification, and you click Record**, and the feature is still in beta. An alternative such as Routine Meeting **starts and stops by itself** in any app. If you forget to click, or use FaceTime, that is the gap. If you are happy to click, MacWhisper is a good choice.

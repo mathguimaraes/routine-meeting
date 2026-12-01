@@ -1,5 +1,6 @@
 ---
 title: "Otter alternative for Mac: local, no account, no minute caps (and how Otter's Mac app really works)"
+seo_title: "Otter alternative for Mac: local, no account, no minute caps"
 categories: [blog]
 description: "Otter now has a bot-free Mac app, so the real differences are where your audio goes, accounts, minute caps and price. Otter compared with Routine Meeting and five other Mac options, with dated sources."
 date: 2026-10-06

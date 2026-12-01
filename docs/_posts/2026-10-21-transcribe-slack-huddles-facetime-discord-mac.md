@@ -1,5 +1,6 @@
 ---
 title: "Record and transcribe Slack huddles, FaceTime and Discord calls on a Mac"
+seo_title: "Record and transcribe Slack huddles, FaceTime and Discord on Mac"
 categories: [blog]
 description: "What Slack, FaceTime and Discord give you built in, what they tell the other people, and how to transcribe all three on a Mac with an app that listens to your Mac instead. Dated sources, consent, limits."
 date: 2026-10-21

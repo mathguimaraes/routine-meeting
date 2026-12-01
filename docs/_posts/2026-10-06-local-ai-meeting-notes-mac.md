@@ -5,6 +5,17 @@ categories: [blog]
 description: "What actually runs on your Mac for meeting transcription and summaries, what still needs internet once, and how to test it in airplane mode. Compared with dated sources."
 date: 2026-10-06
 last_modified_at: 2026-10-08
+faq:
+  - q: "Can a Mac do meeting transcription offline?"
+    a: "Yes, with a local speech model. The models must be downloaded first."
+  - q: "Do I need an internet connection for summaries?"
+    a: "Not with a local model. Cloud summaries need one."
+  - q: "Is local transcription accurate?"
+    a: "Whisper-family models are strong on clear speech. Accuracy drops with overlapping talk, noise and accents, and a larger model is slower."
+  - q: "Will it work on an 8 GB Mac?"
+    a: "Transcription usually does. Only one summary model loads at a time, and the app waits for spare memory before starting one, so summaries may be slower; closing other heavy apps helps."
+  - q: "Does local mean no consent needed?"
+    a: "No. Recording laws still apply. Tell participants before recording."
 ---
 
 **Short answer:** you can record a meeting, transcribe it and write the summary entirely on a Mac, with Wi-Fi off. You need two local parts: a speech model that turns audio into text (Whisper-family models run well on Apple Silicon) and a small language model that turns the text into notes. The first run needs internet once, to download the models. After that, nothing has to leave the machine. Summaries from a small local model are weaker than a big cloud model, and that trade-off is the real decision.

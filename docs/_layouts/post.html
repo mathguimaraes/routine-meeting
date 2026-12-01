@@ -15,6 +15,36 @@ layout: default
   "publisher": { "@type": "Organization", "name": "Routine Meeting", "url": "{{ '/' | absolute_url }}" }
 }
 </script>
+{% assign cat0 = page.categories | first %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Routine Meeting", "item": "{{ '/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 2, "name": {{ cat0 | capitalize | jsonify }}, "item": "{{ cat0 | prepend: '/' | append: '/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 3, "name": {{ page.seo_title | default: page.title | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+  ]
+}
+</script>
+{% if page.faq %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{% for f in page.faq %}
+    { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>{% endif %}
+{% if page.itemlist %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [{% for i in page.itemlist %}
+    { "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ i | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>{% endif %}
 {% assign cat = page.categories | first %}
 <article class="post">
   <div class="section-inner post-inner">
@@ -22,7 +52,7 @@ layout: default
     <span class="post-category">{{ cat | capitalize }}</span>
     <h1>{{ page.title }}</h1>
     <p class="post-meta">
-      {{ page.date | date: "%B %-d, %Y" }}{% if page.version %} · v{{ page.version }}{% endif %}
+      {{ page.date | date: "%B %-d, %Y" }}{% if page.last_modified_at and page.last_modified_at != page.date %} · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time>{% endif %}{% if page.version %} · v{{ page.version }}{% endif %}
     </p>
     <div class="post-body">
       {{ content }}
