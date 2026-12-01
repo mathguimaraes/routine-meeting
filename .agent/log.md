@@ -135,3 +135,9 @@ Did (task 13): rewrote those claims in 8 posts and the glossary to the owner-con
 Why: the 2026-11-30 owner code reading contradicts 'no network call'; a false claim on a closed-source product hurts the trust signals the engines seem to weigh (inference).
 Next: task 16 (fixed tagline and 'Routine Meeting for Mac' across site/README), then 15 (question pages), then task 9 audit. Sitemap lastmod not touched this run.
 Decisions open for owner (unchanged): recheck Search Console sitemap status (needs his Chrome); submit kit in .agent/submissions.md; list-author outreach approval; custom domain. Recommended app change: load cached models without a network check, so an offline claim becomes true.
+
+## 2026-12-01 Search Console indexing recheck (read-only)
+- Homepage, /verify/, /glossary/, talat-alternative-mac, meetily-alternative-mac: URL Inspection says "URL is on Google" (indexed).
+- Best-free-no-bot-meeting-recorders-mac-2026 post: NOT indexed, "URL is unknown to Google", no sitemap referral. Needs a fresh indexing request (owner OK).
+- Sitemap /sitemap.xml: still "Couldn't fetch", 0 discovered pages (read 11/30). Pages report summary still shows 12 indexed (last update 11/26, lags).
+- Next: recheck sitemap 2026-12-03; if still failing, delete old entry and resubmit full URL (owner OK).
