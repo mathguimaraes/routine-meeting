@@ -83,7 +83,7 @@ A menu-bar app that starts by itself when it hears the pattern of a real call: y
 
 - **Capture:** microphone plus system audio through a Core Audio tap (macOS 14.2 or later). Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), with your side and the other side transcribed separately and labeled "What you said" and "What others said".
-- **Summaries:** optional. Use a fully local model (no key, no network call), or your own Gemini key, which sends the transcript text, never the audio.
+- **Summaries:** optional. Use a fully local model (no key, and the transcript stays on your Mac), or your own Gemini key, which sends the transcript text, never the audio.
 - **Account and price:** none and free.
 - **Requirements:** Apple Silicon, macOS 14.2 or later.
 
@@ -174,7 +174,7 @@ Not a local option. Per its pricing page, Fathom's free plan includes unlimited 
 
 **Is Otter free on Mac?** There is a free plan with 300 minutes a month and 30 minutes per conversation.
 
-**What is a good Otter alternative that works offline?** Apps that transcribe on your device, such as Routine Meeting, Biscotti, MacParakeet and echo99, can transcribe without a connection once their models are downloaded.
+**What is a good Otter alternative that works offline?** Apps that transcribe on your device, such as Routine Meeting, Biscotti, MacParakeet and echo99, can transcribe on the device, so audio is not sent to a server. Check each app for other network calls; Routine Meeting lists its own on the verify page.
 
 **Will a local app match Otter's accuracy and summaries?** Whisper-family models are strong on clear speech. Local summaries are weaker than cloud ones, and none of the local apps offer shared workspaces or an AI chat across your whole team's meetings.
 

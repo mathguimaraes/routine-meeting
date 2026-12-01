@@ -125,3 +125,13 @@ Not requested (rely on the sitemap): slack-facetime-discord post, methodology, u
 Inference: the old 'Couldn't fetch' may come from a path mistake at first submission; unproven.
 Next: owner or run rechecks sitemap status and URL inspection for these pages on 2026-12-01 and 2026-12-03 (needs the owner's Chrome).
 
+
+## 2026-12-01 (Tuesday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; latest release v1.13.0 (2026-11-16); last push 2026-11-30 (GitHub API, 2026-12-01). README still says macOS 14.2+.
+- Live site fetch from sandbox: curl 000 for home, sitemap.xml and /verify/ (5th run); site health UNVERIFIED. Search Console sitemap status and URL inspection need the owner's Chrome; not checked this run, so the 2026-12-01 recheck is still OPEN.
+- Repo grep (2026-12-01): 9 files still claimed 'no network call' for local summaries, 'works without a connection' / 'works offline' for Routine Meeting, or 'nothing leaves the machine'. Translated pages and READMEs contain only keyword meta, no such claims.
+Did (task 13): rewrote those claims in 8 posts and the glossary to the owner-confirmed wording: audio never leaves the Mac; local summaries keep the transcript on the Mac; a few small network calls exist (update check, anonymous daily ping, model file checks); fully offline use is untested and not claimed. Links to /verify/.
+Why: the 2026-11-30 owner code reading contradicts 'no network call'; a false claim on a closed-source product hurts the trust signals the engines seem to weigh (inference).
+Next: task 16 (fixed tagline and 'Routine Meeting for Mac' across site/README), then 15 (question pages), then task 9 audit. Sitemap lastmod not touched this run.
+Decisions open for owner (unchanged): recheck Search Console sitemap status (needs his Chrome); submit kit in .agent/submissions.md; list-author outreach approval; custom domain. Recommended app change: load cached models without a network check, so an offline claim becomes true.

@@ -93,7 +93,7 @@ Routine Meeting is a menu-bar app that starts by itself. Instead of integrating 
 
 - **Capture:** your microphone plus system audio through a Core Audio tap (macOS 14.2 or later). No bot, no video, audio only. macOS shows its purple recording indicator while it records; that is the operating system and cannot be hidden.
 - **Transcription:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said".
-- **Summaries:** optional. You can use your own Gemini API key (only the transcript text is sent, never audio), or a fully local model through MLX with no key and no network call.
+- **Summaries:** optional. You can use your own Gemini API key (only the transcript text is sent, never audio), or a fully local model through MLX with no key, so the transcript stays on your Mac.
 - **Storage:** everything stays on your Mac. Old recordings are cleaned up after a number of days you choose, but only once a transcript exists. Transcripts and summaries are kept.
 - **Cost:** free, no account.
 

@@ -117,7 +117,7 @@ A workable habit:
 
 **Does Routine Meeting label each speaker?** It separates your side from everyone else's. It does not name each person in a group call.
 
-**Does it work offline?** Recording and transcription do. A local summary model also works offline once downloaded. A Gemini summary needs a connection.
+**Does it work offline?** Recording and transcription run on your Mac and send no audio anywhere. The app makes a few small network calls when you are online (update check, an anonymous daily ping, model file checks), so fully offline use is not something this site has tested; see the [verify page]({{ '/verify/' | relative_url }}). A Gemini summary needs a connection.
 
 ## Sources (checked 2026-10-08)
 

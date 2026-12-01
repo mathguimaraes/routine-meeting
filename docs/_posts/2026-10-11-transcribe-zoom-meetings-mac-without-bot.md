@@ -93,7 +93,7 @@ Recording laws depend on where you and the other participants are, and many plac
 
 **Can I transcribe Zoom without a paid account?** Yes. Zoom's saved transcripts need a paid plan, but a device-capture app does not depend on your Zoom plan.
 
-**Does it work offline?** Transcription runs on your Mac, so it works without a connection once the models are downloaded. Summaries from a Gemini key need internet; a local model does not.
+**Does it work offline?** Transcription runs on your Mac and sends no audio anywhere. The app makes a few small network calls when online (update check, anonymous daily ping, model file checks), and fully offline use has not been tested for this site. Summaries from a Gemini key need internet; a local model keeps the transcript on your Mac.
 
 **Will Zoom tell people I am transcribing?** Not when you use another app; Zoom announces its own recording. You still need to tell people yourself.
 

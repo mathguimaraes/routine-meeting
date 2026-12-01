@@ -53,7 +53,7 @@ A menu-bar app that starts by itself when it hears the pattern of a real call: y
 
 - **Capture:** microphone plus system audio. Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac, with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said". In a two-person 1:1 that is effectively one name per person.
-- **Summaries:** optional. A local model with no key and no network call, or your own Gemini key (only the transcript text is sent, never the audio).
+- **Summaries:** optional. A local model with no key (the transcript text stays on your Mac), or your own Gemini key (only the transcript text is sent, never the audio).
 - **Storage:** on your Mac. Audio is deleted after a number of days you choose, but only once a transcript exists. Transcripts and summaries stay.
 - **Account and price:** none, and free.
 - **Requirements:** Apple Silicon, macOS 14.2 or later.
@@ -135,7 +135,7 @@ The honest baseline. In Reddit threads on "what tools do you use for 1:1s", many
 
 **Will it work for in-person 1:1s?** Routine Meeting is built around calls, using the pattern of microphone plus system audio. For in-room conversations, a file-based transcriber such as MacWhisper is a better fit.
 
-**Do I need an internet connection?** Not for recording or transcription. A local summary model also works offline once its files are downloaded. A Gemini summary needs a connection.
+**Do I need an internet connection?** Not to send audio anywhere: Recording and transcription run on your Mac and send no audio anywhere. The app makes a few small network calls when you are online (update check, an anonymous daily ping, model file checks), so fully offline use is not something this site has tested; see the [verify page]({{ '/verify/' | relative_url }}). A Gemini summary needs a connection.
 
 **Will it label who said what?** In a two-person call it labels you and the other person separately. It does not name each person in a larger meeting.
 

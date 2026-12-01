@@ -84,7 +84,7 @@ Recording laws depend on where you and the others are. Many places require every
 
 **Does the app notify the other people?** No. That is why you should tell them yourself.
 
-**Does it work offline?** Transcription runs on your Mac, so it works without a connection once the models are downloaded. A Gemini summary needs internet, and a local model does not.
+**Does it work offline?** Transcription runs on your Mac and sends no audio anywhere. The app makes a few small network calls when online (update check, anonymous daily ping, model file checks), and fully offline use has not been tested for this site. A Gemini summary needs internet; a local model keeps the transcript on your Mac.
 
 **Where is the audio stored?** On your Mac. Old audio is deleted after the number of days you set, but only once a transcript exists.
 

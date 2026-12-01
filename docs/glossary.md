@@ -52,7 +52,7 @@ Short definitions of the terms that come up when you compare meeting recorders o
 
 ## Summaries and AI
 
-**On-device summary.** A summary written by a language model running on your Mac. In Routine Meeting it defaults to Apple's built-in model, and nothing leaves the Mac.
+**On-device summary.** A summary written by a language model running on your Mac. In Routine Meeting it defaults to Apple's built-in model, and the summary text stays on the Mac.
 
 **Cloud summary.** A summary written by a model on a vendor's servers. In Routine Meeting this is optional and uses your own Gemini key, so the transcript text (not the audio) goes to Google when you turn it on.
 

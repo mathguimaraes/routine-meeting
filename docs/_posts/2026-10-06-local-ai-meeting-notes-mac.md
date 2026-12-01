@@ -38,7 +38,7 @@ A "local" meeting notes setup has three stages. Each can be local or cloud:
 
 ### Routine Meeting (free)
 
-Routine Meeting starts by itself when it hears the pattern of a real call, so you press nothing. It records your microphone and the system audio, then transcribes with Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), in two passes: your side and the other side, labeled separately. For summaries you choose a local model through MLX (Qwen2.5-3B, Llama-3.2-3B or Gemma-3-4B) or, optionally, your own Gemini key. The local path needs no key and makes no network call. Only one local model loads at a time, so an 8 GB Mac does not run out of memory.
+Routine Meeting starts by itself when it hears the pattern of a real call, so you press nothing. It records your microphone and the system audio, then transcribes with Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), in two passes: your side and the other side, labeled separately. For summaries you choose a local model through MLX (Qwen2.5-3B, Llama-3.2-3B or Gemma-3-4B) or, optionally, your own Gemini key. The local path needs no key and keeps the transcript on your Mac (the app may still check model files with Hugging Face when a model loads and the Mac is online). Only one local model loads at a time, so an 8 GB Mac does not run out of memory.
 
 Limits: closed source, speaker labels are you versus everyone else (not one name per person), no integrations, and local summaries are weaker than Gemini's.
 
