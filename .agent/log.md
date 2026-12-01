@@ -161,3 +161,10 @@ Decisions open for owner (unchanged): recheck Search Console sitemap status (nee
 - ChatGPT (chatgpt.com, free account, no visible web citations beyond mumr.app +3): Mumr, Sanka Recorder, HyNote, Overheard. Routine Meeting NOT mentioned. Ad shown for Tactiq.
 - Product lists differ between engines and from the 2026-11-30 audits (Mumr, Sanka, Overheard new for ChatGPT). Confirms high variance; single run is a baseline only.
 - Pre-change baseline: schema/title/date edits pushed same day, pages not recrawled. Rerun about 2026-12-07, 3 runs, logged out.
+
+## 2026-12-01 "Read our URL" test (owner Chrome, signed in; same prompt on both engines)
+Prompt: "Read https://mathguimaraes.github.io/routine-meeting/ and tell me what this app is, what it costs, and what limits it has. Then say whether it fits the query 'best free no bot meeting recording app for mac' and which page text you based that on."
+- Both engines returned a correct, favorable summary and said it fits the query (free, no bot, Mac, no account, macOS 14.2+, Apple Silicon, closed source, daily ping, optional Gemini key).
+- BOTH quoted STALE homepage text that is no longer in the repo: "No bot. No server. Everything on your Mac." and "Audio never leaves your Mac unless you explicitly turn on cloud summaries." Neither mentioned the new sub line, the specs table or "no limits on recordings, minutes or meetings". ChatGPT said the page does not state recording or meeting limits. Inference: both read a cached copy from before the 2026-11-30 edit (not proven).
+- Consequence: the old "No server" overclaim is still what AI engines read. Fix is time (recrawl); Search Console request indexing for the homepage is an option (needs owner OK).
+- Both engines recognize the product when pointed at the URL, so the gap is discovery and ranking, not comprehension.
