@@ -155,3 +155,9 @@ Decisions open for owner (unchanged): recheck Search Console sitemap status (nee
 - Query "best free no bot meeting recording app for mac": 8 organic results read, Routine Meeting NOT among them. Order: wave.co, getweeve.io, read.ai/desktop, Reddit Biscotti thread, tldv.io, scribbl.co, App Store Minutes, meetily.ai list.
 - site: query: home, glossary, fr, verify, talat, otter, meetily, granola, private, macwhisper listed (first 10 shown). List post not shown in first 10.
 - Caveat: schema/title/date changes pushed same day (b656440), not yet recrawled, so this is a baseline, not an effect. Rerun about 2026-12-07 with the same query.
+
+## 2026-12-01 AI engine check (1 run each, owner Chrome SIGNED IN, so personalization possible; query "best free no bot meeting recording app for mac")
+- Gemini (gemini.google.com): table of Meetily, Anarlog (Hyprnote), Granola, OBS Studio; cites Weeve, ParrotNotes, Granola, Meetily. Routine Meeting NOT mentioned.
+- ChatGPT (chatgpt.com, free account, no visible web citations beyond mumr.app +3): Mumr, Sanka Recorder, HyNote, Overheard. Routine Meeting NOT mentioned. Ad shown for Tactiq.
+- Product lists differ between engines and from the 2026-11-30 audits (Mumr, Sanka, Overheard new for ChatGPT). Confirms high variance; single run is a baseline only.
+- Pre-change baseline: schema/title/date edits pushed same day, pages not recrawled. Rerun about 2026-12-07, 3 runs, logged out.
