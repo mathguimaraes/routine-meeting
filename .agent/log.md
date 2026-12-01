@@ -142,3 +142,11 @@ Decisions open for owner (unchanged): recheck Search Console sitemap status (nee
 - Sitemap /sitemap.xml: still "Couldn't fetch", 0 discovered pages (read 11/30). Pages report summary still shows 12 indexed (last update 11/26, lags).
 - Next: recheck sitemap 2026-12-03; if still failing, delete old entry and resubmit full URL (owner OK).
 - 2026-12-01: indexing requested for the list post (owner OK). Confirmed "added to priority crawl queue". Recheck it 2026-12-03.
+
+## 2026-12-01 schema, titles, dates (tasks 3, 4, 5 of owner list; commit b656440)
+- Post layout now emits BreadcrumbList on all posts; FAQPage from front matter `faq:` on 5 posts (local-ai, private, granola, how-to-transcribe, macwhisper); ItemList from `itemlist:` on the list post.
+- seo_title added to otter (60 chars), macwhisper (42), private (53), slack (64).
+- Visible "Updated <date>" shown in post meta when last_modified_at differs from date.
+- Verified live in Chrome: granola = BlogPosting+BreadcrumbList+FAQPage; list post = +ItemList; otter shows "Updated October 8, 2026" and the short title.
+- Note: FAQ answers in `faq:` are copies of the body text; edit both if an FAQ changes.
+- Not done: owner list task 11 (Biscotti / "free meeting recorder mac" page).
