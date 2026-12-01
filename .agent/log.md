@@ -141,3 +141,4 @@ Decisions open for owner (unchanged): recheck Search Console sitemap status (nee
 - Best-free-no-bot-meeting-recorders-mac-2026 post: NOT indexed, "URL is unknown to Google", no sitemap referral. Needs a fresh indexing request (owner OK).
 - Sitemap /sitemap.xml: still "Couldn't fetch", 0 discovered pages (read 11/30). Pages report summary still shows 12 indexed (last update 11/26, lags).
 - Next: recheck sitemap 2026-12-03; if still failing, delete old entry and resubmit full URL (owner OK).
+- 2026-12-01: indexing requested for the list post (owner OK). Confirmed "added to priority crawl queue". Recheck it 2026-12-03.
