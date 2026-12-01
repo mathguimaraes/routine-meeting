@@ -150,3 +150,8 @@ Decisions open for owner (unchanged): recheck Search Console sitemap status (nee
 - Verified live in Chrome: granola = BlogPosting+BreadcrumbList+FAQPage; list post = +ItemList; otter shows "Updated October 8, 2026" and the short title.
 - Note: FAQ answers in `faq:` are copies of the body text; edit both if an FAQ changes.
 - Not done: owner list task 11 (Biscotti / "free meeting recorder mac" page).
+
+## 2026-12-01 Google check (google.com, gl=us, pws=0, owner Chrome, read-only)
+- Query "best free no bot meeting recording app for mac": 8 organic results read, Routine Meeting NOT among them. Order: wave.co, getweeve.io, read.ai/desktop, Reddit Biscotti thread, tldv.io, scribbl.co, App Store Minutes, meetily.ai list.
+- site: query: home, glossary, fr, verify, talat, otter, meetily, granola, private, macwhisper listed (first 10 shown). List post not shown in first 10.
+- Caveat: schema/title/date changes pushed same day (b656440), not yet recrawled, so this is a baseline, not an effect. Rerun about 2026-12-07 with the same query.
