@@ -11,7 +11,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-Last updated: November 30, 2026
+Last updated: December 2, 2026
 
 Routine Meeting is a Mac app that records and transcribes your meetings on
 your own computer. This page explains what stays on your Mac, what the app
@@ -27,12 +27,16 @@ sends over the internet, and how to turn it off.
 - The AI Tools on a meeting are manual: clicking one copies a prompt with the
   transcript and opens the AI assistant you chose in your browser. That text
   leaves your Mac only when you click.
+- If you connect an AI app (Settings, Connect to AI apps), that app can read
+  the meetings you ask it about. Routine Meeting itself sends nothing, and the
+  AI app's own privacy policy covers what it does with the text. Every app is
+  off until you turn it on.
 - The app sends one small anonymous ping per day. You can turn it off.
 
 ## What stays on your Mac
 
 - Recordings (microphone and system audio), transcripts, summaries, action
-  items, insights and daily recaps.
+  items and any Markdown copies you choose to save.
 - Your settings and any API keys you enter.
 - Dictation is transcribed on your Mac and its temporary recording is deleted right after. A debug switch in Settings can keep your last 20 dictation recordings on your Mac; it is off by default.
 - By default, the raw audio of a meeting is deleted 7 days after it has been
@@ -48,7 +52,7 @@ recording permission is used only to hear the other participants' audio.
 |---|---|
 | Microphone | To detect and record your side of a meeting. |
 | Screen and system audio recording | To record the other participants' audio. Audio only. |
-| Notifications | To tell you when a transcript or daily recap is ready. |
+| Notifications | To tell you when a transcript or summary is ready. |
 | Accessibility (optional) | To paste your meeting prompt into an AI assistant, to paste dictated text where your cursor is, and to notice when you move straight from one meeting into another. |
 | Input Monitoring (optional) | To detect the Fn key for dictation. Asked for only when you set dictation up. |
 | Automation for Google Chrome (optional) | To check whether your meeting tab is still open. |
@@ -60,8 +64,8 @@ recording permission is used only to hear the other participants' audio.
 |---|---|---|
 | Anonymous usage ping | Once a day, on by default | A random ID created on your Mac and the app version. No meeting content, name or email. As with any web request, the server can see your IP address. |
 | Update check | Periodically | A request to GitHub for the update file. The app does not send your data. |
-| Model downloads | When you choose or first use a transcription model (Whisper or Parakeet) | A download of the model files from the model host. |
-| Model file checks | When a Whisper or local summary model loads and your Mac is online | The software the app uses can ask the model host (Hugging Face) which files exist. No audio or transcript is sent. |
+| Model downloads | When you first use a model: a transcription model (Whisper or Parakeet) or the on-device summary model | A download of the model files from the model host (Hugging Face). Once a model is on your Mac, the app loads it from disk and does not contact the model host. A model that is missing or damaged is downloaded again. |
+| Model file checks (version 1.13 and earlier) | Every time a Whisper or local summary model loaded and your Mac was online | The software the app uses asked the model host (Hugging Face) which files exist. No audio or transcript was sent. Version 1.14 no longer does this for models already on your Mac. |
 | Cloud AI provider (optional) | Only if you turn it on | The transcript text is sent to the provider you choose (Gemini, Claude, ChatGPT or Perplexity) using your own API key. This also applies to daily reports and weekly reviews. Their privacy policy applies to that text. Audio is never sent. |
 | AI Tools on a meeting (optional) | Only when you click one | A prompt that includes the transcript is copied, and the AI assistant you chose is opened in your browser. The text goes to that assistant, and its privacy policy applies. |
 | Connected AI app (optional) | Only if you connect one | The AI app reads your meetings on your Mac. What that app then sends to its own cloud is covered by its own privacy policy. |
@@ -69,11 +73,33 @@ recording permission is used only to hear the other participants' audio.
 
 If you use a local model for summaries, no transcript text leaves your Mac. Dictation and its optional AI polish also run on your Mac.
 
+## Connecting AI apps (optional)
+
+In Settings, Connect to AI apps lists the AI apps found on your Mac (for
+example Claude Desktop, Claude Code, Codex, Gemini CLI, LM Studio). Each one has
+its own switch, and all are off until you turn them on.
+
+- Turning an app on adds one small entry named "routine-meeting" to that app's
+  own settings file, which points to a helper program inside Routine Meeting.
+  Turning it off removes the entry. Nothing else in that file is changed, and
+  a backup of the original is kept next to it.
+- The helper is read-only and runs on your Mac. It has no network access of
+  its own. It returns summaries, action items and transcripts only when the AI
+  app asks for them.
+- What the AI app does with the text it receives is up to that app. For
+  example, a cloud assistant sends it to its provider so it can answer you.
+  Its privacy policy applies, not this one.
+- You can also save each meeting as a Markdown file in a folder you choose
+  (off by default). If that folder is synced by iCloud Drive, Dropbox or
+  similar, that service syncs the files.
+
 ## How to turn things off
 
 - Anonymous ping: Settings, Privacy, turn off the anonymous daily usage ping.
   Nothing else in the app changes.
 - Cloud AI: leave it off, or remove your API key in Settings.
+- AI app connections: switch each app off in Settings, Connect to AI apps.
+- Markdown copies: switch off "Save each meeting as a Markdown file".
 - Delete data: delete a meeting in the app, or delete the app's data folder
   in your Mac's Application Support folder.
 

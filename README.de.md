@@ -53,6 +53,7 @@ Die meisten Meeting-Assistenten, ob mit sichtbarem Bot (Fireflies, Otter) oder "
 - **Nichts verlässt dein Gerät.** Aufnahme und Transkription laufen vollständig lokal. Das gilt auch im Vergleich zu Tools, die sich als "botlos" vermarkten, denn botlos bedeutet nur, dass kein sichtbarer Teilnehmer dem Call beitritt — nicht, dass deine Daten lokal bleiben. Solange du nicht explizit Cloud-KI-Zusammenfassungen aktivierst, lädt Routine Meeting nie etwas hoch.
 - **Funktioniert automatisch in jeder App.** Routine Meeting erkennt Meetings am Muster aus Mikrofon- und Systemaudio eines echten Gesprächs, nicht durch Beitritt als Teilnehmer oder Anbindung an die API einer bestimmten App. Das heißt, Google Meet, Zoom, Teams, Webex, Slack Huddles, Discord, FaceTime oder ein über den Mac laufender Telefonanruf funktionieren alle gleich, ohne App-spezifische Einrichtung.
 - **Eigener Key oder ganz ohne Cloud.** KI-Zusammenfassungen nutzen deinen eigenen Gemini-API-Key (die kostenlose Stufe reicht für den persönlichen Gebrauch), oder du lässt ein vollständig lokales Modell laufen — ohne Key und ohne Cloud-Aufrufe.
+- **Verbindet sich mit deinen KI-Apps (optional).** Schalte in den Einstellungen Claude Desktop, Claude Code, Codex und andere einzeln ein und frage sie dann nach deinen Meetings. Es läuft auf deinem Mac und bleibt für jede App aus, bis du es einschaltest.
 - **Kein Konto, kein Abo.** Routine Meeting ist kostenlos und verlangt keine Registrierung.
 
 ### Was noch fehlt
@@ -79,7 +80,7 @@ Routine Meeting prüft automatisch auf Updates (über [Sparkle](https://sparkle-
 
 ## Datenschutz
 
-Audio und Transkripte bleiben auf deinem Mac. Es wird nichts irgendwohin gesendet, es sei denn, du aktivierst einen Cloud-KI-Anbieter — und selbst dann geht nur der Transkript-Text raus, nie das rohe Audio.
+Audio und Transkripte bleiben auf deinem Mac. Es wird nichts irgendwohin gesendet, es sei denn, du aktivierst einen Cloud-KI-Anbieter — und selbst dann geht nur der Transkript-Text raus, nie das rohe Audio. Wenn du selbst eine KI-App verbindest (Einstellungen → Mit KI-Apps verbinden), kann diese App die Meetings lesen, nach denen du sie fragst; Routine Meeting sendet nichts, und für den Umgang dieser App mit dem Text gilt ihre eigene Datenschutzerklärung.
 
 Die App sendet außerdem einmal täglich einen anonymen Ping (eine zufällige ID ohne Meeting-Inhalte, Namen oder E-Mail), damit ich die grobe Nutzung sehen kann. Standardmäßig aktiviert; jederzeit abschaltbar unter Einstellungen → Datenschutz, ohne dass sich sonst etwas ändert.
 

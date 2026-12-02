@@ -47,13 +47,13 @@ This list comes from the author reading the app's code on 2026-11-30. It was not
 | Update check (Sparkle, from GitHub) | On a timer, so possibly during a meeting | A request for the update file. No meeting data. |
 | Anonymous daily ping | At launch, at most once a day, on by default | A random install ID and the app version. |
 | First-time model download | When the transcription model is not on disk yet | A file download. |
-| Model file checks | When Whisper or the local summary model loads and your Mac is online | A check with Hugging Face for the model's files. No audio or transcript. |
+| Model file checks (version 1.13 and earlier) | When Whisper or the local summary model loaded and your Mac was online | A check with Hugging Face for the model's files. No audio or transcript. Version 1.14 loads models already on your Mac from disk and skips this. |
 | Cloud summaries (optional) | Only if you pick Gemini, Claude, ChatGPT or Perplexity and add your key | The transcript text, also for daily reports and weekly reviews. Never audio. |
 | AI Tools (optional) | Only when you click one | A prompt with the transcript is copied and your chosen assistant opens in your browser. |
 | Team sign-in (optional) | Only if you click "Sign in with Google" | Your sign-in with the sign-in service. The feature is not finished. |
 | Connected AI app (optional) | Only if you connect one | The AI app reads your meetings on your Mac. What it sends to its own cloud follows its own policy. |
 
-Once the Parakeet model files are on disk, the app skips the download. With a local model for summaries, no transcript text leaves your Mac.
+Once the Parakeet model files are on disk, the app skips the download. From version 1.14 the same goes for the summary model and Whisper. With a local model for summaries, no transcript text leaves your Mac.
 
 ## 4. Turn things off
 

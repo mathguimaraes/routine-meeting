@@ -53,6 +53,7 @@ La plupart des assistants de réunion, qu'ils utilisent un bot visible (Fireflie
 - **Rien ne quitte votre appareil.** L'enregistrement et la transcription s'exécutent entièrement sur l'appareil. C'est vrai même comparé aux outils qui se présentent comme "sans bot", car sans bot signifie simplement qu'aucun participant visible ne rejoint l'appel, pas que vos données restent locales. À moins d'activer explicitement les résumés IA cloud, Routine Meeting n'envoie jamais rien.
 - **Fonctionne dans toutes les applis, automatiquement.** Routine Meeting détecte les réunions en écoutant le motif micro + audio système d'une vraie conversation, pas en rejoignant en tant que participant ni en s'accrochant à l'API d'une appli précise. Cela signifie que Google Meet, Zoom, Teams, Webex, les huddles Slack, Discord, FaceTime ou un appel relayé sur votre Mac fonctionnent tous pareil, sans réglage par appli.
 - **Utilisez votre propre clé, ou passez du cloud complètement.** Les résumés IA utilisent votre propre clé API Gemini (le niveau gratuit couvre l'usage personnel), ou vous faites tourner un modèle entièrement local, sans clé et sans appel au cloud.
+- **Se connecte à vos apps d'IA (optionnel).** Dans les Réglages, activez Claude Desktop, Claude Code, Codex et d'autres une par une, puis interrogez-les sur vos réunions. Cela fonctionne sur votre Mac et reste désactivé pour chaque app jusqu'à ce que vous l'activiez.
 - **Sans compte, sans abonnement.** Routine Meeting est gratuit et ne vous demande de vous inscrire à rien.
 
 ### Ce qu'on n'a pas (encore)
@@ -79,7 +80,7 @@ Routine Meeting vérifie automatiquement les mises à jour (via [Sparkle](https:
 
 ## Confidentialité
 
-L'audio et les transcriptions restent sur votre Mac. Rien n'est envoyé nulle part sauf si vous activez un fournisseur d'IA cloud — et même là, seul le texte de la transcription sort, jamais l'audio brut.
+L'audio et les transcriptions restent sur votre Mac. Rien n'est envoyé nulle part sauf si vous activez un fournisseur d'IA cloud — et même là, seul le texte de la transcription sort, jamais l'audio brut. Si vous connectez vous-même une app d'IA (Réglages → Connecter aux apps d'IA), cette app peut lire les réunions sur lesquelles vous l'interrogez ; Routine Meeting n'envoie rien, et la politique de confidentialité de cette app s'applique à l'usage qu'elle fait du texte.
 
 L'appli envoie aussi un ping anonyme par jour (un identifiant aléatoire, sans contenu de réunion, nom ni email) pour me permettre de voir l'usage approximatif. Activé par défaut ; désactivable à tout moment dans Réglages → Confidentialité, sans que rien d'autre ne change.
 
