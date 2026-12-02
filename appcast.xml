@@ -3,6 +3,15 @@
     <channel>
         <title>Routine Meeting</title>
         <item>
+            <title>1.14.0</title>
+            <pubDate>Wed, 02 Dec 2026 07:52:24 -0300</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/mathguimaraes/routine-meeting/releases/download/v1.14.0/RoutineMeeting.dmg" length="83107121" type="application/octet-stream" sparkle:edSignature="TkK/Ox0uQTfC5maZlWCMK0MI9FzzmogulJGPed5eDNV01Pn8WEtzCKxipZPhNiAJh10wKH2FTZNaYLM69sH2CQ=="/>
+        </item>
+        <item>
             <title>1.13.0</title>
             <pubDate>Mon, 16 Nov 2026 10:25:30 -0300</pubDate>
             <sparkle:version>21</sparkle:version>
