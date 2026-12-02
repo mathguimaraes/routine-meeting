@@ -181,3 +181,10 @@ Not done: translated READMEs/pages not checked for "starts automatically" wordin
 Inference: the "no click" selling point is weaker now. Positioning should shift to any-app detection, free with no limits, and verifiability. Owner may want automatic recording as the default again, or to say so; his call.
 Next: task 16 (fixed tagline, 'Routine Meeting for Mac'), then 15 (question pages: open source? system audio and mic?), then 2026-12-03 Search Console recheck and the same-query Google/AI rerun on 2026-12-07.
 Decisions open for owner (unchanged): Search Console sitemap recheck/resubmit; submit kit in .agent/submissions.md; list-author outreach; custom domain.
+
+## 2026-12-02 rerun of main query (owner Chrome SIGNED IN, one run each; query "best free no bot meeting recording app for mac")
+- Google (gl=us, pws=0): 8 organic results read, Routine Meeting absent. Order: wave.co, getweeve.io, tldv.io, read.ai/desktop, scribbl.co, metawhisp.com, App Store Minutes, blog.buildbetter.ai. site: query for the list post returns nothing (still not in Google's index a day after the request).
+- Gemini: Mumr, Biscotti, Granola, Fathom, Meetily, MacWhisper, OBS. Routine Meeting absent.
+- ChatGPT: main list HyNote, Mumr, Overheard, Sanka, Amanu (Routine Meeting not in the five). BUT it added an unprompted section "One more app worth considering: Routine Meeting" with the NEW wording (free, unlimited meetings and recording minutes, no bot, Parakeet, closed source, no team sharing) and called it "one of the strongest matches". First time we appear in a ChatGPT answer to this query.
+- Caveat (important): signed-in free ChatGPT account whose chat history includes our earlier Routine Meeting questions (2026-12-01). The mention may come from account memory/history, not from general ranking. Needs the logged-out test (owner opens a clean window) before counting it.
+- ChatGPT now reads the updated page text (unlimited wording), so the stale-cache issue seen 2026-12-01 looks resolved for ChatGPT. Gemini not re-asked.
