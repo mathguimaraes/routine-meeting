@@ -24,7 +24,7 @@ The page does not state whether transcription runs on-device or in the cloud, wh
 
 ## Where a meeting recorder differs
 
-- **It starts by itself.** Routine Meeting watches for the mic plus system-audio pattern of a real call and starts recording, in any app that makes sound, so you do not have to remember to press Record.
+- **It notices the call.** Routine Meeting watches for the mic plus system-audio pattern of a real call, in any app that makes sound, and prompts you to record, so you do not have to remember to open a recorder. Since 1.14 it asks first; a Settings switch makes it start by itself.
 - **It records both sides.** Per the README, mic and system audio are captured and split separately, so summaries can attribute what you said versus everyone else.
 - **Transcription stays on your Mac.** Parakeet v3 (optionally WhisperKit) runs locally, per the README. No bot joins the call and no account is needed.
 - **Meeting-shaped output.** Optional summaries and action items, using your own Gemini key (text only) or a local model.

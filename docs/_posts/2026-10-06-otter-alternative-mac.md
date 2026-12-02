@@ -80,7 +80,7 @@ For recorded files, use a file transcriber on your Mac. MacWhisper and Whisper N
 
 ### Routine Meeting (free)
 
-A menu-bar app that starts by itself when it hears the pattern of a real call: your microphone active plus audio coming from another app. That means it also catches Slack huddles, Discord, FaceTime and calls relayed to your Mac, with no per-app setup.
+A menu-bar app that detects the pattern of a real call: your microphone active plus audio coming from another app. That means it also catches Slack huddles, Discord, FaceTime and calls relayed to your Mac, with no per-app setup. Since 1.14 it asks before recording by default (tap Record); a Settings switch restores automatic recording.
 
 - **Capture:** microphone plus system audio through a Core Audio tap (macOS 14.2 or later). Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), with your side and the other side transcribed separately and labeled "What you said" and "What others said".

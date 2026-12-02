@@ -168,3 +168,16 @@ Prompt: "Read https://mathguimaraes.github.io/routine-meeting/ and tell me what 
 - BOTH quoted STALE homepage text that is no longer in the repo: "No bot. No server. Everything on your Mac." and "Audio never leaves your Mac unless you explicitly turn on cloud summaries." Neither mentioned the new sub line, the specs table or "no limits on recordings, minutes or meetings". ChatGPT said the page does not state recording or meeting limits. Inference: both read a cached copy from before the 2026-11-30 edit (not proven).
 - Consequence: the old "No server" overclaim is still what AI engines read. Fix is time (recrawl); Search Console request indexing for the homepage is an option (needs owner OK).
 - Both engines recognize the product when pointed at the URL, so the gap is discovery and ranking, not comprehension.
+
+## 2026-12-02 (Wednesday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; pushed 2026-12-02T10:58Z; latest release v1.14.0 published 2026-12-02 (GitHub API, 2026-12-02). README still says macOS 14.2+.
+- v1.14.0 release notes (GitHub, 2026-12-02): detected calls now trigger a prompt, nothing records until you tap Record, Settings switch restores automatic recording; read-only connections to Claude Desktop, Claude Code, Codex, Cursor, Windsurf, Gemini CLI, LM Studio; models already on the Mac load without contacting the model host; data folder renamed from MeetingMind.
+- Live site fetch from sandbox: curl 000 (6th run); site health UNVERIFIED. No Google or Search Console access this run; the 2026-12-03 sitemap/indexing recheck is still OPEN (needs owner's Chrome).
+- Our site said "starts by itself", "you press nothing", "Automatic" in 13 posts, the README, the homepage and 2 SVG figures. That is no longer the default. The MacWhisper comparison's main differentiator (they click, we don't) was stale.
+Did: reworded those claims to: detects calls in any app; since 1.14 asks before recording by default; a Settings switch restores automatic start. MacWhisper post retitled in description/short answer/table/FAQ/figure to the smaller difference, with MacWhisper facts still dated 2026-10-11. Added v1.14.0 to the updates page, the v1.14 post to sitemap and llms.txt; sitemap lastmod 2026-12-02 for touched pages.
+Why: a false default behavior on a closed-source product undercuts the trust signals engines appear to weigh (inference); the 2026-12-01 URL-read test showed engines quote stale text.
+Not done: translated READMEs/pages not checked for "starts automatically" wording (non-English search needed); live render unverified; Updated-date front matter not set on edited posts.
+Inference: the "no click" selling point is weaker now. Positioning should shift to any-app detection, free with no limits, and verifiability. Owner may want automatic recording as the default again, or to say so; his call.
+Next: task 16 (fixed tagline, 'Routine Meeting for Mac'), then 15 (question pages: open source? system audio and mic?), then 2026-12-03 Search Console recheck and the same-query Google/AI rerun on 2026-12-07.
+Decisions open for owner (unchanged): Search Console sitemap recheck/resubmit; submit kit in .agent/submissions.md; list-author outreach; custom domain.

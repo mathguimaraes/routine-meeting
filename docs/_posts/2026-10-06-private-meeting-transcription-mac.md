@@ -105,7 +105,7 @@ Per its site, Hapi is a macOS 14 or later app that says it is 100 percent local,
 
 ## Where Routine Meeting fits
 
-Routine Meeting is a menu-bar app that starts by itself. Instead of integrating with Zoom or Teams, it notices the pattern of a real two-way conversation (your microphone active plus audio playing from another app), so it also catches Slack huddles, Discord, FaceTime or a call relayed to the Mac, with no per-app setup.
+Routine Meeting is a menu-bar app that detects calls by itself. Instead of integrating with Zoom or Teams, it notices the pattern of a real two-way conversation (your microphone active plus audio playing from another app), so it also catches Slack huddles, Discord, FaceTime or a call relayed to the Mac, with no per-app setup. Since 1.14 it asks before recording by default (tap Record); a Settings switch restores automatic recording.
 
 - **Capture:** your microphone plus system audio through a Core Audio tap (macOS 14.2 or later). No bot, no video, audio only. macOS shows its purple recording indicator while it records; that is the operating system and cannot be hidden.
 - **Transcription:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said".
@@ -143,7 +143,7 @@ This is not legal advice.
 | Speech recognition | On your Mac | On your Mac (local models) | On your Mac | On your Mac | On your Mac | Third-party providers |
 | Summary | Local model, or your Gemini key | Your keys, or Ollama / LM Studio | Your chosen provider | Local (Gemma) | Ollama, or cloud | Cloud (OpenAI, Anthropic) |
 | Speaker labels | You vs others | One speaker (beta docs) | You vs others | Per person | Pro only | Not checked |
-| Starts automatically | Yes, any app | Yes, listed apps | Not checked | Not checked | Not checked | Calendar based, not checked |
+| Starts automatically | Detects any app; asks before recording by default | Yes, listed apps | Not checked | Not checked | Not checked | Calendar based, not checked |
 | Price | Free | Free tier; Pro 64 EUR once | Free | Free | Free; Pro paid | Not checked |
 | Source | Closed | Closed | GPL-3.0 | Source-available | MIT | Closed |
 | Compliance | None | Not stated | Not stated | Not stated | Not stated | SOC 2 Type 2 |

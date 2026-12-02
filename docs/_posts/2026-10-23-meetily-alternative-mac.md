@@ -6,7 +6,7 @@ description: "Meetily is a free, open-source, local meeting assistant. Seven Mac
 date: 2026-10-23
 ---
 
-**Short answer:** if you like Meetily's local approach but want less setup, or an app that starts recording by itself, the closest Mac options are Routine Meeting, Talat, Muesli, Biscotti, MacWhisper, Hapi and Whisper Notes. Meetily is a good product, and if you value **open source (MIT) and the choice of your own transcription and summary models**, it is the stronger choice. Which alternative fits depends on which of Meetily's limits matters to you.
+**Short answer:** if you like Meetily's local approach but want less setup, or an app that detects calls by itself, the closest Mac options are Routine Meeting, Talat, Muesli, Biscotti, MacWhisper, Hapi and Whisper Notes. Meetily is a good product, and if you value **open source (MIT) and the choice of your own transcription and summary models**, it is the stronger choice. Which alternative fits depends on which of Meetily's limits matters to you.
 
 *Disclosure: I build Routine Meeting, one of the options below, and it is in public beta. Facts about Meetily come from its GitHub page (read 2026-10-23), and about the others from their own sites and docs (read 2026-10-06 to 2026-10-23). If something has changed, tell me and I will fix it.*
 
@@ -37,7 +37,7 @@ If you want to inspect or modify the code, or pick your own models, Meetily is a
 
 ### Routine Meeting (free)
 
-A menu-bar app that starts by itself when it hears the pattern of a real call: your microphone active plus audio from another app. It does not depend on a list of apps, so Zoom, Meet, Teams, Slack huddles, Discord and FaceTime are picked up with no setup. It ends when the call app releases the microphone and the system audio has been quiet for about 45 seconds.
+A menu-bar app that detects the pattern of a real call: your microphone active plus audio from another app. It does not depend on a list of apps, so Zoom, Meet, Teams, Slack huddles, Discord and FaceTime are picked up with no setup. Since 1.14 it asks before recording by default (tap Record); a Settings switch restores automatic recording. It ends when the call app releases the microphone and the system audio has been quiet for about 45 seconds.
 
 - **Capture:** microphone plus system audio. Audio only. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said".
@@ -88,7 +88,7 @@ Per its site, transcribes fully on the device, supports offline meeting recordin
 | Runs on your Mac | Yes | Yes | Yes | Yes | Yes | Yes |
 | Price | Free; PRO paid | Free | Free 10 hours; $89 a year or $189 once | Free | Free | Free tier; Pro 64 EUR once |
 | Source | MIT | Closed | Closed | Open source | Source-available | Closed |
-| Starts automatically | Not stated | Yes, any app | Calls or calendar | Not checked | Not checked | Notification, you click |
+| Starts automatically | Not stated | Detects any app; asks before recording by default | Calls or calendar | Not checked | Not checked | Notification, you click |
 | Speakers | PRO (per README) | You vs others | Named, remembered | Not checked | Per person | One speaker (beta docs) |
 | Minimum macOS | Not checked | 13 | 15 | Not checked | 15 | Not checked |
 
@@ -124,7 +124,7 @@ Recording laws depend on where you and the others are, and many places require e
 
 **Is there an open-source Meetily alternative?** Muesli is open source. Biscotti is source-available.
 
-**Is there a Meetily alternative that starts by itself?** Routine Meeting starts and stops automatically. Talat starts from detected calls or your calendar.
+**Is there a Meetily alternative that starts by itself?** Routine Meeting detects calls and stops automatically; since 1.14 it asks before recording by default, and a Settings switch makes it start by itself. Talat starts from detected calls or your calendar.
 
 **Does Meetily work on Windows?** Per its page, yes. Several alternatives above are Mac only.
 

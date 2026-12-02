@@ -66,7 +66,7 @@ Per Granola's security page, checked 2026-10-06:
 
 ### Routine Meeting (free)
 
-A menu-bar app that starts by itself when it hears the pattern of a real call: your microphone active plus audio coming from another app. It does not depend on a list of supported apps, so Zoom, Meet, Teams, Slack huddles, Discord and FaceTime are all picked up with no per-app setup.
+A menu-bar app that detects the pattern of a real call: your microphone active plus audio coming from another app. It does not depend on a list of supported apps, so Zoom, Meet, Teams, Slack huddles, Discord and FaceTime are all picked up with no per-app setup. Since 1.14 it asks before recording by default (tap Record); a Settings switch restores automatic recording.
 
 - **Capture:** microphone plus system audio. Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said".
@@ -126,7 +126,7 @@ Basil AI, Humla, Anarlog, CraftNote, Wispr Notetaker and Circleback also appear 
 | Speech recognition | Third-party providers | On your Mac | On your Mac | On your Mac | On your Mac | On your Mac | On your Mac |
 | Summary | Cloud (OpenAI, Anthropic) | Local model or your Gemini key | Not checked | Ollama or cloud | Local (Gemma) | Your keys or local | On-device (Local plan) |
 | Speaker labels | Not checked | You vs others | Not checked | Pro only | Per person | One speaker (beta docs) | Yes (Local plan) |
-| Starts automatically | Not checked | Yes, any app | Not checked | Not checked | Not checked | Yes, listed apps | Yes, listed apps |
+| Detects calls automatically | Not checked | Yes, any app (asks before recording by default) | Not checked | Not checked | Not checked | Yes, listed apps | Yes, listed apps |
 | History limit | 30 days on free | None | None | None | None | None | None |
 | Price | Free; $14 Business | Free | Free | Free; Pro paid | Free | Free tier; Pro 64 EUR once | Free voice notes; 79 EUR once |
 | Source | Closed | Closed | Open source | MIT | Source-available | Closed | Not stated |
@@ -135,7 +135,7 @@ Basil AI, Humla, Anarlog, CraftNote, Wispr Notetaker and Circleback also appear 
 
 ## Which should you pick?
 
-- **You want audio to stay on your Mac, with a free app that starts by itself in any app:** Routine Meeting.
+- **You want audio to stay on your Mac, with a free app that detects calls in any app:** Routine Meeting.
 - **You want open source you can inspect:** Muesli or Meetily.
 - **You want per-person speaker labels and a fully local summary:** Biscotti, if your Mac is on macOS 15 with enough RAM.
 - **You prefer paying once:** MacWhisper, Whisper Notes or Hapi.

@@ -42,7 +42,7 @@ itemlist:
 
 ## Who each one fits
 
-- **Routine Meeting:** you want the recorder to start by itself in any app, no limits, and a menu-bar app you set up once. It lacks team sharing, integrations, compliance certificates and Windows or mobile versions.
+- **Routine Meeting:** you want the recorder to detect calls in any app (it asks before recording by default, or starts by itself if you switch that on), no limits, and a menu-bar app you set up once. It lacks team sharing, integrations, compliance certificates and Windows or mobile versions.
 - **Mumr:** you are on a recent macOS and want local transcription with several engines.
 - **Nootle:** you want open source with an optional paid tier.
 - **Amanu:** you want open source that also runs on Windows.

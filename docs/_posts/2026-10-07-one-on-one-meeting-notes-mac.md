@@ -49,7 +49,7 @@ A 1:1 is not a normal meeting. Check these first:
 
 ### Routine Meeting (free)
 
-A menu-bar app that starts by itself when it hears the pattern of a real call: your microphone active plus audio coming from another app. It does not care which app makes the sound, so a Zoom 1:1, a Slack huddle, a FaceTime call or a phone call relayed to your Mac are all captured with no per-app setup.
+A menu-bar app that detects the pattern of a real call: your microphone active plus audio coming from another app. It does not care which app makes the sound, so a Zoom 1:1, a Slack huddle, a FaceTime call or a phone call relayed to your Mac are all detected with no per-app setup. Since 1.14 it asks before recording by default (tap Record); a Settings switch restores automatic recording.
 
 - **Capture:** microphone plus system audio. Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac, with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said". In a two-person 1:1 that is effectively one name per person.

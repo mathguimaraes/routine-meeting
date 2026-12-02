@@ -89,7 +89,7 @@ A workable habit:
 - **You need shared notes, integrations and a compliance report:** a hosted tool, bot or botless. Read where audio goes first.
 - **You want a polished notepad and accept cloud processing:** a botless app such as Granola or Fellow.
 - **You want audio and transcripts to stay on your computer:** an on-device app.
-- **You want it to start by itself in any call app:** Routine Meeting notices the pattern of your microphone plus audio from another app, so it also catches Slack huddles, Discord and FaceTime without per-app setup.
+- **You want call detection in any app:** Routine Meeting notices the pattern of your microphone plus audio from another app, so it also catches Slack huddles, Discord and FaceTime without per-app setup. Since 1.14 it asks before recording by default.
 - **You only need one meeting transcribed once:** the platform's own notes, or Apple Notes, may be enough.
 
 ## How to test any app in 10 minutes

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><title id="t">From call start to transcript: MacWhisper and Routine Meeting</title><desc id="d">MacWhisper detects a meeting and shows a notification you click to record; Routine Meeting starts and stops by itself. Both transcribe after the call.</desc><rect width="900" height="340" rx="16" fill="#131519"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><title id="t">From call start to transcript: MacWhisper and Routine Meeting</title><desc id="d">MacWhisper detects a meeting and shows a notification you click to record; Routine Meeting asks before recording by default and can start by itself if you switch that on. Both transcribe after the call.</desc><rect width="900" height="340" rx="16" fill="#131519"/>
 <text x="32" y="44" font-size="18" font-weight="700" fill="#f4f4f5">From call start to transcript</text>
 <text x="32" y="84" font-size="11" font-weight="700" fill="#a1a1aa" letter-spacing="1">STEP</text>
 <text x="200" y="84" font-size="11" font-weight="700" fill="#a1a1aa" letter-spacing="1">MACWHISPER (BETA MEETING MODE)</text>
@@ -6,7 +6,7 @@
 <rect x="24" y="98" width="852" height="48" rx="10" fill="#1a1d23" stroke="#3f3f46"/>
 <text x="40" y="127" font-size="13" font-weight="700" fill="#f4f4f5">1. Start</text>
 <text x="200" y="127" font-size="13" fill="#f4f4f5">Notification, you click Record</text>
-<text x="560" y="127" font-size="13" fill="#f4f4f5">Starts by itself</text>
+<text x="560" y="127" font-size="13" fill="#f4f4f5">Prompt, or by itself if on</text>
 <rect x="24" y="154" width="852" height="48" rx="10" fill="#1a1d23" stroke="#3f3f46"/>
 <text x="40" y="183" font-size="13" font-weight="700" fill="#f4f4f5">2. Which apps</text>
 <text x="200" y="183" font-size="13" fill="#f4f4f5">A list you can edit (no FaceTime)</text>

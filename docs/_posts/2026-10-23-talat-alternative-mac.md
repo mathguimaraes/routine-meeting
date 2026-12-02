@@ -36,7 +36,7 @@ Few free alternatives match named speakers and exports.
 
 ### Routine Meeting (free)
 
-A menu-bar app that starts by itself when it hears the pattern of a real call: your microphone active plus audio from another app. It does not depend on a list of apps, so Zoom, Meet, Teams, Slack huddles, Discord and FaceTime are picked up with no setup.
+A menu-bar app that detects the pattern of a real call: your microphone active plus audio from another app. It does not depend on a list of apps, so Zoom, Meet, Teams, Slack huddles, Discord and FaceTime are picked up with no setup. Since 1.14 it asks before recording by default (tap Record); a Settings switch restores automatic recording.
 
 - **Capture:** microphone plus system audio. Audio only. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said".
@@ -91,7 +91,7 @@ Mumble and Anarlog also appear for this topic. I read their home pages and could
 | Runs on your Mac | Yes | Yes | Yes | Yes | Yes | Yes |
 | Price | Free 10 hours; $89 a year or $189 once | Free | Free; PRO paid | Free | Free tier; Pro 64 EUR once | 79 EUR once |
 | Speakers | Named, remembered | You vs others | PRO (per README) | Per person | One speaker (beta docs) | Yes (Local plan) |
-| Starts automatically | Calls or calendar | Yes, any app | Not stated | Not checked | Notification, you click | Yes, listed apps |
+| Starts automatically | Calls or calendar | Detects any app; asks before recording by default | Not stated | Not checked | Notification, you click | Yes, listed apps |
 | Minimum macOS | 15 | 13 | Not checked | 15 | Not checked | 14 |
 | Source | Closed | Closed | MIT | Source-available | Closed | Not stated |
 

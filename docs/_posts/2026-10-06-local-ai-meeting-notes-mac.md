@@ -49,7 +49,7 @@ A "local" meeting notes setup has three stages. Each can be local or cloud:
 
 ### Routine Meeting (free)
 
-Routine Meeting starts by itself when it hears the pattern of a real call, so you press nothing. It records your microphone and the system audio, then transcribes with Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), in two passes: your side and the other side, labeled separately. For summaries you choose a local model through MLX (Qwen2.5-3B, Llama-3.2-3B or Gemma-3-4B) or, optionally, your own Gemini key. The local path needs no key and keeps the transcript on your Mac (the app may still check model files with Hugging Face when a model loads and the Mac is online). Only one local model loads at a time, so an 8 GB Mac does not run out of memory.
+Routine Meeting notices the pattern of a real call and, since 1.14, asks whether to record (a Settings switch makes it record automatically). Once you accept, it records your microphone and the system audio, then transcribes with Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), in two passes: your side and the other side, labeled separately. For summaries you choose a local model through MLX (Qwen2.5-3B, Llama-3.2-3B or Gemma-3-4B) or, optionally, your own Gemini key. The local path needs no key and keeps the transcript on your Mac (the app may still check model files with Hugging Face when a model loads and the Mac is online). Only one local model loads at a time, so an 8 GB Mac does not run out of memory.
 
 Limits: closed source, speaker labels are you versus everyone else (not one name per person), no integrations, and local summaries are weaker than Gemini's.
 
@@ -127,7 +127,7 @@ Searches for "offline speech to text for Mac" mostly return dictation and file t
 3. Leave Launch at Login on, so it is running after a restart.
 4. At the last step, skip the Gemini key and choose the on-device model.
 5. Let the first model download finish while you are online. This is the only step that needs internet.
-6. Join a call. Detection starts recording after a short delay, and stops when the call ends.
+6. Join a call. Detection notices the call after a short delay and asks whether to record (since 1.14; a Settings switch makes it start automatically). Recording stops when the call ends.
 
 ## The offline test (do this with any app)
 
