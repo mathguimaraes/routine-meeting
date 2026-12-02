@@ -1,0 +1,12 @@
+{
+  "name": "routine-meeting",
+  "owner": { "name": "Routine Meeting" },
+  "description": "Plugins for Routine Meeting, the on-device meeting recorder for Mac.",
+  "plugins": [
+    {
+      "name": "routine-meeting",
+      "source": "./plugins/routine-meeting",
+      "description": "Ask Claude about your Routine Meeting recordings: recaps, action items, follow-ups and transcripts."
+    }
+  ]
+}
