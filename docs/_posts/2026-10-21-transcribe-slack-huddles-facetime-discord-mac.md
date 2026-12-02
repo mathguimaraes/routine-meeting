@@ -40,7 +40,7 @@ A Mac app can hear a call without being part of it by recording your microphone,
 Routine Meeting works this way. It starts after a short delay (5 seconds by default, and only once it also hears audio from another app) once it sees that pattern, ends by default when the call app lets go of the microphone and the system audio has been quiet for about 45 seconds, and transcribes on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said". Summaries are optional, from a local model or your own Gemini key (only transcript text is sent).
 
 <figure class="post-figure">
-  <img src="{{ '/screenshots/app-main.webp' | relative_url }}" alt="Routine Meeting main window: meeting list, weekly stats and recent meetings" width="1537" height="1023" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px">
+  <img src="{{ '/screenshots/app-main.png' | relative_url }}" alt="Routine Meeting main window: meeting list, weekly stats and recent meetings" width="1433" height="1098" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px">
   <figcaption>Routine Meeting's main window on a Mac.</figcaption>
 </figure>
 

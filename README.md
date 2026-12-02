@@ -24,7 +24,7 @@ Free Mac meeting recorder. No bot joins the call. Your audio stays on your Mac. 
 ---
 
 <div align="center">
-<img src="docs/screenshots/app-main.webp" width="760" alt="Routine Meeting main window: meeting list, weekly stats and recent meetings">
+<img src="docs/screenshots/app-main.png" width="760" alt="Routine Meeting main window: meeting list, weekly stats and recent meetings">
 </div>
 
 ## The problem

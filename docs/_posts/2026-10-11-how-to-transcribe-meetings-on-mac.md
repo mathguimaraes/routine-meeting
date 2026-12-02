@@ -88,7 +88,7 @@ The difference from way 4 is that you never press anything. Routine Meeting is a
 - **Cost and requirements:** free, no account, Apple Silicon, macOS 14.2 or later. It is closed source and in public beta.
 
 <figure class="post-figure">
-  <img src="{{ '/screenshots/app-main.webp' | relative_url }}" alt="Routine Meeting main window: meeting list, weekly stats and recent meetings" width="1537" height="1023" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px">
+  <img src="{{ '/screenshots/app-main.png' | relative_url }}" alt="Routine Meeting main window: meeting list, weekly stats and recent meetings" width="1433" height="1098" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px">
   <figcaption>Routine Meeting's main window on a Mac.</figcaption>
 </figure>
 
