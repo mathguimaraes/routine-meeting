@@ -11,7 +11,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-Last updated: December 2, 2026
+Last updated: December 3, 2026
 
 Routine Meeting is a Mac app that records and transcribes your meetings on
 your own computer. This page explains what stays on your Mac, what the app
@@ -93,8 +93,31 @@ its own switch, and all are off until you turn them on.
   (off by default). If that folder is synced by iCloud Drive, Dropbox or
   similar, that service syncs the files.
 
+## This website
+
+This section is about the website you are reading, not the app. The Mac app
+does not contain Google Analytics.
+
+- **Google Analytics, only if you accept it.** If you click Accept in the cookie
+  banner, the site loads Google Tag Manager and Google Analytics. They set
+  cookies and tell Google which pages you view, where you came from, how you use
+  the page (such as scrolling, link clicks and downloads), your browser and
+  device type, and your approximate location. We use this to see which pages are
+  useful. [Google's privacy policy](https://policies.google.com/privacy) covers
+  how Google handles it.
+- **If you decline or ignore the banner**, Google Tag Manager and Google
+  Analytics are not loaded.
+- **Changing your mind.** Click "Cookie settings" at the bottom of any page.
+  Declining there also deletes the analytics cookies.
+- **Other requests.** The site is hosted on GitHub Pages and loads a font from
+  Google Fonts. The home page also loads badge images from the directories that
+  list the app. As with any web request, those servers can see your IP address.
+- Your banner choice is saved in your browser.
+
 ## How to turn things off
 
+- Website analytics: click "Cookie settings" at the bottom of any page and
+  decline.
 - Anonymous ping: Settings, Privacy, turn off the anonymous daily usage ping.
   Nothing else in the app changes.
 - Cloud AI: leave it off, or remove your API key in Settings.
@@ -105,7 +128,8 @@ its own switch, and all are off until you turn them on.
 
 ## What we do not do
 
-- We do not sell or share your data.
+- We do not sell or share your data. The one exception is this website's
+  analytics, which go to Google if you accept them.
 - We do not show ads.
 - We do not read your meetings. They are on your computer, not ours.
 
