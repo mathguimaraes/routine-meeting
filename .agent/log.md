@@ -190,3 +190,20 @@ Decisions open for owner (unchanged): Search Console sitemap recheck/resubmit; s
 - ChatGPT now reads the updated page text (unlimited wording), so the stale-cache issue seen 2026-12-01 looks resolved for ChatGPT. Gemini not re-asked.
 
 - 2026-12-02 ChatGPT TEMPORARY chat (signed in; the banner says temporary chats can still reference memory, so not fully clean): main list HyNote, Mumr, Overheard, Sanka, Amanu, MacParakeet. Routine Meeting again appears as "One additional contender", cited from mathguimaraes.github.io (+1 source), describing the current page (automatic detection, local transcription, optional local summaries, no account). Not in the numbered list, so not a top pick, but the second run in a row where ChatGPT adds us unprompted. Still needs a logged-out run to rule out memory.
+
+## 2026-12-03 (Thursday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues (GitHub API, 2026-12-03). Latest release v1.14.0 (2026-12-02): 3 DMG and 1 .mcpb downloads; v1.13.0 DMG 10 (GitHub releases API, 2026-12-03).
+- Owner commit 2869604 (2026-12-03): Google Tag Manager behind a cookie banner, privacy page updated. Code reading: consent.js loads GTM only after Accept. Not tested in a browser; tags inside GTM not visible to me.
+- Live site: curl refused by the sandbox proxy (HTTP 403, host not allowed); site health UNVERIFIED. This is the sandbox's network setting, not evidence of a site fault.
+- WebSearch (not Google), query '"Routine Meeting" Mac meeting recorder no bot', 2026-12-03: our GitHub repo and homepage were the first two results, two of our posts followed. On 2026-11-25 a similar query did not show us. Brand query only; says nothing about generic queries or Google.
+- Same tool, open-source/system-audio query: we did not appear.
+- Homepage has "Listed on" badges for neeed.directory, findly.tools and startuptrusted. Listing pages UNVERIFIED (WebFetch permission unanswered, so content and link type unknown).
+- AlternativeTo has a similarly named app, "MeetingRecorder" (read 2026-12-03); it does not mention us.
+- Search Console recheck due today: NOT done (cloud run, no owner Chrome).
+Did (task 15, commit 3c0a3ca): two question pages, /blog/is-routine-meeting-open-source/ and /blog/record-system-audio-and-microphone-mac/; sitemap, llms.txt, README FAQ and list-post links. Fixed two remaining overclaims (README "Local-first" line, SECURITY.md) and added them and the 12-01 fixes to the methodology corrections log, which claims to list every correction. Updated the unsubmitted kit in .agent/submissions.md to v1.14 behavior (it still said recording starts by itself).
+Why: ChatGPT's sub-queries included open source and system audio/microphone (owner research 2026-11-30). Inference: a page answering in its first sentence is easier to quote; effect unproven.
+Verified: remote main matched 3c0a3ca; GitHub Pages build and deploy succeeded. Live render not checked (no local Jekyll: gem install failed).
+Task 16 only partly done (new pages use "Routine Meeting for Mac"); fixed tagline across site/README still open. Task 15 remaining: Meet/Zoom question page (Zoom post and README FAQ may already cover it).
+Next: Search Console recheck and indexing requests for the two new pages (needs owner's Chrome); 2026-12-07 same-query Google and AI rerun, 3 runs logged out, plus weekly review; then task 9 audit.
+Decisions open for owner: unchanged. Reminded about Search Console only, because it blocks the indexing goal.
