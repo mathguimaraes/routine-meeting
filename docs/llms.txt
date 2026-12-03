@@ -16,6 +16,8 @@ permalink: /llms.txt
 - [Release notes](https://mathguimaraes.github.io/routine-meeting/updates/): version history
 
 ## Comparisons and guides
+- [Is Routine Meeting open source?](https://mathguimaraes.github.io/routine-meeting/blog/is-routine-meeting-open-source/)
+- [Does it record system audio and the microphone?](https://mathguimaraes.github.io/routine-meeting/blog/record-system-audio-and-microphone-mac/)
 - [Best free no-bot meeting recorders for Mac (2026)](https://mathguimaraes.github.io/routine-meeting/blog/best-free-no-bot-meeting-recorders-mac-2026/)
 - [Granola alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/granola-alternative-mac/)
 - [Otter alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/otter-alternative-mac/)

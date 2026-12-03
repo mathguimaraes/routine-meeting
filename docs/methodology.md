@@ -12,7 +12,7 @@ permalink: /methodology/
 
 # How we research and correct our comparisons
 
-*Last updated 2026-10-26.*
+*Last updated 2026-12-03.*
 
 Routine Meeting is a free Mac meeting recorder, and I build it. The comparison posts on this site compare it with other apps, including paid ones that do some things better. This page says how those posts are made, so you can judge how far to trust them, and it keeps a public log of mistakes.
 
@@ -59,6 +59,8 @@ If something about your app or about Routine Meeting is wrong, tell me through [
 | 2026-11-16 | Comparison posts, glossary and READMEs | Posts said system audio is captured through ScreenCaptureKit, that recording starts after about ten seconds, that the app has no Dock icon, that search covers insights, and that it writes a daily recap and Insights. System audio uses a Core Audio tap (macOS 14.2+), the start delay defaults to 5 seconds once audio from another app is heard, a Dock icon shows while a window is open, search covers title, attendees, summary and transcript, and Insights and the daily report are gone since 1.11. | Each statement now matches the app. Release posts for 1.7, 1.8 and 1.10 carry an update note. |
 | 2026-11-16 | Local AI post | The post implied an 8 GB Mac simply runs one model at a time. | It now says summaries wait for spare memory and can be slower on 8 GB. |
 | 2026-11-19 | Privacy page | The page still said the app keeps insights and daily recaps and sends a notification when a daily recap is ready. Both features were retired in 1.11. | The page now says summaries and action items, and it describes connecting AI apps and Markdown copies. |
+| 2026-12-01 | Comparison posts and glossary | Some pages said Routine Meeting makes no network calls with local summaries, or works offline. It makes a few small calls (update check, anonymous daily ping, model downloads), and fully offline use is untested. | The pages now say audio never leaves the Mac, local summaries keep the transcript on it, and a few network calls exist. |
+| 2026-12-03 | README and security policy | Two lines still said nothing but an opted-in transcript could leave the Mac. | Both now mention the other network calls and link to the privacy page. |
 | 2026-12-01 | Privacy page | The page said model downloads happen when you choose or first use a transcription model. The app also downloads the on-device summary model, and it contacted the model host to check files each time a model loaded, even when the files were already on the Mac. | The page now names the summary model. The app loads models that are already on disk without contacting the model host, and the page says so. |
 
 This log lists every correction since the comparison posts started on 2026-10-06, including small ones.

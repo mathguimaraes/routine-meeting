@@ -1,9 +1,10 @@
 # Security Policy
 
-Routine Meeting is a solo-built macOS app. Audio and transcripts stay on
-your Mac by default — nothing is sent anywhere unless you explicitly
-enable a cloud AI provider. See the Privacy section in the [README](README.md)
-for details.
+Routine Meeting is a solo-built macOS app. Audio never leaves
+your Mac, and transcripts stay on it unless you use a cloud AI provider or
+another AI tool you choose. The app also makes a few small network calls
+(update check, one anonymous daily ping you can turn off, model downloads).
+See the [privacy page](https://mathguimaraes.github.io/routine-meeting/privacy/) for the full list.
 
 ## Reporting a vulnerability
 

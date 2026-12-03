@@ -48,7 +48,7 @@ You bring your own [Gemini API key](https://aistudio.google.com/apikey) for the 
 ## Why it's built this way
 
 - **App-agnostic by design.** Most meeting recorders only work with a couple of big-name apps because they integrate against each one's SDK. Routine Meeting instead captures at the system audio level — every app that makes sound on your Mac is fair game, so it doesn't matter what your team, your client, or your family standardized on.
-- **Local-first.** Recording and transcription happen on your Mac regardless of whether you ever add an API key. The only thing that can leave your machine is a text transcript, and only if you turn cloud summaries on.
+- **Local-first.** Recording and transcription happen on your Mac regardless of whether you ever add an API key. Audio never leaves your Mac, and your transcript text goes out only if you use a cloud AI provider or another AI tool you choose. The app also makes a few small network calls, listed on the [privacy page](https://mathguimaraes.github.io/routine-meeting/privacy/).
 - **No accounts, no subscription.** It's a native app, not a SaaS wrapper. You own the DMG, you own your data.
 - **Built for how meetings actually go.** False starts (music, a stray voice message) don't turn into phantom recordings; a dropped mic mid-call doesn't silently lose half your transcript.
 
@@ -101,9 +101,9 @@ Written comparisons with dated sources. I build Routine Meeting, so each page sa
 
 **Is it free?** Yes, with no limits on recordings, minutes or meetings and no account.
 
-**Does it use a meeting bot?** No. It records your microphone and the Mac's system audio. No participant joins the call.
+**Does it use a meeting bot?** No. It records your microphone and the Mac's system audio. No participant joins the call. [Details](https://mathguimaraes.github.io/routine-meeting/blog/record-system-audio-and-microphone-mac/).
 
-**Is it open source?** No. The source is closed by the author's choice. The app is signed and notarized, and you can [check its network behavior yourself](https://mathguimaraes.github.io/routine-meeting/verify/).
+**Is it open source?** No. The source is closed by the author's choice. The app is signed and notarized, and you can [check its network behavior yourself](https://mathguimaraes.github.io/routine-meeting/verify/). [More on the source question](https://mathguimaraes.github.io/routine-meeting/blog/is-routine-meeting-open-source/).
 
 **Does it work with Zoom, Google Meet and Teams?** Yes, and with any other app that plays call audio on your Mac.
 
