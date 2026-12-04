@@ -207,3 +207,17 @@ Verified: remote main matched 3c0a3ca; GitHub Pages build and deploy succeeded. 
 Task 16 only partly done (new pages use "Routine Meeting for Mac"); fixed tagline across site/README still open. Task 15 remaining: Meet/Zoom question page (Zoom post and README FAQ may already cover it).
 Next: Search Console recheck and indexing requests for the two new pages (needs owner's Chrome); 2026-12-07 same-query Google and AI rerun, 3 runs logged out, plus weekly review; then task 9 audit.
 Decisions open for owner: unchanged. Reminded about Search Console only, because it blocks the indexing goal.
+
+## 2026-12-04 (Friday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues, no issue activity since 2026-12-03 (GitHub API, 2026-12-04). v1.14.0 downloads: 4 DMG, 1 .mcpb; v1.13.0 DMG 14 (GitHub releases API, 2026-12-04; includes any automated or owner downloads, which I cannot separate).
+- WebSearch (extended mode, not Google), "Granola alternative Mac no bot meeting recorder December 2026", 2026-12-04: our Granola post appeared in the returned links (7th of 10 listed). Earlier Granola queries in this tool (2026-11-25, 11-27) did not show us. Different wording and mode, so not a like-for-like comparison; says nothing about Google.
+- WebSearch '"Routine Meeting" Mac meeting recorder' (standard mode), 2026-12-04: we did not appear. 2026-12-03 a similar query showed us first. Inference: this tool is too variable to track rank.
+- WebFetch read the live Granola post (reachable once its URL came from a search result; it may be a cached copy): title as in repo, date October 8, no Updated date. The two 12-03 pages could not be fetched (permission request unanswered). curl still refused (HTTP 403 tunnel). Pages build status API refused by the proxy.
+- Repo audit: posts, glossary and README named Gemini as the only cloud summary option, while privacy/verify/specs name four (owner code reading 2026-11-30). One homepage card still said "no cloud calls at all". Granola seo_title said "7 free" though three of the seven cost money. Posts edited 12-01/12-02 had no or old last_modified_at.
+- Granola's own blog posts (Feb 2026), read 2026-12-04: Basic $0 with 30-day history, Business $14, Enterprise $35. Matches our post.
+Did: fixed all of the above; last_modified_at and sitemap lastmod updated for edited posts; corrections log has entries for 12-02 and 12-04; Granola seo_title now "Granola alternatives for Mac (2026): 7 local, 4 free" (title change, reported to owner).
+Why: the Granola post is surfacing in a search tool, so its accuracy and dates matter now; false statements weaken trust on a closed-source product (inference).
+Not verified: live render of today's edits. Search Console recheck (due 12-03) still not done: no owner Chrome in cloud runs.
+Next: 2026-12-07 weekly review and same-query Google/AI rerun (needs owner Chrome, 3 runs logged out); task 16 tagline; remaining task 9 (release posts and 11-27/11-30 posts lack faq front matter; 11-30 list post has no visible FAQ). Setup-wizard lines (README step 3, homepage) still say "Gemini key": confirm what the wizard actually offers before changing.
+Decisions open for owner: unchanged.

@@ -4,6 +4,7 @@ seo_title: "Transcribe Zoom meetings on a Mac without a bot"
 categories: [blog]
 description: "Zoom stopped letting people save live captions in May 2026. Three ways to get a Zoom transcript on a Mac without a bot: Zoom's own tools, a device-capture app, or a local recording. Setup steps, what others see, consent, dated sources."
 date: 2026-10-11
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** to transcribe a Zoom meeting on a Mac without a bot, run an app that records your Mac's microphone and system audio while you are on the call. It works whether you are the host or a guest, on a free or paid Zoom account, and nobody extra appears in the participant list. Zoom's own options need either host permission or a paid plan, and since **May 18, 2026** Zoom no longer lets users save or download closed captions. Apps that transcribe on your Mac, such as Routine Meeting, MacParakeet and Whisper Notes, keep the audio on your computer. Tell the other people you are transcribing, whichever way you do it.
@@ -37,7 +38,7 @@ If you host your own paid Zoom meetings and are happy with Zoom holding the data
 
 These apps listen to your microphone and to the sound coming out of your Mac, so they hear both sides of the call without joining it.
 
-- **Routine Meeting** (free, no account, Apple Silicon, macOS 14.2 or later, closed source, public beta): notices a two-way conversation (it asks before recording by default since 1.14), whichever app is making the sound, so it also covers Meet, Teams and Slack huddles. Parakeet v3 transcribes on your Mac (Whisper is an option). Summaries use a local model or your own Gemini key.
+- **Routine Meeting** (free, no account, Apple Silicon, macOS 14.2 or later, closed source, public beta): notices a two-way conversation (it asks before recording by default since 1.14), whichever app is making the sound, so it also covers Meet, Teams and Slack huddles. Parakeet v3 transcribes on your Mac (Whisper is an option). Summaries use a local model or your own cloud API key.
 - **MacParakeet** (free, GPL-3.0, macOS 14.2 or later, Apple Silicon): its site has a Zoom recorder page; speech recognition runs on your Mac, and summaries go to the provider you configure.
 - **Whisper Notes** ($14 once on Mac, per its site): on-device transcription with offline meeting recording on the direct-download version.
 - **Granola** (free plan with 30-day history): captures on your Mac but uses third-party transcription providers, so audio leaves your computer.
@@ -60,7 +61,7 @@ This is the flow Routine Meeting's setup guide walks you through. I have describ
 2. **Allow Microphone.** This is how it hears you.
 3. **Allow Screen & System Audio Recording.** The name sounds alarming, but only audio is captured, never video or screen content. This is how it hears everyone else on the call.
 4. **Turn on Launch at Login.** The app is only useful if it is running when a call starts.
-5. **Choose summaries.** Either a local model with no key, or your own Gemini key (only transcript text is sent). Skip this if you only want the transcript.
+5. **Choose summaries.** Either a local model with no key, or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent). Skip this if you only want the transcript.
 6. **Join your Zoom call as usual.** Recording starts after a short delay (5 seconds by default, and only once it also hears audio from another app) once it sees your microphone active and audio playing from another app. It stops after the call ends.
 7. **Read the transcript.** Your side is labeled "What you said" and everyone else's "What others said".
 
@@ -93,7 +94,7 @@ Recording laws depend on where you and the other participants are, and many plac
 
 **Can I transcribe Zoom without a paid account?** Yes. Zoom's saved transcripts need a paid plan, but a device-capture app does not depend on your Zoom plan.
 
-**Does it work offline?** Transcription runs on your Mac and sends no audio anywhere. The app makes a few small network calls when online (update check, anonymous daily ping, model file checks), and fully offline use has not been tested for this site. Summaries from a Gemini key need internet; a local model keeps the transcript on your Mac.
+**Does it work offline?** Transcription runs on your Mac and sends no audio anywhere. The app makes a few small network calls when online (update check, anonymous daily ping, model file checks), and fully offline use has not been tested for this site. Summaries from a cloud provider need internet; a local model keeps the transcript on your Mac.
 
 **Will Zoom tell people I am transcribing?** Not when you use another app; Zoom announces its own recording. You still need to tell people yourself.
 

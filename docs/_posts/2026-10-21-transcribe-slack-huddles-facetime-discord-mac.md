@@ -4,6 +4,7 @@ seo_title: "Record and transcribe Slack huddles, FaceTime and Discord on Mac"
 categories: [blog]
 description: "What Slack, FaceTime and Discord give you built in, what they tell the other people, and how to transcribe all three on a Mac with an app that listens to your Mac instead. Dated sources, consent, limits."
 date: 2026-10-21
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** none of these three apps has a general way to get a private transcript of a call on your Mac. Slack has AI huddle notes, but only on paid plans, they notify everyone, and they do not work with guests. FaceTime can record an audio call with one other person into Notes, and both people hear a notice. Discord has no built-in transcription in the sources I checked. An app that records your microphone and your Mac's system audio, such as Routine Meeting, works the same way in all three and transcribes on your Mac. Whichever route you take, tell the people on the call.
@@ -37,7 +38,7 @@ Discord does not have a built-in call transcription feature in the guides I foun
 
 A Mac app can hear a call without being part of it by recording your microphone, and the audio your Mac plays. The app does not need to know about Slack, FaceTime or Discord. It sees a conversation: your microphone is active and audio is coming out of another app.
 
-Routine Meeting works this way. It starts after a short delay (5 seconds by default, and only once it also hears audio from another app) once it sees that pattern, ends by default when the call app lets go of the microphone and the system audio has been quiet for about 45 seconds, and transcribes on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said". Summaries are optional, from a local model or your own Gemini key (only transcript text is sent).
+Routine Meeting works this way. It starts after a short delay (5 seconds by default, and only once it also hears audio from another app) once it sees that pattern, ends by default when the call app lets go of the microphone and the system audio has been quiet for about 45 seconds, and transcribes on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said". Summaries are optional, from a local model or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent).
 
 <figure class="post-figure">
   <img src="{{ '/screenshots/app-main.png' | relative_url }}" alt="Routine Meeting main window: meeting list, weekly stats and recent meetings" width="1433" height="1098" loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px">
@@ -52,7 +53,7 @@ Other apps in the same category appear in these searches. Per their pages, echo9
 2. **Allow Microphone.** This is how it hears you.
 3. **Allow Screen & System Audio Recording.** The name sounds alarming, but only audio is captured, never video or screen content. This is how it hears the other people.
 4. **Turn on Launch at Login**, so it is running when a call starts.
-5. **Choose summaries or skip them.** A local model, your own Gemini key, or transcript only.
+5. **Choose summaries or skip them.** A local model, your own cloud API key, or transcript only.
 6. **Join your call as usual.** Slack huddle, FaceTime or Discord, the steps are the same.
 
 The [Zoom guide]({{ '/blog/transcribe-zoom-meetings-mac-without-bot/' | relative_url }}) covers the same setup in more detail.
@@ -85,7 +86,7 @@ Recording laws depend on where you and the others are. Many places require every
 
 **Does the app notify the other people?** No. That is why you should tell them yourself.
 
-**Does it work offline?** Transcription runs on your Mac and sends no audio anywhere. The app makes a few small network calls when online (update check, anonymous daily ping, model file checks), and fully offline use has not been tested for this site. A Gemini summary needs internet; a local model keeps the transcript on your Mac.
+**Does it work offline?** Transcription runs on your Mac and sends no audio anywhere. The app makes a few small network calls when online (update check, anonymous daily ping, model file checks), and fully offline use has not been tested for this site. A cloud summary needs internet; a local model keeps the transcript on your Mac.
 
 **Where is the audio stored?** On your Mac. Old audio is deleted after the number of days you set, but only once a transcript exists.
 

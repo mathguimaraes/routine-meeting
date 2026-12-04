@@ -4,7 +4,7 @@ seo_title: "1:1 meeting notes on Mac: record and transcribe privately"
 categories: [blog]
 description: "Planning tools like Fellow and Lattice run your 1:1s; recorders like Routine Meeting write them up. How they differ, what each costs, and how to record a 1:1 on a Mac without a bot and without sending audio away."
 date: 2026-10-07
-last_modified_at: 2026-10-08
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** two kinds of app are sold for 1:1s, and they solve different problems. **Planning tools** (Fellow, Lattice, 15Five, Windmill and similar) hold the shared agenda, goals and follow-ups. **Recorders** (Routine Meeting, Granola, MacWhisper, Biscotti) capture what was said and write the notes for you. If you manage people on a Mac and want the conversation itself written up without a bot in the call, use a recorder. If you want a shared agenda and review history with your team, use a planning tool. Many managers use both. Because a 1:1 often contains performance feedback, where the audio goes matters more than for most meetings.
@@ -53,7 +53,7 @@ A menu-bar app that detects the pattern of a real call: your microphone active p
 
 - **Capture:** microphone plus system audio. Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac, with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said". In a two-person 1:1 that is effectively one name per person.
-- **Summaries:** optional. A local model with no key (the transcript text stays on your Mac), or your own Gemini key (only the transcript text is sent, never the audio).
+- **Summaries:** optional. A local model with no key (the transcript text stays on your Mac), or your own API key (Gemini, Claude, ChatGPT or Perplexity; only the transcript text is sent, never the audio).
 - **Storage:** on your Mac. Audio is deleted after a number of days you choose, but only once a transcript exists. Transcripts and summaries stay.
 - **Account and price:** none, and free.
 - **Requirements:** Apple Silicon, macOS 14.2 or later.
@@ -102,7 +102,7 @@ The honest baseline. In Reddit threads on "what tools do you use for 1:1s", many
 | Kind | Recorder | Recorder | Planner plus notetaker | Recorder / file transcriber | Recorder |
 | Bot in the call | No | No | Not checked | No | No |
 | Speech recognition | On your Mac | Third-party providers | Cloud | On your Mac | On your Mac |
-| Summary | Local model or your Gemini key | Cloud | Cloud | Your keys or local | Local (Gemma) |
+| Summary | Local model or your cloud API key | Cloud | Cloud | Your keys or local | Local (Gemma) |
 | Speaker labels | You vs others | Not checked | Not checked | One speaker (beta docs) | Per person |
 | Shared agenda | No | No | Yes | No | No |
 | Price | Free | Free (30-day history); $14 | Free (5 lifetime); from $7 | Free tier; Pro 64 EUR once | Free |
@@ -121,7 +121,7 @@ The honest baseline. In Reddit threads on "what tools do you use for 1:1s", many
 ## How to record a 1:1 on a Mac (Routine Meeting)
 
 1. **Install and grant permissions.** Microphone, then Screen and System Audio Recording. The second name sounds scary, but only audio is captured.
-2. **Pick your summary mode.** Choose the on-device model if the conversation is sensitive, or add a Gemini key for better summaries on routine ones.
+2. **Pick your summary mode.** Choose the on-device model if the conversation is sensitive, or add a cloud API key for better summaries on routine ones.
 3. **Ask first.** Tell the other person you will record and why, and say they can say no.
 4. **Join the call.** Recording starts after a short delay and stops when the call ends.
 5. **Read the summary and action items.** Edit before you share anything, and send commitments to the other person yourself.
@@ -135,7 +135,7 @@ The honest baseline. In Reddit threads on "what tools do you use for 1:1s", many
 
 **Will it work for in-person 1:1s?** Routine Meeting is built around calls, using the pattern of microphone plus system audio. For in-room conversations, a file-based transcriber such as MacWhisper is a better fit.
 
-**Do I need an internet connection?** Not to send audio anywhere: Recording and transcription run on your Mac and send no audio anywhere. The app makes a few small network calls when you are online (update check, an anonymous daily ping, model file checks), so fully offline use is not something this site has tested; see the [verify page]({{ '/verify/' | relative_url }}). A Gemini summary needs a connection.
+**Do I need an internet connection?** Not to send audio anywhere: Recording and transcription run on your Mac and send no audio anywhere. The app makes a few small network calls when you are online (update check, an anonymous daily ping, model file checks), so fully offline use is not something this site has tested; see the [verify page]({{ '/verify/' | relative_url }}). A cloud summary needs a connection.
 
 **Will it label who said what?** In a two-person call it labels you and the other person separately. It does not name each person in a larger meeting.
 

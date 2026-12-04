@@ -4,6 +4,7 @@ seo_title: "Meetily alternatives for Mac in 2026: 7 compared"
 categories: [blog]
 description: "Meetily is a free, open-source, local meeting assistant. Seven Mac alternatives compared on setup, speaker labels, how recording starts and price, with dated sources."
 date: 2026-10-23
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** if you like Meetily's local approach but want less setup, or an app that detects calls by itself, the closest Mac options are Routine Meeting, Talat, Muesli, Biscotti, MacWhisper, Hapi and Whisper Notes. Meetily is a good product, and if you value **open source (MIT) and the choice of your own transcription and summary models**, it is the stronger choice. Which alternative fits depends on which of Meetily's limits matters to you.
@@ -41,7 +42,7 @@ A menu-bar app that detects the pattern of a real call: your microphone active p
 
 - **Capture:** microphone plus system audio. Audio only. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said".
-- **Summaries:** optional. A fully local model, or your own Gemini key (only transcript text is sent).
+- **Summaries:** optional. A fully local model, or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent).
 - **Account and price:** none, and free, with no recording limit.
 - **Requirements:** Apple Silicon, macOS 14.2 or later.
 

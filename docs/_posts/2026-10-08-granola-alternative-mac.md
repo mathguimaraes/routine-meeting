@@ -1,9 +1,10 @@
 ---
 title: "Granola alternative for Mac: free, local options that keep your audio on your Mac"
-seo_title: "Granola alternative for Mac: 7 free, local options"
+seo_title: "Granola alternatives for Mac (2026): 7 local, 4 free"
 categories: [blog]
 description: "Granola is bot-free and polished, but it sends audio to third-party providers and limits free history. Seven alternatives for Mac compared on where audio goes, price and what you give up, with dated sources."
 date: 2026-10-08
+last_modified_at: 2026-12-04
 faq:
   - q: "Is there a free alternative to Granola?"
     a: "Yes. Routine Meeting, Muesli, Meetily and Biscotti are free on a Mac, and Fathom has a free hosted plan."
@@ -70,7 +71,7 @@ A menu-bar app that detects the pattern of a real call: your microphone active p
 
 - **Capture:** microphone plus system audio. Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said".
-- **Summaries:** optional. A fully local model, or your own Gemini key (only transcript text is sent, never audio).
+- **Summaries:** optional. A fully local model, or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent, never audio).
 - **Search:** keyword search across meeting titles, attendee names and emails, summaries and transcripts.
 - **Account and price:** none, and free. No history limit.
 - **Requirements:** Apple Silicon, macOS 14.2 or later.
@@ -124,7 +125,7 @@ Basil AI, Humla, Anarlog, CraftNote, Wispr Notetaker and Circleback also appear 
 |---|---|---|---|---|---|---|---|
 | Bot in the call | No | No | No | No | No | No | No |
 | Speech recognition | Third-party providers | On your Mac | On your Mac | On your Mac | On your Mac | On your Mac | On your Mac |
-| Summary | Cloud (OpenAI, Anthropic) | Local model or your Gemini key | Not checked | Ollama or cloud | Local (Gemma) | Your keys or local | On-device (Local plan) |
+| Summary | Cloud (OpenAI, Anthropic) | Local model or your cloud API key | Not checked | Ollama or cloud | Local (Gemma) | Your keys or local | On-device (Local plan) |
 | Speaker labels | Not checked | You vs others | Not checked | Pro only | Per person | One speaker (beta docs) | Yes (Local plan) |
 | Detects calls automatically | Not checked | Yes, any app (asks before recording by default) | Not checked | Not checked | Not checked | Yes, listed apps | Yes, listed apps |
 | History limit | 30 days on free | None | None | None | None | None | None |
@@ -177,4 +178,5 @@ Many places require telling the other people that you are recording, and some re
 - Whisper Notes: [whispernotes.app/whisper-notes-vs-otter-ai](https://whispernotes.app/whisper-notes-vs-otter-ai)
 - Fathom: [fathom.ai/pricing](https://fathom.ai/pricing)
 - Fellow: [fellow.ai/pricing](https://fellow.ai/pricing)
+- Granola plan prices and the 30-day free history limit were re-checked on 2026-12-04 against Granola's own blog posts dated February 2026 ([plans](https://www.granola.ai/blog/granola-pricing-plans-features-roi), [pricing](https://www.granola.ai/blog/ai-meeting-notes-pricing-granola-costs-less-alternatives)). Other facts were not re-checked.
 - Lawsuit reports: Computerworld and Lifehacker (Aug 6, 2026), Forbes (Aug 21, 2026)

@@ -4,6 +4,7 @@ seo_title: "Transcribe meetings without a bot: 3 ways compared"
 categories: [blog]
 description: "Bot-free only describes how a meeting is captured, not where the audio goes. Three models compared (meeting bot, botless app, on-device), what other people see, and what consent still requires. Dated sources."
 date: 2026-10-08
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** you can transcribe a meeting without a bot joining the call. Apps do it by recording your computer's microphone and system audio, so nobody extra appears in the participant list. But "no bot" only describes **how the meeting is captured**. It says nothing about **where the audio is processed**, who else can read the notes, or whether the other people know. Three models exist: a **meeting bot** that joins the call, a **botless app** that records on your computer and processes in the cloud, and an **on-device app** that transcribes on your computer too. Whichever you pick, you still have to tell people you are recording.
@@ -57,7 +58,7 @@ There is also a fourth option that needs no extra app: the meeting platform's ow
 
 **On-device apps.** Capture and speech recognition both happen on your computer. Summaries are the part to check: some use a local model, some let you add your own cloud key.
 
-- **Routine Meeting:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option). Summaries use a local model or your own Gemini key, which sends only transcript text. Free, no account, closed source, Apple Silicon.
+- **Routine Meeting:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option). Summaries use a local model or your own API key (Gemini, Claude, ChatGPT or Perplexity), which sends only transcript text. Free, no account, closed source, Apple Silicon.
 - **MacWhisper:** local models. Its docs describe meeting recording as a beta.
 - **Biscotti, MacParakeet, Meetily:** local pipelines with different licenses and requirements. They are compared in [the private transcription guide]({{ '/blog/private-meeting-transcription-mac/' | relative_url }}).
 
@@ -117,7 +118,7 @@ A workable habit:
 
 **Does Routine Meeting label each speaker?** It separates your side from everyone else's. It does not name each person in a group call.
 
-**Does it work offline?** Recording and transcription run on your Mac and send no audio anywhere. The app makes a few small network calls when you are online (update check, an anonymous daily ping, model file checks), so fully offline use is not something this site has tested; see the [verify page]({{ '/verify/' | relative_url }}). A Gemini summary needs a connection.
+**Does it work offline?** Recording and transcription run on your Mac and send no audio anywhere. The app makes a few small network calls when you are online (update check, an anonymous daily ping, model file checks), so fully offline use is not something this site has tested; see the [verify page]({{ '/verify/' | relative_url }}). A cloud summary needs a connection.
 
 ## Sources (checked 2026-10-08)
 

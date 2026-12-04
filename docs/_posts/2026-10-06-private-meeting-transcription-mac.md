@@ -4,7 +4,7 @@ seo_title: "Private meeting transcription on Mac: 9 apps compared"
 categories: [blog]
 description: "Which Mac meeting transcribers keep audio on your device, which send text or audio to the cloud, and what each one costs. Compared with dated sources."
 date: 2026-10-06
-last_modified_at: 2026-10-08
+last_modified_at: 2026-12-04
 faq:
   - q: "Is it legal to record a meeting on my Mac?"
     a: "It depends on where you and the other participants are. Many jurisdictions require notice or consent from everyone. Ask first."
@@ -109,7 +109,7 @@ Routine Meeting is a menu-bar app that detects calls by itself. Instead of integ
 
 - **Capture:** your microphone plus system audio through a Core Audio tap (macOS 14.2 or later). No bot, no video, audio only. macOS shows its purple recording indicator while it records; that is the operating system and cannot be hidden.
 - **Transcription:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option). Your side and the other side are transcribed separately and labeled "What you said" and "What others said".
-- **Summaries:** optional. You can use your own Gemini API key (only the transcript text is sent, never audio), or a fully local model through MLX with no key, so the transcript stays on your Mac.
+- **Summaries:** optional. You can use your own API key (Gemini, Claude, ChatGPT or Perplexity; only the transcript text is sent, never audio), or a fully local model through MLX with no key, so the transcript stays on your Mac.
 - **Storage:** everything stays on your Mac. Old recordings are cleaned up after a number of days you choose, but only once a transcript exists. Transcripts and summaries are kept.
 - **Cost:** free, no account.
 
@@ -123,7 +123,7 @@ Limits, stated plainly:
 - It is **closed source**. If you need to audit the code, choose MacParakeet or Meetily.
 - Speaker labels are **you versus everyone else**, not a name per person. Biscotti does separate individual speakers.
 - No integrations (CRM, Slack, Notion) and no SOC 2 report.
-- If you turn on cloud summaries with a Gemini key, transcript text goes to Google. Use the local model if that is not acceptable.
+- If you turn on cloud summaries with an API key, transcript text goes to the provider you chose. Use the local model if that is not acceptable.
 
 ## Healthcare, legal and other regulated work
 
@@ -141,7 +141,7 @@ This is not legal advice.
 |---|---|---|---|---|---|---|
 | Bot joins the call | No | No | No | No | No | No |
 | Speech recognition | On your Mac | On your Mac (local models) | On your Mac | On your Mac | On your Mac | Third-party providers |
-| Summary | Local model, or your Gemini key | Your keys, or Ollama / LM Studio | Your chosen provider | Local (Gemma) | Ollama, or cloud | Cloud (OpenAI, Anthropic) |
+| Summary | Local model, or your cloud API key | Your keys, or Ollama / LM Studio | Your chosen provider | Local (Gemma) | Ollama, or cloud | Cloud (OpenAI, Anthropic) |
 | Speaker labels | You vs others | One speaker (beta docs) | You vs others | Per person | Pro only | Not checked |
 | Starts automatically | Detects any app; asks before recording by default | Yes, listed apps | Not checked | Not checked | Not checked | Calendar based, not checked |
 | Price | Free | Free tier; Pro 64 EUR once | Free | Free | Free; Pro paid | Not checked |

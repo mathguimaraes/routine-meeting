@@ -4,6 +4,7 @@ seo_title: "Best free no-bot meeting recorders for Mac (2026)"
 categories: [blog]
 description: "Seven free or mostly free Mac meeting recorders that do not send a bot into your call, compared on price limits, macOS version, local transcription and source code, from each project's own page."
 date: 2026-11-30
+last_modified_at: 2026-12-02
 itemlist:
   - Routine Meeting
   - Mumr

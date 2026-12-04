@@ -12,7 +12,7 @@ permalink: /methodology/
 
 # How we research and correct our comparisons
 
-*Last updated 2026-12-03.*
+*Last updated 2026-12-04.*
 
 Routine Meeting is a free Mac meeting recorder, and I build it. The comparison posts on this site compare it with other apps, including paid ones that do some things better. This page says how those posts are made, so you can judge how far to trust them, and it keeps a public log of mistakes.
 
@@ -62,6 +62,8 @@ If something about your app or about Routine Meeting is wrong, tell me through [
 | 2026-12-01 | Comparison posts and glossary | Some pages said Routine Meeting makes no network calls with local summaries, or works offline. It makes a few small calls (update check, anonymous daily ping, model downloads), and fully offline use is untested. | The pages now say audio never leaves the Mac, local summaries keep the transcript on it, and a few network calls exist. |
 | 2026-12-03 | README and security policy | Two lines still said nothing but an opted-in transcript could leave the Mac. | Both now mention the other network calls and link to the privacy page. |
 | 2026-12-01 | Privacy page | The page said model downloads happen when you choose or first use a transcription model. The app also downloads the on-device summary model, and it contacted the model host to check files each time a model loaded, even when the files were already on the Mac. | The page now names the summary model. The app loads models that are already on disk without contacting the model host, and the page says so. |
+| 2026-12-02 | Homepage, README and comparison posts | Pages said recording starts by itself. Since version 1.14 the app asks before recording by default. | The pages now say so and mention the setting that restores automatic recording. |
+| 2026-12-04 | Comparison posts, glossary, README and homepage | Several pages named Gemini as the only cloud option for summaries; Claude, ChatGPT and Perplexity are also supported. One homepage card still said local mode makes no cloud calls at all. The Granola post's page title said "7 free" options when four are free. | The pages now name all four providers, the card says transcripts stay on your Mac, and the title says 7 local, 4 free. |
 
 This log lists every correction since the comparison posts started on 2026-10-06, including small ones.
 

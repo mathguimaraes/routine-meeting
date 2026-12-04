@@ -4,6 +4,7 @@ seo_title: "How to transcribe a meeting on a Mac: 5 ways"
 categories: [blog]
 description: "Five ways to transcribe a meeting on a Mac: Notes or Voice Memos, QuickTime with an audio driver, a meeting bot, a desktop app, or a fully automatic app. What each hears, costs and sends away, with dated sources."
 date: 2026-10-11
+last_modified_at: 2026-12-04
 faq:
   - q: "Does a Mac have a built-in way to transcribe a meeting?"
     a: "Yes, Notes and Voice Memos can transcribe recordings on supported Macs. Per Apple, Notes needs an M1 chip or later and Voice Memos needs macOS 15 or later with Apple silicon. Neither is described as capturing the other side of a call."
@@ -83,7 +84,7 @@ The difference from way 4 is that you never press anything. Routine Meeting is a
 
 - **Capture:** microphone plus system audio. Audio only, never video. macOS shows its purple recording indicator.
 - **Transcription:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said".
-- **Summaries:** optional, from a local model or your own Gemini key (only transcript text is sent).
+- **Summaries:** optional, from a local model or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent).
 - **Storage:** on your Mac. Old audio is deleted after the number of days you set, but only once a transcript exists.
 - **Cost and requirements:** free, no account, Apple Silicon, macOS 14.2 or later. It is closed source and in public beta.
 

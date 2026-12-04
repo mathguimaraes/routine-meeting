@@ -4,6 +4,7 @@ seo_title: "Mac Voice Memos transcription vs a meeting recorder"
 categories: [blog]
 description: "Voice Memos can transcribe recordings on a Mac. Here is what Apple's own page says it does, what it does not say, and when a dedicated meeting recorder like Routine Meeting fits better."
 date: 2026-11-27
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** Voice Memos is a good free way to record and transcribe speech you capture yourself, such as a lecture, an interview in the room or a voice note. For video calls, Apple's page does not say it captures the other participants' audio, so a meeting recorder that takes system audio is the safer choice for calls.
@@ -27,7 +28,7 @@ The page does not state whether transcription runs on-device or in the cloud, wh
 - **It notices the call.** Routine Meeting watches for the mic plus system-audio pattern of a real call, in any app that makes sound, and prompts you to record, so you do not have to remember to open a recorder. Since 1.14 it asks first; a Settings switch makes it start by itself.
 - **It records both sides.** Per the README, mic and system audio are captured and split separately, so summaries can attribute what you said versus everyone else.
 - **Transcription stays on your Mac.** Parakeet v3 (optionally WhisperKit) runs locally, per the README. No bot joins the call and no account is needed.
-- **Meeting-shaped output.** Optional summaries and action items, using your own Gemini key (text only) or a local model.
+- **Meeting-shaped output.** Optional summaries and action items, using your own API key (Gemini, Claude, ChatGPT or Perplexity), text only, or a local model.
 
 ## When Voice Memos is enough
 

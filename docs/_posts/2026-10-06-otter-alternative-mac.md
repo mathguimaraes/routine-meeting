@@ -4,7 +4,7 @@ seo_title: "Otter alternative for Mac: local, no account, no minute caps"
 categories: [blog]
 description: "Otter now has a bot-free Mac app, so the real differences are where your audio goes, accounts, minute caps and price. Otter compared with Routine Meeting and five other Mac options, with dated sources."
 date: 2026-10-06
-last_modified_at: 2026-10-08
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** Otter is a strong choice for teams that want shared notes, integrations and a compliance report. If you are one person on a Mac who wants meeting transcription that stays on your machine, with no account and no minute cap, a local app is the better fit. Routine Meeting, MacWhisper, Biscotti, MacParakeet and echo99 all record and transcribe on the Mac. The common claim that "Otter makes a bot join your call" is out of date: Otter has had a bot-free desktop app for Mac since late 2025. The differences that remain are where audio is processed and stored, whether you need an account, and what you pay. If your main problem is Otter's free-plan limits or its price, the cost table below compares a year of each option, including one free cloud tool.
@@ -84,7 +84,7 @@ A menu-bar app that detects the pattern of a real call: your microphone active p
 
 - **Capture:** microphone plus system audio through a Core Audio tap (macOS 14.2 or later). Audio only, no video. macOS shows its purple recording indicator.
 - **Transcription:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), with your side and the other side transcribed separately and labeled "What you said" and "What others said".
-- **Summaries:** optional. Use a fully local model (no key, and the transcript stays on your Mac), or your own Gemini key, which sends the transcript text, never the audio.
+- **Summaries:** optional. Use a fully local model (no key, and the transcript stays on your Mac), or your own API key (Gemini, Claude, ChatGPT or Perplexity), which sends the transcript text, never the audio.
 - **Account and price:** none and free.
 - **Requirements:** Apple Silicon, macOS 14.2 or later.
 

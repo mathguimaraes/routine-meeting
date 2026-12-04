@@ -4,6 +4,7 @@ seo_title: "MacWhisper alternative for meetings on Mac"
 categories: [blog]
 description: "MacWhisper detects meetings and offers to record them, and you click Record. Routine Meeting asks before recording by default too, with an optional automatic mode. How they compare, with dated sources."
 date: 2026-10-21
+last_modified_at: 2026-12-04
 faq:
   - q: "Does MacWhisper record meetings?"
     a: "Yes. Per its docs it detects meetings in a list of apps and offers to record them, and the feature is in beta."
@@ -62,7 +63,7 @@ Meetings add three things a file does not: someone has to **start** the recordin
 - **Start:** it watches for the pattern of a real conversation, your microphone active plus audio from another app, and notices the call after a short delay (5 seconds by default, and only once it also hears audio from another app). Since 1.14 a small prompt asks whether to record and nothing is recorded until you tap Record; a Settings switch skips the prompt and starts automatically. There is no list of supported apps, so Slack huddles, Discord and FaceTime are covered too.
 - **Stop:** by default it ends when the meeting app lets go of the microphone and the system audio has been quiet for about 45 seconds. Auto-end is a setting you can turn off.
 - **Transcript:** Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said".
-- **Summaries:** optional, from a local model or your own Gemini key (only transcript text is sent).
+- **Summaries:** optional, from a local model or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent).
 - **Cost and requirements:** free, no account, Apple Silicon, macOS 14.2 or later.
 
 <figure class="post-figure">

@@ -4,6 +4,7 @@ seo_title: "Talat alternatives for Mac in 2026: 7 compared"
 categories: [blog]
 description: "Talat is a paid, on-device Mac meeting recorder with named speakers. Seven Mac alternatives compared on price, where audio goes, how recording starts and what you give up, with dated sources."
 date: 2026-10-23
+last_modified_at: 2026-12-04
 ---
 
 **Short answer:** if you like Talat's on-device approach but want something free, or need an older macOS, the closest options are Routine Meeting, Meetily, Muesli, Biscotti, MacWhisper, Hapi and Whisper Notes. Talat is a good product, and if you want **named speakers that carry across meetings**, built-in summaries and exports, it may be the right choice. Which alternative fits depends on which of Talat's limits matters to you.
@@ -40,7 +41,7 @@ A menu-bar app that detects the pattern of a real call: your microphone active p
 
 - **Capture:** microphone plus system audio. Audio only. macOS shows its purple recording indicator.
 - **Transcription:** on your Mac with Parakeet v3 (Whisper, through WhisperKit, is an option). Your side is labeled "What you said" and everyone else's "What others said".
-- **Summaries:** optional. A fully local model, or your own Gemini key (only transcript text is sent).
+- **Summaries:** optional. A fully local model, or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent).
 - **Account and price:** none, and free, with no recording limit.
 - **Requirements:** Apple Silicon, macOS 14.2 or later.
 

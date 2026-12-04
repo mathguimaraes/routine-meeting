@@ -4,7 +4,7 @@ seo_title: "Local AI meeting notes on a Mac: 8 apps compared"
 categories: [blog]
 description: "What actually runs on your Mac for meeting transcription and summaries, what still needs internet once, and how to test it in airplane mode. Compared with dated sources."
 date: 2026-10-06
-last_modified_at: 2026-10-08
+last_modified_at: 2026-12-04
 faq:
   - q: "Can a Mac do meeting transcription offline?"
     a: "Yes, with a local speech model. The models must be downloaded first."
@@ -49,9 +49,9 @@ A "local" meeting notes setup has three stages. Each can be local or cloud:
 
 ### Routine Meeting (free)
 
-Routine Meeting notices the pattern of a real call and, since 1.14, asks whether to record (a Settings switch makes it record automatically). Once you accept, it records your microphone and the system audio, then transcribes with Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), in two passes: your side and the other side, labeled separately. For summaries you choose a local model through MLX (Qwen2.5-3B, Llama-3.2-3B or Gemma-3-4B) or, optionally, your own Gemini key. The local path needs no key and keeps the transcript on your Mac (the app may still check model files with Hugging Face when a model loads and the Mac is online). Only one local model loads at a time, so an 8 GB Mac does not run out of memory.
+Routine Meeting notices the pattern of a real call and, since 1.14, asks whether to record (a Settings switch makes it record automatically). Once you accept, it records your microphone and the system audio, then transcribes with Parakeet v3 on your Mac (Whisper, through WhisperKit, is an option), in two passes: your side and the other side, labeled separately. For summaries you choose a local model through MLX (Qwen2.5-3B, Llama-3.2-3B or Gemma-3-4B) or, optionally, your own API key (Gemini, Claude, ChatGPT or Perplexity). The local path needs no key and keeps the transcript on your Mac (the app may still check model files with Hugging Face when a model loads and the Mac is online). Only one local model loads at a time, so an 8 GB Mac does not run out of memory.
 
-Limits: closed source, speaker labels are you versus everyone else (not one name per person), no integrations, and local summaries are weaker than Gemini's.
+Limits: closed source, speaker labels are you versus everyone else (not one name per person), no integrations, and local summaries are weaker than a large cloud model's.
 
 ### Biscotti (free, source-available)
 
@@ -91,7 +91,7 @@ Per its site, Hapi needs macOS 14 or later, says it is 100 percent local, auto-d
 | | Routine Meeting | Biscotti | MacParakeet | Meetily | Resonant |
 |---|---|---|---|---|---|
 | Speech to text | Local (Parakeet v3; Whisper optional) | Local (Whisper V3 Turbo) | Local | Local (Whisper / Parakeet) | Local, per its site |
-| Summary | Local MLX model, or Gemini key | Local (Gemma) | Your provider; local with Ollama / LM Studio | Ollama or cloud | Not stated |
+| Summary | Local MLX model, or your cloud API key | Local (Gemma) | Your provider; local with Ollama / LM Studio | Ollama or cloud | Not stated |
 | Works with Wi-Fi off | Yes, after models are downloaded | Yes, per its local claim | Yes if you use a local provider | Yes with Ollama | Yes, per its site |
 | Speaker labels | You vs others | Per person | You vs others | Pro only | Not stated |
 | Price | Free | Free | Free | Free; Pro paid | Not stated |
@@ -125,7 +125,7 @@ Searches for "offline speech to text for Mac" mostly return dictation and file t
 1. Install the app and open the setup guide. It explains each permission before it asks.
 2. Allow Microphone, then Screen and System Audio Recording. The second name sounds scary, but only audio is captured, never video or screen content. macOS will show its purple recording indicator while recording.
 3. Leave Launch at Login on, so it is running after a restart.
-4. At the last step, skip the Gemini key and choose the on-device model.
+4. At the last step, skip the cloud API key and choose the on-device model.
 5. Let the first model download finish while you are online. This is the only step that needs internet.
 6. Join a call. Detection notices the call after a short delay and asks whether to record (since 1.14; a Settings switch makes it start automatically). Recording stops when the call ends.
 
@@ -141,7 +141,7 @@ Do not trust the label. Test it:
 
 What always needs internet: downloading models, app updates, and any cloud summary you turn on. What should not: recording, transcription and a local summary.
 
-## Local summaries versus Gemini: the trade-off
+## Local summaries versus cloud summaries: the trade-off
 
 A small on-device model is private and works anywhere, but it is less reliable on long meetings, many speakers and subtle action items. A large cloud model writes better notes, at the cost of sending the transcript text (never the audio) to a provider. A reasonable middle path: use the local model for sensitive meetings and a cloud key for routine ones, and switch per need.
 

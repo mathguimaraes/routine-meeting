@@ -54,7 +54,7 @@ Short definitions of the terms that come up when you compare meeting recorders o
 
 **On-device summary.** A summary written by a language model running on your Mac. In Routine Meeting it defaults to Apple's built-in model, and the summary text stays on the Mac.
 
-**Cloud summary.** A summary written by a model on a vendor's servers. In Routine Meeting this is optional and uses your own Gemini key, so the transcript text (not the audio) goes to Google when you turn it on.
+**Cloud summary.** A summary written by a model on a vendor's servers. In Routine Meeting this is optional and uses your own API key (Gemini, Claude, ChatGPT or Perplexity), so the transcript text (not the audio) goes to that provider when you turn it on.
 
 **Bring your own key (BYOK).** You supply your own API key for a cloud AI service instead of paying the app maker for access. Usage is billed by that provider to you, and some providers have a free tier.
 
