@@ -253,3 +253,11 @@ Follow-ups (neutral, gave our URL):
 - Page facts the engines quote that need owner check: "asks before recording by default (since 1.14)", "raw audio deleted after 7 days by default", directory badges in footer.
 - Caveat: model self-explanations are unreliable (ChatGPT agreed with a leading question and invented a ranking). The stated source mix is the most trustworthy part because Claude listed the pages it saw.
 Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own network-traffic write-up for /verify/, owner real-incognito reruns of the same query.
+
+## 2026-12-07 Task 1 (owner OK "go ahead with task 1"), Search Console, read plus requested actions
+- Sitemap: old "/sitemap.xml" entry still "Couldn't fetch", Last read 11/30, 0 pages. Removed it and resubmitted with the full property path (sitemap.xml) on 2026-12-07: "Sitemap submitted successfully", but the new row immediately shows "Couldn't fetch" again.
+- Live Test on https://mathguimaraes.github.io/routine-meeting/sitemap.xml: "URL is available to Google, page can be indexed". So Google can fetch the file; the "Couldn't fetch" status is a Search Console reporting quirk or delay (inference, not proven). It often clears within days for new properties; recheck 2026-12-10.
+- URL Inspection: list post still "URL is unknown to Google" 6 days after the 2026-12-01 request; Live Test says available to Google, 1 valid Breadcrumbs item detected (our new JSON-LD works). Not re-requested (Google says repeats do not change queue position).
+- Slack/FaceTime/Discord post, /methodology/, /updates/: all "URL is unknown to Google". Indexing requested for all three on 2026-12-07 (confirmed "added to priority crawl queue"). Requests used today: 3 of about 10.
+- Pattern: pages indexed earlier (home, glossary, verify, talat, meetily) were found by crawling; Google appears slow to discover newer URLs, which fits a low-authority project page with few inbound links (inference).
+- Next: recheck 2026-12-10 (sitemap status and the 4 requested URLs). Internal links from the homepage to the list post and updates page could help discovery (check, needs owner OK for homepage edits).
