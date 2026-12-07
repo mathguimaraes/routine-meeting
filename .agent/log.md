@@ -240,3 +240,16 @@ Decisions open for owner: unchanged (Search Console recheck, submission kit, lis
 - Conclusion: my signed-in and temporary-chat appearances (2026-12-02 and 2026-12-07) are contaminated by account memory and history, since temporary chats can still reference memory. The clean (incognito) result is the real one: we are NOT in the answer for a stranger. Do not count signed-in appearances as ranking.
 - ChatGPT's own account of the page mentions "asks before recording by default" and "7-day raw audio deletion": check that the homepage wording matches the app (owner to confirm).
 - Interrupted before Gemini and Claude runs and the neutral follow-up on signals.
+
+## 2026-12-07 engine runs in agent Chrome (query "best no bot meeting recorder app for mac"; ChatGPT temporary chat and Gemini temporary chat are signed in so memory may apply; Claude incognito has no memory)
+Main query results:
+- ChatGPT temp chat run 1 (earlier same day): MacWhisper, Granola, Meetily, Superwhisper, Jamie + "One more option: Routine Meeting" (said it would put us first). Run 2 (fresh temp chat): Nootle, MacWhisper, Granola, Notta, Corder; Routine Meeting ABSENT. Owner's real incognito ChatGPT: absent. So signed-in/temp appearances are unstable and likely memory-affected.
+- Gemini temp chat: Granola, MacWhisper, Meetily/LUCI, Scribbl, Krisp; sources echo99, NoteOwl, Scribbl, Dictanta. ABSENT.
+- Claude incognito (web search on): Granola, Fathom, Circleback, Superwhisper, Notion AI, Otter/Fireflies. ABSENT. Self-reported source mix: almost all vendor-authored comparison pages (Circleback, Wispr Flow, Superwhisper, Fireflies, Fathom, Granola), a Setapp roundup, Tactiq listicle, Airmeet post, App Store listing, one independent blog. No Reddit/HN, no G2/Capterra data, no tech press.
+Follow-ups (neutral, gave our URL):
+- All three read the page and said we belong (ChatGPT: rank 1 by its criteria; Gemini: alongside Meetily/echo99; Claude: niche pick next to Superwhisper, not above Granola/Fathom). So comprehension and fit are fine; the gap is retrieval (we are not in what their searches return) and third-party corroboration.
+- Claude: search never surfaced our page; biggest gaps = independent mentions (Mac outlets, r/macapps, HN, Product Hunt, Setapp), presence on vendor roundup pages, a third-party network test of the privacy claim (closed source), review profiles (G2, Capterra, Mac App Store). Self-listed directory badges (neeed, Findly, StartupTrusted) count for little.
+- Gemini guesses/unverified on page: audio retention default, remote-speaker naming, edge-case reliability. ChatGPT: weakness = no named remote speakers, language drift; unknown = accuracy, long-meeting performance, privacy vs network traffic.
+- Page facts the engines quote that need owner check: "asks before recording by default (since 1.14)", "raw audio deleted after 7 days by default", directory badges in footer.
+- Caveat: model self-explanations are unreliable (ChatGPT agreed with a leading question and invented a ranking). The stated source mix is the most trustworthy part because Claude listed the pages it saw.
+Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own network-traffic write-up for /verify/, owner real-incognito reruns of the same query.
