@@ -4,6 +4,30 @@ title: Glossary of Mac meeting recording and transcription terms
 seo_title: Glossary of meeting transcription terms
 description: "Plain definitions of the terms used when comparing Mac meeting recorders: on-device transcription, botless recording, system audio capture, speaker labels, notarization and more."
 permalink: /glossary/
+defined_terms:
+  - "Meeting bot"
+  - "Botless recording"
+  - "System audio capture"
+  - "Microphone track"
+  - "App-agnostic detection"
+  - "Menu-bar app"
+  - "On-device transcription"
+  - "Whisper"
+  - "WhisperKit"
+  - "Parakeet"
+  - "Dictation"
+  - "Apple Silicon"
+  - "Speaker labels"
+  - "Diarization"
+  - "Transcript"
+  - "On-device summary"
+  - "Cloud summary"
+  - "Bring your own key (BYOK)"
+  - "Local LLM"
+  - "Signed and notarized"
+  - "Closed source"
+  - "Public beta"
+  - "Retention"
 ---
 
 <article class="post" markdown="1">

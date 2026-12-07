@@ -10,6 +10,7 @@ permalink: /llms.txt
 - [Home](https://mathguimaraes.github.io/routine-meeting/): what the app does and how to install it
 - [Methodology](https://mathguimaraes.github.io/routine-meeting/methodology/): how recording and transcription work
 - [Privacy](https://mathguimaraes.github.io/routine-meeting/privacy/): what stays on the Mac
+- [FAQ](https://mathguimaraes.github.io/routine-meeting/faq/): short answers on price, open source, offline use, Zoom without a bot, FaceTime and requirements
 - [Verify it yourself](https://mathguimaraes.github.io/routine-meeting/verify/): check notarization and network behavior on your own Mac
 - [Glossary](https://mathguimaraes.github.io/routine-meeting/glossary/): terms used in on-device meeting transcription
 - [v1.14: connect AI apps, ask before recording](https://mathguimaraes.github.io/routine-meeting/updates/v1-14-connect-ai-apps/): latest release notes

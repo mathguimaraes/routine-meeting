@@ -282,3 +282,11 @@ Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own
 ## 2026-12-07 Indexing requested for the Biscotti post (owner OK: "yes")
 - URL Inspection before: "URL is not on Google", URL unknown, no referring sitemaps detected (the sitemap listing is still the "Couldn't fetch" one).
 - Clicked Request Indexing for /blog/biscotti-alternative-mac/: "Indexing requested, URL was added to a priority crawl queue." Recheck on 2026-12-10 with the other requested URLs.
+
+## 2026-12-07 Website tasks batch (owner: "go ahead with all the tasks related to website only")
+- Task 20 + 25: homepage section #choose "Which Mac meeting recorder should I choose?" (links: list post, Biscotti post, open-source post, FAQ, verify, glossary, methodology); nav link "Choosing"; Biscotti and open-source posts added to the Guides list.
+- Task 21: default layout now emits BreadcrumbList on non-home pages, FAQPage from `faq:` and DefinedTermSet from `defined_terms:`; glossary lists its 23 terms.
+- Task 22: one hub page /faq/ (8 answer-first questions with FAQPage schema) instead of one page per question; footer link, sitemap and llms.txt entries. Reading: a hub is cheaper to keep accurate than 5 thin pages.
+- Task 23: "Routine Meeting for Mac" added as alternateName in WebSite and SoftwareApplication JSON-LD and used in the homepage choosing section.
+- Task 14: seven translated homepages: removed "no server" from heading and description, replaced "nothing leaves your device" with "your audio never leaves your Mac". Logged in methodology corrections.
+- Not done: 18 (needs owner confirmation of defaults), 24 (alternative pages; needs vendor-page reads).
