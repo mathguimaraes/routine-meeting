@@ -36,7 +36,7 @@ itemlist:
 |---|---|---|---|---|
 | **Routine Meeting** | Free, no account, no limits on recordings, minutes or meetings | 14.2+, Apple Silicon | On your Mac (Parakeet v3, Whisper optional) | Closed, signed and notarized |
 | [Mumr](https://mumr.app/) | Mac price not stated on its page; no free-tier limits listed | 15+, Apple silicon recommended | On your Mac, works offline (Apple Speech, WhisperKit or Parakeet) | Not open source |
-| [Nootle](https://nootle.ai/) | Core features free, no account; Pro is $5 a month, $40 a year or $99 once; no free caps listed | 14+, Apple Silicon only | On your Mac (Parakeet), works without internet | Open source (MIT) |
+| [Nootle](https://nootle.ai/) | Core features free, no account; Pro was listed at $2.99 a month, $29.99 a year or $49.99 once on 2026-12-07; no free caps listed | 14+, Apple Silicon only | On your Mac (Parakeet), works without internet | Open source (MIT) |
 | [Amanu](https://github.com/gsamat/amanu) | No price on the repository page I read | 14.2+; on-device transcription needs Apple Silicon | On your Mac (Parakeet, Whisper or GigaAM); models download first | Open source (MIT) |
 | [Narada](https://www.getnarada.app/) | Recording and transcription free with no minute or meeting limit; on-device AI free on Apple Silicon; Pro AI from $6.99 a month | 15.6+; Intel can record and transcribe | On your Mac (Parakeet TDT v3), 25 European languages | Not stated on the page I read |
 | [Transcripted](https://github.com/r3dbars/transcripted) | Free, no account | 26 (Tahoe) or later, Apple silicon | On your Mac, models included, 25 European languages by default | Open source (MIT) |
