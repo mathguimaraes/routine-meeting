@@ -4,7 +4,16 @@ seo_title: "Best free no-bot meeting recorders for Mac (2026)"
 categories: [blog]
 description: "Seven free or mostly free Mac meeting recorders that do not send a bot into your call, compared on price limits, macOS version, local transcription and source code, from each project's own page."
 date: 2026-11-30
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-07
+faq:
+  - q: "Is Routine Meeting really free, with no limits?"
+    a: "Yes. Routine Meeting is free, with no caps on recordings, minutes or meetings (owner statement, 2026-11-30). It is in public beta."
+  - q: "Does Routine Meeting send a bot into my call?"
+    a: "No. It records the microphone and system audio on your Mac, so nothing joins the meeting."
+  - q: "What does Routine Meeting need to run?"
+    a: "An Apple Silicon Mac on macOS 14.2 or later."
+  - q: "Is Routine Meeting open source?"
+    a: "No. The source is closed by the author's choice. The GitHub repository holds downloads, the update feed and this website."
 itemlist:
   - Routine Meeting
   - Mumr
@@ -19,7 +28,7 @@ itemlist:
 
 *Disclosure: I build Routine Meeting, a free macOS app in public beta (Apple Silicon, macOS 14.2+). It is in the table so you can compare it, and it is the one I know best. I did not install or test the other apps. Every fact about them is what their own page said on **2026-11-30**, with a link. Pages change, so check the link before you decide. [How I research and correct these pages](/routine-meeting/methodology/).*
 
-*Last updated: 2026-11-30.*
+*Last updated: 2026-12-07.*
 
 ## The comparison
 
@@ -50,6 +59,16 @@ itemlist:
 - **Narada:** you want unlimited free recording and transcription and may pay for cloud AI later.
 - **Transcripted:** you are on macOS 26 and want plain Markdown files you can feed to your own AI.
 - **echo99:** you want separate recordings of your voice and the others, on Apple silicon or Intel.
+
+## Quick answers about Routine Meeting
+
+**Is Routine Meeting really free, with no limits?** Yes. Routine Meeting is free, with no caps on recordings, minutes or meetings (owner statement, 2026-11-30). It is in public beta.
+
+**Does Routine Meeting send a bot into my call?** No. It records the microphone and system audio on your Mac, so nothing joins the meeting.
+
+**What does Routine Meeting need to run?** An Apple Silicon Mac on macOS 14.2 or later.
+
+**Is Routine Meeting open source?** No. The source is closed by the author's choice. The GitHub repository holds downloads, the update feed and this website.
 
 ## What I did not test
 
