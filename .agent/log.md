@@ -292,3 +292,9 @@ Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own
 - Not done: 18 (needs owner confirmation of defaults), 24 (alternative pages; needs vendor-page reads).
 - Task 24 (partly): added alternative pages for Nootle, HyNote and Mumr from each vendor's own page (read 2026-12-07; WebFetch, may be stored copies). Not written: Superwhisper (page gives no minimum macOS, unclear pricing, meeting details thin) and Corder (no vendor page reached). Corrected the Nootle price in the list post (page now says $2.99 a month, $29.99 a year, $49.99 once; the list post said $5, $40, $99). Pages added to sitemap, llms.txt and the homepage Guides list.
 - Live check (Chrome DOM read, 2026-12-07): homepage has #choose; /faq/ has BreadcrumbList + FAQPage; glossary BreadcrumbList + DefinedTermSet; verify BreadcrumbList; new alternative posts live. Found a bug: posts showed FAQPage twice (default layout block also fired). Fixed by limiting the default-layout FAQPage block to page.layout == 'default'.
+
+## 2026-12-07 Indexing requested for five more URLs (owner OK: "go ahead")
+- Search Console URL Inspection before: /faq/, the Nootle, HyNote and Mumr alternative posts were "URL is not on Google, unknown to Google, no referring sitemaps detected". The homepage was "URL is on Google, Page is indexed" (so Google had a version, not necessarily the new one).
+- Request Indexing clicked for /faq/, /blog/nootle-alternative-mac/, /blog/hynote-alternative-mac/, /blog/mumr-alternative-mac/ and the homepage; each returned "Indexing requested, added to a priority crawl queue" (Nootle showed "Indexing requested" on the page after a live test).
+- ChatGPT or other crawlers: not observable; no server logs on GitHub Pages.
+- Recheck on 2026-12-10: sitemap status plus the 9 requested URLs (list post, Slack, methodology, updates, Biscotti, FAQ, Nootle, HyNote, Mumr) and homepage.
