@@ -267,3 +267,9 @@ Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own
 - I chose a Biscotti page, not a second "free meeting recorder mac" page, because the 2026-11-30 list post already targets that query and a twin page would compete with it.
 - Biscotti facts are from a stored copy of its README (retrieved 2026-10-12 per the fetch tool) and releases page (retrieved 2026-12-07, undated, shows v1.0.0 and v1.1.0 pre-release), plus AlternativeTo snippet. GitHub API for the repo was not enabled in this session. Owner should be aware facts may be stale (macOS 15+, 16 GB RAM, PolyForm Perimeter 1.0.1).
 - Google rank for "free meeting recorder mac" was NOT read (it needs the owner's Chrome or a non-Chrome browser I do not have this session).
+
+## 2026-12-07 Task 11 test read (no Chrome, no browser available; WebSearch tool, NOT Google, so order is that tool's)
+- The desktop built-in browser was not available in this session, so no Google SERP read was possible without the owner's Chrome.
+- "free meeting recorder mac": results were mostly Mac App Store listings (Meeting-Rec, Narada, Recmo, Distavo, Proudfrog, Recordr, MPT Recorder), a Product Hunt page for Corder, AlternativeTo pages (Biscotti, Meetings Recorder, KediMeet), indie hackers (autorec), Notta, Setapp (Talat), Zight help, Wispr. No blog comparison page ranked in the top results of this tool.
+- "Biscotti alternative mac meeting recorder": results were AlternativeTo "Biscotti Alternatives" pages (about 67 alternatives, paged), libhunt, sourceforge mirror. Whether Routine Meeting is on the AlternativeTo list was not visible.
+- Reading (inference): both queries are served by listing and directory pages (App Store, AlternativeTo, Product Hunt), so a blog comparison page is a weak lever by itself; a directory presence (AlternativeTo listing, Mac App Store, Product Hunt) is the likely lever. Fits owner tasks 6 and 19.
