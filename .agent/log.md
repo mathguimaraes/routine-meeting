@@ -278,3 +278,7 @@ Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own
 - "free meeting recorder mac": Routine Meeting NOT on page 1 (about 10 organic results plus sponsored: Wispr Flow, Granola, Fireflies, MeetGeek). Organic: App Store Meeting Recorder, getweeve.io (Jul 2026), Fathom, echo99.app, BuildBetter blog (Mar 2026), App Store Minutes, HyNote, Epilude (Sep 2026), Owll (Nov 2026). Several are vendor roundups, same pattern as the AI-engine audit. Page 2 not read.
 - "biscotti alternative mac": our Meetily post (/meetily-alternative-mac, dated Oct 23) IS on page 1, listing Biscotti among options; AlternativeTo, r/macapps Yogurt thread, VibeAlt, awesome-mac, LibHunt, SaaSHub, SourceForge also present. The new Biscotti post (published 12-07) did not appear yet (not indexed; indexing not requested).
 - Reading (inference): an existing post can already catch Biscotti-name queries, so the new post may help only once indexed. For the generic query the page 1 is vendor roundups, so a roundup from us would need to out-rank them.
+
+## 2026-12-07 Indexing requested for the Biscotti post (owner OK: "yes")
+- URL Inspection before: "URL is not on Google", URL unknown, no referring sitemaps detected (the sitemap listing is still the "Couldn't fetch" one).
+- Clicked Request Indexing for /blog/biscotti-alternative-mac/: "Indexing requested, URL was added to a priority crawl queue." Recheck on 2026-12-10 with the other requested URLs.
