@@ -23,6 +23,7 @@ permalink: /llms.txt
 - [Otter alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/otter-alternative-mac/)
 - [MacWhisper alternative for meetings](https://mathguimaraes.github.io/routine-meeting/blog/macwhisper-alternative-for-meetings/)
 - [Talat alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/talat-alternative-mac/)
+- [Biscotti alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/biscotti-alternative-mac/)
 - [Meetily alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/meetily-alternative-mac/)
 - [Meeting bot vs no bot vs on-device](https://mathguimaraes.github.io/routine-meeting/blog/meeting-bot-vs-no-bot-vs-on-device/)
 - [Private meeting transcription on Mac](https://mathguimaraes.github.io/routine-meeting/blog/private-meeting-transcription-mac/)

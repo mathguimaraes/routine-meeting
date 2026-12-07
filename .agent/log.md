@@ -261,3 +261,9 @@ Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own
 - Slack/FaceTime/Discord post, /methodology/, /updates/: all "URL is unknown to Google". Indexing requested for all three on 2026-12-07 (confirmed "added to priority crawl queue"). Requests used today: 3 of about 10.
 - Pattern: pages indexed earlier (home, glossary, verify, talat, meetily) were found by crawling; Google appears slow to discover newer URLs, which fits a low-authority project page with few inbound links (inference).
 - Next: recheck 2026-12-10 (sitemap status and the 4 requested URLs). Internal links from the homepage to the list post and updates page could help discovery (check, needs owner OK for homepage edits).
+
+## 2026-12-07 Task 11 (owner OK; research without the owner's Chrome, WebSearch and WebFetch only)
+- Published docs/_posts/2026-12-07-biscotti-alternative-mac.md (/blog/biscotti-alternative-mac/): Biscotti vs Routine Meeting, answer-first, table, FAQ schema, sources with retrieval dates, "What I did not test". Added to sitemap.xml and llms.txt.
+- I chose a Biscotti page, not a second "free meeting recorder mac" page, because the 2026-11-30 list post already targets that query and a twin page would compete with it.
+- Biscotti facts are from a stored copy of its README (retrieved 2026-10-12 per the fetch tool) and releases page (retrieved 2026-12-07, undated, shows v1.0.0 and v1.1.0 pre-release), plus AlternativeTo snippet. GitHub API for the repo was not enabled in this session. Owner should be aware facts may be stale (macOS 15+, 16 GB RAM, PolyForm Perimeter 1.0.1).
+- Google rank for "free meeting recorder mac" was NOT read (it needs the owner's Chrome or a non-Chrome browser I do not have this session).
