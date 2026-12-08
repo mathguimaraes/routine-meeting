@@ -298,3 +298,17 @@ Next: independent corroboration (tasks 6, 7, 8 on owner list), a third-party/own
 - Request Indexing clicked for /faq/, /blog/nootle-alternative-mac/, /blog/hynote-alternative-mac/, /blog/mumr-alternative-mac/ and the homepage; each returned "Indexing requested, added to a priority crawl queue" (Nootle showed "Indexing requested" on the page after a live test).
 - ChatGPT or other crawlers: not observable; no server logs on GitHub Pages.
 - Recheck on 2026-12-10: sitemap status plus the 9 requested URLs (list post, Slack, methodology, updates, Biscotti, FAQ, Nootle, HyNote, Mumr) and homepage.
+
+## 2026-12-08 (Tuesday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; latest release v1.14.0 (2026-12-02): 5 DMG, 1 .mcpb downloads; v1.13.0 DMG 14 (GitHub API, 2026-12-08). README still says macOS 14.2+.
+- Live site: curl refused by the sandbox proxy (CONNECT 403); live render UNVERIFIED. No Google or Search Console access.
+- WebSearch (extended, not Google, 2026-12-08): brand query returned our repo, releases, homepage (with the pre-11-30 title, so that tool's copy is old) and 3 posts. A "Granola alternative" query returned our Granola post 4th of 9 links. No third-party mention of the app seen. No Reddit threads returned (task 2 still blocked).
+- Meetily README (WebFetch copy stored 2026-11-29): still MIT, speaker identification PRO, no minimum macOS stated; "diarization planned" not found. talat.app fetch failed (permission unanswered). Setapp's Talat page: macOS 15.0+, from $9/month there.
+- Repo errors found: Talat and Meetily tables and the Talat figure still said Routine Meeting needs macOS 13 (the 11-16 correction had claimed this fixed). Several posts and one figure still said recording starts by itself (missed on 12-02).
+Did (commit 4eadaf0): fixed both errors; two corrections-log rows; FAQ schema on Meetily, Talat, Otter and Zoom posts (copied from the visible FAQ; edit both together); links from the Meetily, Talat and Otter posts to the list post, and from Meetily to the Biscotti post; Meetily repo link updated; dates and sitemap lastmod set to 2026-12-08. How-to post title now ends "to automatic call detection" (title change, reported to owner).
+Why: a wrong requirement tells readers and AI engines that older Macs work, and the Meetily post was on Google page 1 for "biscotti alternative mac" (12-07 read). Talat and Meetily are indexed (12-01), so links from them may help Google find the newer pages (inference).
+Verified: remote main = 4eadaf0; Pages build and deploy succeeded.
+Not done: translated pages not rechecked for these two errors in non-English wording; Talat facts not rechecked on its own site.
+Next: 2026-12-10 recheck of sitemap status and the requested URLs (needs owner's Chrome). Then task 16 (tagline) and a script-style grep of facts (macOS version, start behavior) after any product change.
+Decisions open for owner: unchanged.
