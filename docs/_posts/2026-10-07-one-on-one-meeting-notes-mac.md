@@ -4,7 +4,7 @@ seo_title: "1:1 meeting notes on Mac: record and transcribe privately"
 categories: [blog]
 description: "Planning tools like Fellow and Lattice run your 1:1s; recorders like Routine Meeting write them up. How they differ, what each costs, and how to record a 1:1 on a Mac without a bot and without sending audio away."
 date: 2026-10-07
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 **Short answer:** two kinds of app are sold for 1:1s, and they solve different problems. **Planning tools** (Fellow, Lattice, 15Five, Windmill and similar) hold the shared agenda, goals and follow-ups. **Recorders** (Routine Meeting, Granola, MacWhisper, Biscotti) capture what was said and write the notes for you. If you manage people on a Mac and want the conversation itself written up without a bot in the call, use a recorder. If you want a shared agenda and review history with your team, use a planning tool. Many managers use both. Because a 1:1 often contains performance feedback, where the audio goes matters more than for most meetings.
@@ -112,7 +112,7 @@ The honest baseline. In Reddit threads on "what tools do you use for 1:1s", many
 
 ## Which one should you pick?
 
-- **You are a manager, you want 1:1 notes kept private on your Mac, and nobody else needs access:** a local recorder. Routine Meeting if you want it to start with every call in any app, Biscotti if you want per-person labels and a fully local summary and have a recent Mac.
+- **You are a manager, you want 1:1 notes kept private on your Mac, and nobody else needs access:** a local recorder. Routine Meeting if you want it to notice calls in any app, Biscotti if you want per-person labels and a fully local summary and have a recent Mac.
 - **You want a shared agenda, goals and review history across the team:** Fellow or another planning tool, accepting cloud storage.
 - **You want a polished notepad and are fine with cloud processing:** Granola.
 - **You also transcribe many recordings and dictate:** MacWhisper.
@@ -123,7 +123,7 @@ The honest baseline. In Reddit threads on "what tools do you use for 1:1s", many
 1. **Install and grant permissions.** Microphone, then Screen and System Audio Recording. The second name sounds scary, but only audio is captured.
 2. **Pick your summary mode.** Choose the on-device model if the conversation is sensitive, or add a cloud API key for better summaries on routine ones.
 3. **Ask first.** Tell the other person you will record and why, and say they can say no.
-4. **Join the call.** Recording starts after a short delay and stops when the call ends.
+4. **Join the call.** After a short delay a prompt asks whether to record (or recording starts by itself if you turned the prompt off in Settings). It stops when the call ends.
 5. **Read the summary and action items.** Edit before you share anything, and send commitments to the other person yourself.
 6. **Let old audio clear.** Set the retention days so recordings do not pile up. Transcripts remain.
 

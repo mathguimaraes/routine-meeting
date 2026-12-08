@@ -4,7 +4,20 @@ seo_title: "Meetily alternatives for Mac in 2026: 7 compared"
 categories: [blog]
 description: "Meetily is a free, open-source, local meeting assistant. Seven Mac alternatives compared on setup, speaker labels, how recording starts and price, with dated sources."
 date: 2026-10-23
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
+faq:
+  - q: "Is Meetily free?"
+    a: "The Community Edition is free and open source (MIT). There is also a paid PRO tier, per its GitHub page."
+  - q: "Is Meetily private?"
+    a: "Per its page, transcription is local. Summaries can run locally through Ollama, or go to a cloud provider if you add a key, so check which one you select."
+  - q: "Does Meetily label speakers?"
+    a: "Its page lists speaker identification as a PRO feature, so check the current version."
+  - q: "Is there an open-source Meetily alternative?"
+    a: "Muesli is open source. Biscotti is source-available."
+  - q: "Is there a Meetily alternative that starts by itself?"
+    a: "Routine Meeting detects calls and stops automatically; since 1.14 it asks before recording by default, and a Settings switch makes it start by itself. Talat starts from detected calls or your calendar."
+  - q: "Does Meetily work on Windows?"
+    a: "Per its page, yes. Several alternatives above are Mac only."
 ---
 
 **Short answer:** if you like Meetily's local approach but want less setup, or an app that detects calls by itself, the closest Mac options are Routine Meeting, Talat, Muesli, Biscotti, MacWhisper, Hapi and Whisper Notes. Meetily is a good product, and if you value **open source (MIT) and the choice of your own transcription and summary models**, it is the stronger choice. Which alternative fits depends on which of Meetily's limits matters to you.
@@ -16,7 +29,7 @@ last_modified_at: 2026-12-04
 Per Meetily's GitHub page, these are the limits people most often hit:
 
 1. **Setup.** More model choices means more decisions: transcription model, summary model, and for Ollama a separate install.
-2. **Speaker labels.** Speaker identification is listed as a PRO feature, with diarization described as planned.
+2. **Speaker labels.** Speaker identification is listed as a PRO feature.
 3. **Starting a recording.** The page does not say how recording starts, so check whether it begins by itself.
 4. **PRO features not yet shipped.** Several, such as chat with meetings and calendar integration, are marked "Coming Soon".
 5. **Windows needs AVX2.** Not relevant on a Mac, but worth knowing if you share a setup with Windows users.
@@ -91,14 +104,14 @@ Per its site, transcribes fully on the device, supports offline meeting recordin
 | Source | MIT | Closed | Closed | Open source | Source-available | Closed |
 | Starts automatically | Not stated | Detects any app; asks before recording by default | Calls or calendar | Not checked | Not checked | Notification, you click |
 | Speakers | PRO (per README) | You vs others | Named, remembered | Not checked | Per person | One speaker (beta docs) |
-| Minimum macOS | Not checked | 13 | 15 | Not checked | 15 | Not checked |
+| Minimum macOS | Not stated | 14.2 | 15 | Not checked | 15 | Not checked |
 
 "Not checked" and "Not stated" mean I did not find it and will not guess.
 
 ## Which should you pick?
 
 - **You want open code you can read or change:** stay with Meetily, or try Muesli.
-- **You want the least setup and an automatic start in any app:** Routine Meeting.
+- **You want little setup and call detection in any app:** Routine Meeting.
 - **You want named speakers and exports, and will pay:** Talat.
 - **You want per-person speakers locally and have macOS 15:** Biscotti.
 - **You prefer paying once:** MacWhisper, Whisper Notes or Hapi.
@@ -109,7 +122,7 @@ Per its site, transcribes fully on the device, supports offline meeting recordin
 2. **Run both for a week.** Keep Meetily while you test an alternative on your own calls.
 3. **Check your OS first.** Biscotti needs macOS 15, Talat macOS 15, Hapi macOS 14, Routine Meeting macOS 14.2.
 
-For more, see our [Granola alternative guide]({{ '/blog/granola-alternative-mac/' | relative_url }}), [local and offline AI meeting notes]({{ '/blog/local-ai-meeting-notes-mac/' | relative_url }}) and [private meeting transcription]({{ '/blog/private-meeting-transcription-mac/' | relative_url }}).
+For more, see the [list of free no-bot meeting recorders for Mac]({{ '/blog/best-free-no-bot-meeting-recorders-mac-2026/' | relative_url }}), the [Biscotti comparison]({{ '/blog/biscotti-alternative-mac/' | relative_url }}), our [Granola alternative guide]({{ '/blog/granola-alternative-mac/' | relative_url }}), [local and offline AI meeting notes]({{ '/blog/local-ai-meeting-notes-mac/' | relative_url }}) and [private meeting transcription]({{ '/blog/private-meeting-transcription-mac/' | relative_url }}).
 
 ## Before you record anything
 
@@ -131,7 +144,7 @@ Recording laws depend on where you and the others are, and many places require e
 
 ## Sources (checked 2026-10-06 to 2026-10-23)
 
-- Meetily: [github.com/Zackriya-Solutions/meeting-minutes](https://github.com/Zackriya-Solutions/meeting-minutes)
+- Meetily: [github.com/Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily), rechecked 2026-12-08 (copy stored 2026-11-29)
 - Talat: [talat.app](https://talat.app/)
 - Muesli: [muesli.works](https://muesli.works)
 - Biscotti: [github.com/scosman/Biscotti](https://github.com/scosman/Biscotti)

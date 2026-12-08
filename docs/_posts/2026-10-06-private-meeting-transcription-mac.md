@@ -4,7 +4,7 @@ seo_title: "Private meeting transcription on Mac: 9 apps compared"
 categories: [blog]
 description: "Which Mac meeting transcribers keep audio on your device, which send text or audio to the cloud, and what each one costs. Compared with dated sources."
 date: 2026-10-06
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 faq:
   - q: "Is it legal to record a meeting on my Mac?"
     a: "It depends on where you and the other participants are. Many jurisdictions require notice or consent from everyone. Ask first."
@@ -155,7 +155,7 @@ This is not legal advice.
 - **You want the most local, no setup:** Biscotti, if your Mac is on macOS 15 with enough RAM. Otherwise Routine Meeting with the local model.
 - **You want open source you can audit:** MacParakeet (GPL-3.0) or Meetily (MIT).
 - **You also transcribe lots of files and dictate:** MacWhisper.
-- **You want it to start with every call, in any app, without picking apps from a list:** Routine Meeting.
+- **You want it to notice calls in any app, without picking apps from a list:** Routine Meeting.
 - **You need sharing, integrations or a SOC 2 report:** a hosted tool such as Granola, accepting that audio goes to third-party providers.
 
 ## A quick checklist before you trust any "private" claim

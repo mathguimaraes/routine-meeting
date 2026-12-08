@@ -4,7 +4,20 @@ seo_title: "Talat alternatives for Mac in 2026: 7 compared"
 categories: [blog]
 description: "Talat is a paid, on-device Mac meeting recorder with named speakers. Seven Mac alternatives compared on price, where audio goes, how recording starts and what you give up, with dated sources."
 date: 2026-10-23
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
+faq:
+  - q: "Is Talat free?"
+    a: "Free for 10 hours of recording. After that you cannot start new recordings without a paid plan ($89 a year or $189 once, per its site)."
+  - q: "Is Talat private?"
+    a: "Per its site, transcription runs locally and recordings are stored in a local database. Summaries default to a built-in model, and a cloud model with your own key is optional, so check which one you select."
+  - q: "Does Talat label speakers?"
+    a: "Yes, per its site, and it recognizes people across meetings."
+  - q: "Is there a free Talat alternative for Mac?"
+    a: "Yes. Routine Meeting, Meetily, Muesli and Biscotti are free on a Mac."
+  - q: "Is there an open-source Talat alternative?"
+    a: "Meetily (MIT) and Muesli are open source."
+  - q: "Does Talat work on older Macs?"
+    a: "Per its site it needs macOS 15 on Apple Silicon."
 ---
 
 **Short answer:** if you like Talat's on-device approach but want something free, or need an older macOS, the closest options are Routine Meeting, Meetily, Muesli, Biscotti, MacWhisper, Hapi and Whisper Notes. Talat is a good product, and if you want **named speakers that carry across meetings**, built-in summaries and exports, it may be the right choice. Which alternative fits depends on which of Talat's limits matters to you.
@@ -17,7 +30,7 @@ Per talat.app, these are the limits people most often hit:
 
 1. **The free allowance.** Free for 10 hours of recording. After that you can still search, export and summarize old meetings, but cannot start new recordings.
 2. **Price after that.** $89 a year or $189 once, with "from $9/mo" in its comparison table.
-3. **macOS 15 or later.** It needs Apple Silicon and macOS 15, so a Mac on macOS 13 or 14 is out.
+3. **macOS 15 or later.** It needs Apple Silicon and macOS 15, so a Mac still on macOS 14 is out.
 4. **How it starts.** Per its page it starts from detected Zoom, Teams and Meet calls or from your calendar. If you use other apps for calls, check that it picks them up.
 
 None of these applies to everyone. If you will use it for years, the one-time license may be cheaper than free tools you outgrow.
@@ -93,7 +106,7 @@ Mumble and Anarlog also appear for this topic. I read their home pages and could
 | Price | Free 10 hours; $89 a year or $189 once | Free | Free; PRO paid | Free | Free tier; Pro 64 EUR once | 79 EUR once |
 | Speakers | Named, remembered | You vs others | PRO (per README) | Per person | One speaker (beta docs) | Yes (Local plan) |
 | Starts automatically | Calls or calendar | Detects any app; asks before recording by default | Not stated | Not checked | Notification, you click | Yes, listed apps |
-| Minimum macOS | 15 | 13 | Not checked | 15 | Not checked | 14 |
+| Minimum macOS | 15 | 14.2 | Not checked | 15 | Not checked | 14 |
 | Source | Closed | Closed | MIT | Source-available | Closed | Not stated |
 
 "Not checked" and "Not stated" mean I did not find it and will not guess.
@@ -101,7 +114,7 @@ Mumble and Anarlog also appear for this topic. I read their home pages and could
 ## Which should you pick?
 
 - **You want named speakers and exports, and are fine paying:** stay with Talat.
-- **You want free, no recording limit, and a start that works in any app:** Routine Meeting.
+- **You want free, no recording limit, and call detection in any app:** Routine Meeting.
 - **You want open source you can inspect:** Meetily or Muesli.
 - **You want per-person speakers locally and have macOS 15 and 16 GB:** Biscotti.
 - **You prefer paying once for something older macOS can run:** Hapi (macOS 14) or Whisper Notes.
@@ -112,7 +125,7 @@ Mumble and Anarlog also appear for this topic. I read their home pages and could
 2. **Run both for a week.** Keep Talat for calls where you need named speakers while you test the free app on your own calls.
 3. **Check your OS first.** Talat needs macOS 15, and some alternatives need less.
 
-For more, see our [Granola alternative guide]({{ '/blog/granola-alternative-mac/' | relative_url }}), [local and offline AI meeting notes]({{ '/blog/local-ai-meeting-notes-mac/' | relative_url }}) and [MacWhisper alternative for meetings]({{ '/blog/macwhisper-alternative-for-meetings/' | relative_url }}).
+For more, see the [list of free no-bot meeting recorders for Mac]({{ '/blog/best-free-no-bot-meeting-recorders-mac-2026/' | relative_url }}), our [Granola alternative guide]({{ '/blog/granola-alternative-mac/' | relative_url }}), [local and offline AI meeting notes]({{ '/blog/local-ai-meeting-notes-mac/' | relative_url }}) and [MacWhisper alternative for meetings]({{ '/blog/macwhisper-alternative-for-meetings/' | relative_url }}).
 
 ## Before you record anything
 

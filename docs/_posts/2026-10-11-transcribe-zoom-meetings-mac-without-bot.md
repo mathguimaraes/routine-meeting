@@ -4,7 +4,20 @@ seo_title: "Transcribe Zoom meetings on a Mac without a bot"
 categories: [blog]
 description: "Zoom stopped letting people save live captions in May 2026. Three ways to get a Zoom transcript on a Mac without a bot: Zoom's own tools, a device-capture app, or a local recording. Setup steps, what others see, consent, dated sources."
 date: 2026-10-11
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
+faq:
+  - q: "Can I transcribe a Zoom meeting I did not host?"
+    a: "Yes, with a device-capture app, because it records on your own computer. Tell the participants."
+  - q: "Can I transcribe Zoom without a paid account?"
+    a: "Yes. Zoom's saved transcripts need a paid plan, but a device-capture app does not depend on your Zoom plan."
+  - q: "Does it work offline?"
+    a: "Transcription runs on your Mac and sends no audio anywhere. The app makes a few small network calls when online (update check, anonymous daily ping, model file checks), and fully offline use has not been tested for this site. Summaries from a cloud provider need internet; a local model keeps the transcript on your Mac."
+  - q: "Will Zoom tell people I am transcribing?"
+    a: "Not when you use another app; Zoom announces its own recording. You still need to tell people yourself."
+  - q: "Does it work for Google Meet and Teams too?"
+    a: "Routine Meeting detects the pattern of a call, not a specific app, so it should. See the guide to meeting transcription without a bot."
+  - q: "Where is the audio stored?"
+    a: "On your Mac. Old recordings are deleted after the number of days you set, but only once a transcript exists."
 ---
 
 **Short answer:** to transcribe a Zoom meeting on a Mac without a bot, run an app that records your Mac's microphone and system audio while you are on the call. It works whether you are the host or a guest, on a free or paid Zoom account, and nobody extra appears in the participant list. Zoom's own options need either host permission or a paid plan, and since **May 18, 2026** Zoom no longer lets users save or download closed captions. Apps that transcribe on your Mac, such as Routine Meeting, MacParakeet and Whisper Notes, keep the audio on your computer. Tell the other people you are transcribing, whichever way you do it.
@@ -62,7 +75,7 @@ This is the flow Routine Meeting's setup guide walks you through. I have describ
 3. **Allow Screen & System Audio Recording.** The name sounds alarming, but only audio is captured, never video or screen content. This is how it hears everyone else on the call.
 4. **Turn on Launch at Login.** The app is only useful if it is running when a call starts.
 5. **Choose summaries.** Either a local model with no key, or your own API key (Gemini, Claude, ChatGPT or Perplexity; only transcript text is sent). Skip this if you only want the transcript.
-6. **Join your Zoom call as usual.** Recording starts after a short delay (5 seconds by default, and only once it also hears audio from another app) once it sees your microphone active and audio playing from another app. It stops after the call ends.
+6. **Join your Zoom call as usual.** After a short delay (5 seconds by default, once your microphone is active and audio is playing from another app) a prompt asks whether to record. Nothing is recorded until you tap Record; a Settings switch turns the prompt off so recording starts automatically. It stops after the call ends.
 7. **Read the transcript.** Your side is labeled "What you said" and everyone else's "What others said".
 
 <figure class="post-figure">

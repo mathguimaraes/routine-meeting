@@ -4,7 +4,22 @@ seo_title: "Otter alternative for Mac: local, no account, no minute caps"
 categories: [blog]
 description: "Otter now has a bot-free Mac app, so the real differences are where your audio goes, accounts, minute caps and price. Otter compared with Routine Meeting and five other Mac options, with dated sources."
 date: 2026-10-06
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
+faq:
+  - q: "Is there a free alternative to Otter?"
+    a: "Yes. Fathom has a free hosted plan with unlimited recordings and summaries. On your Mac, Routine Meeting and several other apps are free with no minute meter."
+  - q: "What are the limits of Otter's free plan?"
+    a: "300 minutes a month, 30 minutes per conversation, and 3 lifetime file imports, per Otter's pricing page."
+  - q: "Is there an Otter app for Mac?"
+    a: "Yes. Otter has a desktop app for Mac and Windows that records without a bot, and a web app."
+  - q: "Does Otter put a bot in my call?"
+    a: "Otter's Notetaker can join a meeting as a participant, and the desktop app lets you record without it."
+  - q: "Is Otter free on Mac?"
+    a: "There is a free plan with 300 minutes a month and 30 minutes per conversation."
+  - q: "What is a good Otter alternative that works offline?"
+    a: "Apps that transcribe on your device, such as Routine Meeting, Biscotti, MacParakeet and echo99, can transcribe on the device, so audio is not sent to a server. Check each app for other network calls; Routine Meeting lists its own on the verify page."
+  - q: "Will a local app match Otter's accuracy and summaries?"
+    a: "Whisper-family models are strong on clear speech. Local summaries are weaker than cloud ones, and none of the local apps offer shared workspaces or an AI chat across your whole team's meetings."
 ---
 
 **Short answer:** Otter is a strong choice for teams that want shared notes, integrations and a compliance report. If you are one person on a Mac who wants meeting transcription that stays on your machine, with no account and no minute cap, a local app is the better fit. Routine Meeting, MacWhisper, Biscotti, MacParakeet and echo99 all record and transcribe on the Mac. The common claim that "Otter makes a bot join your call" is out of date: Otter has had a bot-free desktop app for Mac since late 2025. The differences that remain are where audio is processed and stored, whether you need an account, and what you pay. If your main problem is Otter's free-plan limits or its price, the cost table below compares a year of each option, including one free cloud tool.
@@ -74,7 +89,7 @@ If the limit that bothers you is Otter's 300 free minutes, the simplest free clo
 
 Many people leave Otter because of file limits, not meetings. On Basic, Otter allows 3 lifetime file imports and 30 minutes per conversation. On Pro it allows 10 imports a month and 90 minutes per file. A two-hour interview or a long podcast does not fit either.
 
-For recorded files, use a file transcriber on your Mac. MacWhisper and Whisper Notes both transcribe files locally. Whisper Notes states unlimited minutes with no monthly cap. Routine Meeting is built for live calls: it starts when it hears a conversation, so it is not the right tool for transcribing an audio file you already have. If you record a call with it, there is no per-file limit.
+For recorded files, use a file transcriber on your Mac. MacWhisper and Whisper Notes both transcribe files locally. Whisper Notes states unlimited minutes with no monthly cap. Routine Meeting is built for live calls: it records when it detects a conversation and you accept the prompt (or automatically, if you switch that on), so it is not the right tool for transcribing an audio file you already have. If you record a call with it, there is no per-file limit.
 
 ## The alternatives, step by step
 
@@ -149,11 +164,13 @@ Not a local option. Per its pricing page, Fathom's free plan includes unlimited 
 ## Which should you choose?
 
 - **You work in a team, share notes, and need integrations or a compliance report:** stay with Otter, or choose a hosted tool. A local app will not give you shared workspaces.
-- **You are on a Mac and want audio kept on your machine, with no account and no minute meter:** pick a local app. Routine Meeting if you want it to start with every call, in any app. Biscotti if you want per-person speaker labels and a fully local summary. MacParakeet if you want open source.
+- **You are on a Mac and want audio kept on your machine, with no account and no minute meter:** pick a local app. Routine Meeting if you want it to notice calls in any app. Biscotti if you want per-person speaker labels and a fully local summary. MacParakeet if you want open source.
 - **You also transcribe lots of files and dictate:** MacWhisper.
 - **You want to pay once, not monthly:** MacWhisper, Whisper Notes or Hapi, all one-time purchases.
 - **You want free and accept a hosted service:** Fathom's free plan has no minute cap.
 - **You mostly need it for interviews or voice notes:** a file-based transcriber is cheaper than a meeting subscription; the Reddit threads on this topic point to Whisper-based tools.
+
+For free options only, see the [list of free no-bot meeting recorders for Mac]({{ '/blog/best-free-no-bot-meeting-recorders-mac-2026/' | relative_url }}).
 
 ## Moving from Otter to a local app
 
