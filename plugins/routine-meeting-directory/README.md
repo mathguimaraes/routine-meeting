@@ -1,20 +1,26 @@
 # Routine Meeting
 
-Recaps, action items and follow-up drafts from the meetings you record with
+Recaps, action items and follow-up drafts from meeting notes saved by
 [Routine Meeting](https://mathguimaraes.github.io/routine-meeting/), a Mac app that records and
 transcribes meetings on your own computer.
 
-This plugin contains instructions for Claude only. It has no program, script or server of its own.
-It uses the meeting tools that the Routine Meeting app connects to Claude.
+## Tell people they are being recorded
 
-## Set up
+Routine Meeting records your microphone and the other participants' audio. **It does not tell the
+other participants, and it does not announce itself in the call.** Before you record, tell everyone
+and get any consent required. Laws differ by country and state, and many require the consent of
+everyone on the call. Do not record people without their knowledge.
 
-1. Install Routine Meeting 1.14 or later on your Mac and record a meeting.
-2. In the app, open Settings and switch on the Claude app you use (Claude Desktop or Claude Code).
-3. Restart Claude Desktop, if that is what you switched on.
-4. Install this plugin.
+## What this plugin is
 
-It does not work on claude.ai in a browser or on a phone, which cannot reach the app on your Mac.
+Instructions for Claude only: no program, script, server or connector. The commands do not record
+anything. They read meeting notes that you give to Claude.
+
+## Use it
+
+1. In Routine Meeting, open Settings, switch on "Save each meeting as a Markdown file" and choose a folder.
+2. Give Claude the notes: attach or paste a file, or work in a session that can read that folder.
+3. Run a command.
 
 ## Commands
 
@@ -24,6 +30,6 @@ It does not work on claude.ai in a browser or on a phone, which cannot reach the
 
 ## Privacy
 
-Switching on the connection in the app lets Claude read your meetings when you ask. What Claude
-reads is sent to Anthropic as part of your conversation. Switch the connection off in the app to stop.
-See the [privacy policy](https://mathguimaraes.github.io/routine-meeting/privacy/).
+Whatever notes you give Claude are sent to Anthropic as part of your conversation. They can contain
+other people's names and words, so share them only if you are allowed to. See the
+[privacy policy](https://mathguimaraes.github.io/routine-meeting/privacy/).

@@ -1,8 +1,8 @@
 {
   "name": "routine-meeting",
   "displayName": "Routine Meeting",
-  "version": "1.0.0",
-  "description": "Recaps, action items and follow-ups from the meetings you record with the Routine Meeting Mac app. Needs the app's Claude connection switched on.",
+  "version": "1.1.0",
+  "description": "Recaps, action items and follow-ups from the Markdown notes saved by the Routine Meeting Mac recorder. The recorder does not notify other participants: you must tell them and get any consent the law requires.",
   "author": { "name": "Routine Meeting", "url": "https://mathguimaraes.github.io/routine-meeting/" },
   "homepage": "https://mathguimaraes.github.io/routine-meeting/",
   "repository": "https://github.com/mathguimaraes/routine-meeting",
