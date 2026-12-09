@@ -312,3 +312,15 @@ Verified: remote main = 4eadaf0; Pages build and deploy succeeded.
 Not done: translated pages not rechecked for these two errors in non-English wording; Talat facts not rechecked on its own site.
 Next: 2026-12-10 recheck of sitemap status and the requested URLs (needs owner's Chrome). Then task 16 (tagline) and a script-style grep of facts (macOS version, start behavior) after any product change.
 Decisions open for owner: unchanged.
+
+## 2026-12-09 (Wednesday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; pushed 2026-12-08T20:35Z (owner added the commands-only directory plugin under plugins/, 12-08); latest release v1.14.0: 6 DMG, 1 .mcpb downloads (GitHub API, 2026-12-09). README still says macOS 14.2+.
+- Live site: curl 000 (sandbox proxy 403, 9th run); live render UNVERIFIED. No Google or Search Console access (cloud, no owner Chrome); the 2026-12-10 sitemap and 9-URL recheck is due tomorrow and still needs the owner's Chrome.
+- WebSearch (not Google, standard, 2026-12-09) '"Routine Meeting" Mac meeting recorder mathguimaraes': we are absent; results were App Store listings, Zight, Vomo, MacWhisper help, Wispr, AlternativeTo "Meetings Recorder". No third-party mention seen.
+- Site description in _config.yml (used in meta/OG for all pages without their own description) still said "local-first, automatic meeting recorder"; homepage keywords had "automatic meeting recorder mac". Both stale since 1.14 (asks before recording by default).
+Did (task 16, part): _config description is now "Guides, comparisons and release notes for Routine Meeting for Mac, a free meeting recorder. No bot joins the call and your audio stays on your Mac."; keyword changed to "free meeting recorder mac". Meta change, reported to owner.
+Why: false default-behavior wording in site-wide metadata is what crawlers and engines quote (inference).
+Not done: translated pages' metadata not checked for "automatic"; plugin README not reviewed for claims consistent with the site (owner's own file).
+Next: 12-10 Search Console recheck if owner Chrome is available; otherwise grep translated pages for stale default-behavior wording, then task 18 (Bing/IndexNow steps for owner).
+Decisions open for owner: unchanged.
