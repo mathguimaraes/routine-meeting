@@ -324,3 +324,14 @@ Why: false default-behavior wording in site-wide metadata is what crawlers and e
 Not done: translated pages' metadata not checked for "automatic"; plugin README not reviewed for claims consistent with the site (owner's own file).
 Next: 12-10 Search Console recheck if owner Chrome is available; otherwise grep translated pages for stale default-behavior wording, then task 18 (Bing/IndexNow steps for owner).
 Decisions open for owner: unchanged.
+
+## 2026-12-10 (Thursday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; pushed 2026-12-09T11:07Z (no new owner push since the 12-09 log); v1.14.0: 7 DMG, 1 .mcpb downloads (GitHub API, 2026-12-10). README still says macOS 14.2+.
+- Live site: curl 000 (sandbox proxy 403, 10th run); live render UNVERIFIED. No Google, Search Console or owner Chrome this run, so the due 12-10 sitemap and 10-URL recheck is NOT done.
+- Repo grep: English posts clean of stale "starts by itself" wording (remaining hits say it asks first or are vendor-feature rows). All 7 translated READMEs still said recording starts by itself and "no button to remember" (missed on 12-02 and 12-08).
+Did: fixed that bullet in de, es, fr, ja, ko, pt-BR, zh-CN READMEs (translations mine, short and literal; owner or a native reader may polish); methodology corrections row; sitemap lastmod for methodology. Wrote .agent/bing-indexnow.md (task 18: Bing import from Search Console, sitemap, IndexNow steps; nothing executed).
+Why: a false default behavior on a closed-source product undercuts trust signals (inference); README pages are cited by engines (owner research 2026-11-30).
+Not done: translated docs/ pages not grepped beyond READMEs and homepages (none matched "automatic"); Search Console recheck.
+Next: Search Console recheck when owner Chrome is available; task 18 owner steps; task 24 pages (Superwhisper/Corder) need vendor reads; task 19 query set.
+Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain); new but non-blocking: Bing import (.agent/bing-indexnow.md).
