@@ -31,7 +31,7 @@
 
 Routine Meeting 安静地待在你的菜单栏,不用你开口,它就把一切都处理好了:
 
-- **察觉到你在开会,自动开始录音——在*任何*应用里都行。** 它不是那种只对接 Zoom/Meet/Teams 等固定几款应用 SDK 的集成工具,而是监听真实对话特有的麦克风+系统音频模式。这意味着 Google Meet、Zoom、Microsoft Teams、Webex、Slack 小组通话、Discord、FaceTime、WhatsApp 通话,甚至通过 Mac 转接的电话,只要是双向音频,都能一样用,不需要针对每个应用单独设置。不用记着按哪个按钮,也不会有"刚才是不是在录音"这种不安时刻。
+- **在*任何*应用里都能察觉会议。** 它不是那种只对接 Zoom/Meet/Teams 等固定几款应用 SDK 的集成工具,而是监听真实对话特有的麦克风+系统音频模式。这意味着 Google Meet、Zoom、Microsoft Teams、Webex、Slack 小组通话、Discord、FaceTime、WhatsApp 通话,甚至通过 Mac 转接的电话,只要是双向音频,都能一样用,不需要针对每个应用单独设置。从 1.14 起,开始录音前会先弹出一个小提示(点“录音”之前不会录任何内容);在设置里关掉提示,就会自动开始录音。
 - **完全在你的 Mac 上转录。** Parakeet v3（通过 [FluidAudio](https://github.com/FluidInference/FluidAudio)）几分钟即可转录一小时的会议，[WhisperKit](https://github.com/argmaxinc/WhisperKit) 仍可作为选项使用——音频绝不会离开你的设备。
 - **在任何应用中听写（测试版）。** 按住 Fn 说话，松开后内容会在 Mac 上转录并粘贴到光标处。
 - **分得清你说的话和别人说的话。** 麦克风和系统音频分开采集,因此摘要能准确归属到正确的人。

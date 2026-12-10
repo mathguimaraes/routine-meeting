@@ -67,6 +67,7 @@ If something about your app or about Routine Meeting is wrong, tell me through [
 | 2026-12-07 | Translated homepages (es, pt-BR, de, fr, ja, ko, zh-CN) | The translations still said "no server" in the heading and description, and "nothing leaves your device" in the first comparison row. The app makes a few small network calls, so those claims were too broad. | The headings now say no bot, no account, and your audio stays on your Mac, and the row says your audio never leaves your Mac. |
 | 2026-12-08 | Talat and Meetily posts and one figure | The side-by-side tables and the Talat figure still said Routine Meeting runs on macOS 13, although the 2026-11-16 correction said this was fixed. It needs macOS 14.2 or later. | Tables and figure now say 14.2. The Meetily post no longer says Meetily describes diarization as planned. |
 | 2026-12-08 | Zoom, how-to, one-on-one, Otter, private, Talat and Meetily posts and one figure | Some lines still said recording starts by itself, which the 2026-12-02 correction should have covered. | They now say the app asks before recording by default. |
+| 2026-12-10 | Translated READMEs (de, es, fr, ja, ko, pt-BR, zh-CN) | The feature bullet still said the app starts recording by itself and that there is no button to remember. Since version 1.14 it asks before recording by default. | The bullet now says it detects meetings in any app and that a prompt asks first, with a Settings switch for automatic recording. |
 
 This log lists every correction since the comparison posts started on 2026-10-06, including small ones.
 
