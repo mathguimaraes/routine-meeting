@@ -4,7 +4,16 @@ seo_title: "1:1 meeting notes on Mac: record and transcribe privately"
 categories: [blog]
 description: "Planning tools like Fellow and Lattice run your 1:1s; recorders like Routine Meeting write them up. How they differ, what each costs, and how to record a 1:1 on a Mac without a bot and without sending audio away."
 date: 2026-10-07
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
+faq:
+  - q: "Can I record a 1:1 on a Mac without a bot?"
+    a: "Yes. Apps that record your microphone and your Mac's system audio do not join the call."
+  - q: "Is it legal to record a 1:1 with a direct report?"
+    a: "It depends on where you both are. Many places require notice or consent from everyone. Ask first, and follow your company's policy."
+  - q: "Will it work for in-person 1:1s?"
+    a: "Routine Meeting is built around calls, using the pattern of microphone plus system audio. For in-room conversations, a file-based transcriber such as MacWhisper is a better fit."
+  - q: "Will it label who said what?"
+    a: "In a two-person call it labels you and the other person separately. It does not name each person in a larger meeting."
 ---
 
 **Short answer:** two kinds of app are sold for 1:1s, and they solve different problems. **Planning tools** (Fellow, Lattice, 15Five, Windmill and similar) hold the shared agenda, goals and follow-ups. **Recorders** (Routine Meeting, Granola, MacWhisper, Biscotti) capture what was said and write the notes for you. If you manage people on a Mac and want the conversation itself written up without a bot in the call, use a recorder. If you want a shared agenda and review history with your team, use a planning tool. Many managers use both. Because a 1:1 often contains performance feedback, where the audio goes matters more than for most meetings.

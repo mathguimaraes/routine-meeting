@@ -4,7 +4,18 @@ seo_title: "Transcribe meetings without a bot: 3 ways compared"
 categories: [blog]
 description: "Bot-free only describes how a meeting is captured, not where the audio goes. Three models compared (meeting bot, botless app, on-device), what other people see, and what consent still requires. Dated sources."
 date: 2026-10-08
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-11
+faq:
+  - q: "Can I transcribe a meeting without a bot?"
+    a: "Yes. Apps that record your microphone and system audio, or browser tools that capture captions, do not join the call."
+  - q: "Can other people tell I am using one?"
+    a: "Not from the participant list. They may notice if you share your screen, and some platforms and tools show notices. Tell them anyway."
+  - q: "Is a bot-free app private?"
+    a: "Not by itself. Check where speech recognition runs and where notes are stored."
+  - q: "Do I need consent if no bot joins?"
+    a: "The rules about recording do not depend on a bot. Ask first."
+  - q: "Does Routine Meeting label each speaker?"
+    a: "It separates your side from everyone else's. It does not name each person in a group call."
 ---
 
 **Short answer:** you can transcribe a meeting without a bot joining the call. Apps do it by recording your computer's microphone and system audio, so nobody extra appears in the participant list. But "no bot" only describes **how the meeting is captured**. It says nothing about **where the audio is processed**, who else can read the notes, or whether the other people know. Three models exist: a **meeting bot** that joins the call, a **botless app** that records on your computer and processes in the cloud, and an **on-device app** that transcribes on your computer too. Whichever you pick, you still have to tell people you are recording.

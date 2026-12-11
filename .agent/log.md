@@ -335,3 +335,15 @@ Why: a false default behavior on a closed-source product undercuts trust signals
 Not done: translated docs/ pages not grepped beyond READMEs and homepages (none matched "automatic"); Search Console recheck.
 Next: Search Console recheck when owner Chrome is available; task 18 owner steps; task 24 pages (Superwhisper/Corder) need vendor reads; task 19 query set.
 Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain); new but non-blocking: Bing import (.agent/bing-indexnow.md).
+
+## 2026-12-11 (Friday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; pushed 2026-12-10T11:10Z (my own 12-10 commit; no owner push since); v1.14.0: 7 DMG, 1 .mcpb downloads (GitHub API, 2026-12-11). README still says macOS 14.2+.
+- Live site: curl 000 (sandbox proxy 403, 11th run); live render UNVERIFIED. No Google, Search Console or owner Chrome this run: the 12-10 sitemap and 10-URL recheck is still NOT done.
+- WebSearch (not Google, standard, 2026-12-11) 'Routine Meeting Mac meeting recorder no bot on-device': we are absent; results were Mac App Store listings, Wispr Flow notetaker pages, Setapp, Fireflies, ScreenApp, Notta, AlternativeTo "Meetings Recorder". No third-party mention seen.
+Did (task 9, part): added FAQ front matter (schema) to three posts that had a visible FAQ but no schema: bot-vs-no-bot-vs-on-device, one-on-one-meeting-notes-mac, transcribe-slack-huddles-facetime-discord-mac. Text copied from the visible FAQ (edit both together). Updated dates and sitemap lastmod to 2026-12-11. The offline answers in the first two were left out of the schema because they are long and carry a caveat; visible text unchanged.
+Why: structured, quotable Q&A is cheap; 10 of 18 non-release posts now carry it. Inference only; effect unproven.
+Not verified: live render and schema validity (no Jekyll locally; YAML parsed OK).
+Still without FAQ schema: voice-memos post and the 5 release posts (release posts have no visible FAQ, fine to leave).
+Next: Search Console recheck when owner Chrome is available (blocks indexing goal); task 24 Superwhisper/Corder need vendor reads; task 19 query CSV.
+Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain, Bing import).

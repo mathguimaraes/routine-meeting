@@ -4,7 +4,18 @@ seo_title: "Record and transcribe Slack huddles, FaceTime and Discord on Mac"
 categories: [blog]
 description: "What Slack, FaceTime and Discord give you built in, what they tell the other people, and how to transcribe all three on a Mac with an app that listens to your Mac instead. Dated sources, consent, limits."
 date: 2026-10-21
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-11
+faq:
+  - q: "Can I transcribe a Slack huddle on a free plan?"
+    a: "Slack's AI notes are on paid plans. A Mac app that records your microphone and system audio does not depend on your Slack plan."
+  - q: "Can I transcribe a FaceTime video call?"
+    a: "Apple's recording feature is described for audio calls with one other person. An app that records your Mac's audio can capture a video call's sound too. Tell the other person."
+  - q: "Does Discord transcribe calls?"
+    a: "Not that I found. Bots, recorders and Mac apps are the usual routes."
+  - q: "Does the app notify the other people?"
+    a: "No. That is why you should tell them yourself."
+  - q: "Where is the audio stored?"
+    a: "On your Mac. Old audio is deleted after the number of days you set, but only once a transcript exists."
 ---
 
 **Short answer:** none of these three apps has a general way to get a private transcript of a call on your Mac. Slack has AI huddle notes, but only on paid plans, they notify everyone, and they do not work with guests. FaceTime can record an audio call with one other person into Notes, and both people hear a notice. Discord has no built-in transcription in the sources I checked. An app that records your microphone and your Mac's system audio, such as Routine Meeting, works the same way in all three and transcribes on your Mac. Whichever route you take, tell the people on the call.
