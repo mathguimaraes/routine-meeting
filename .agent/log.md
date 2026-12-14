@@ -347,3 +347,26 @@ Not verified: live render and schema validity (no Jekyll locally; YAML parsed OK
 Still without FAQ schema: voice-memos post and the 5 release posts (release posts have no visible FAQ, fine to leave).
 Next: Search Console recheck when owner Chrome is available (blocks indexing goal); task 24 Superwhisper/Corder need vendor reads; task 19 query CSV.
 Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain, Bing import).
+
+## 2026-12-14 (Monday, includes weekly review)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues, no issue activity since 12-11; last push 12-11 (my commit) (GitHub API, 2026-12-14). v1.14.0: 7 DMG, 1 .mcpb; v1.13.0 DMG 14 (releases API, 2026-12-14). README: macOS 14.2+, Apple Silicon.
+- Live site: curl still refused by the sandbox proxy, but WebFetch read the homepage (2026-12-14; may be a cached copy): current title, tagline and "Which Mac meeting recorder should I choose?" section present.
+- WebSearch (not Google, extended, 12-14): brand query returned our repo, homepage (pre-11-30 title, so that tool's copy is old) and 2 posts. "best free no bot meeting recorder for Mac 2026": we are absent; results were BuildBetter, Airmeet, Fellow, Meetily, Weeve, meetingsrecorder.com, Mumr, Noted, Parrot.
+- Fellow (14 tools), meetingsrecorder.com and crestnotch.app lists do not mention us (read 12-14). All three are vendor pages. meetingsrecorder.com is a separate product with a similar name.
+- bitdoze.com (independent blog, page dated 11-08): free notetaker list with local Mac tools, has a contact form, does not mention us.
+- github.com/ishandutta2007/Awesome-AI-Meeting-Notes accepts SaaS by PR but had 16 stars (stored copy 11-24). awesome-mac not read (fetch rate limit).
+- Search Console recheck due 12-10: still not done (no owner Chrome in cloud runs).
+Did: prepared a pitch to Bitdoze in .agent/outreach.md (not sent).
+Why: referring domains have had no progress; an independent article is a new domain, unlike a GitHub list, which adds no domain beyond the repo's own host. Inference: chance of inclusion and its effect on citations are unknown.
+
+Weekly review (12-07 to 12-14):
+- Citation: no evidence we appear for generic queries. Last clean read (owner incognito ChatGPT, 12-07) absent; WebSearch absent today.
+- Indexing: unknown since 12-07. 10 URLs awaiting recheck; sitemap last read as "Couldn't fetch" on 12-07.
+- Referring domains: none known. Kit (11-26) still unsubmitted as far as the log shows.
+- Downloads: v1.14.0 DMG 5 on 12-07, 7 today (may include owner or automated downloads).
+- Worked: accuracy fixes, FAQ schema, answer and comparison pages; live homepage readable. Did not: measurement, any off-site mention.
+- Top 3 this week: (a) Search Console recheck of sitemap and 10 URLs (owner or owner's Chrome); (b) one off-site submission: AlternativeTo first, then the Bitdoze pitch; (c) set up the 12-query measurement file (task 19) and check translated pages' metadata for stale "automatic" wording.
+Task list note: item 6 (13+ vs 14.2+) is closed; the run prompt now says 14.2+.
+Next: (c).
+Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain, Bing import); new: send the Bitdoze pitch.
