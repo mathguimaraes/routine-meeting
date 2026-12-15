@@ -1,0 +1,3 @@
+# Monthly citation measurement. 12 fixed queries, 3 runs each, logged-out session. Owner supplies engine outputs. Append rows; never infer from non-Google tools.
+# Columns: date,query_id,query,engine,run,cited_urls,we_appear(yes/no),notes
+date,query_id,query,engine,run,cited_urls,we_appear,notes

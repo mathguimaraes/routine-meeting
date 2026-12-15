@@ -370,3 +370,15 @@ Weekly review (12-07 to 12-14):
 Task list note: item 6 (13+ vs 14.2+) is closed; the run prompt now says 14.2+.
 Next: (c).
 Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain, Bing import); new: send the Bitdoze pitch.
+
+## 2026-12-15 (Tuesday)
+Observed (facts):
+- Repo: 5 stars, 0 forks, 0 open issues; pushed 2026-12-14T11:13Z (my log commit); v1.14.0: 8 DMG, 1 .mcpb downloads; v1.13.0 DMG 14 (GitHub API, 2026-12-15). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 12th run); WebFetch permission went unanswered, so live render UNVERIFIED. No Google, Search Console or owner Chrome: the 12-10 sitemap and 10-URL recheck is still NOT done.
+- WebSearch (not Google, standard, 12-15) brand query: our repo, 5 release pages, homepage (old title, stale tool copy) and 4 posts returned. No third-party mention seen. No new issues.
+- Translated homepages: the hero sentence in all 7 said the app detects "and records" with no mention of asking first (stale since 1.14). Titles of de, fr, ja still say "automatic recorder".
+Did: added "asks before recording" to the hero sentence in de, es, fr, pt-BR, ja, ko, zh-CN (my translations, short and literal; a native reader may polish); sitemap lastmod for those 7 set to 2026-12-15. Created .agent/measurement-queries.md (12 fixed queries) and .agent/measurement.csv header (task 19 setup).
+Why: false default behavior in a closed-source product's first sentence undercuts trust (inference). Measurement needs a fixed set to compare month to month.
+Not done: titles/meta of de, fr, ja ("automatic recorder") left alone, since "automatic" there may mean automatic detection; title change would need owner OK as a report item. Owner has not yet run the first measurement.
+Next: Search Console recheck (owner Chrome); owner runs Q1-Q12 once for a baseline; Bitdoze pitch send; Superwhisper/Corder vendor reads.
+Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain, Bing import, send Bitdoze pitch).
