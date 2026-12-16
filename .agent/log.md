@@ -382,3 +382,14 @@ Why: false default behavior in a closed-source product's first sentence undercut
 Not done: titles/meta of de, fr, ja ("automatic recorder") left alone, since "automatic" there may mean automatic detection; title change would need owner OK as a report item. Owner has not yet run the first measurement.
 Next: Search Console recheck (owner Chrome); owner runs Q1-Q12 once for a baseline; Bitdoze pitch send; Superwhisper/Corder vendor reads.
 Decisions open for owner: unchanged (Search Console recheck, submission kit, list-author outreach, custom domain, Bing import, send Bitdoze pitch).
+
+## 2026-12-16 (Wednesday)
+Observed (facts):
+- Repo: 6 stars (new: wamatt, 12-15), 0 forks, 1 open issue (#1 "Congrats!" from wamatt, 12-15: first outside user; says Speechmark lacks automatic stop/start, mentions Maccap); pushed 2026-12-15T11:13Z; v1.14.0: 8 DMG, 1 .mcpb; v1.13.0 DMG 14 (GitHub API, 2026-12-16). README: macOS 14.2+.
+- Live site: curl 000 (sandbox proxy 403, 13th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done.
+- WebSearch (not Google, standard, 12-16) 'Routine Meeting for Mac free meeting recorder no bot mathguimaraes': we are absent; results were App Store listings, AlternativeTo, Notta, Wudpecker, BuildBetter.
+- Speechmark (per gappsy.com and chatgate.ai, read 2026-12-16; speechmark.co fetch not approved): $49 founding then $79 one-time, up to 3 Macs, macOS 14.2+ Apple Silicon, on-device, no bot, click-record per one listing. Maccap: no source found.
+Did: new post /blog/speechmark-alternative-mac/ (answer-first, FAQ schema, sources, states vendor page unread); added to sitemap, llms.txt, homepage Guides list. Drafted (not posted) reply to issue #1 in .agent/outreach.md.
+Why: a real user named Speechmark as the app he compared; new-name queries are low-competition (inference). Maccap skipped: no source.
+Next: Search Console recheck (owner Chrome); owner replies to #1; Maccap and Superwhisper/Corder vendor reads.
+Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import); new non-blocking: reply to issue #1.

@@ -24,3 +24,6 @@ How to check the privacy claim yourself: https://mathguimaraes.github.io/routine
 Please test it before deciding. I'm not offering payment or an affiliate deal.
 
 Matheus
+
+## Draft reply to GitHub issue #1 (wamatt, 2026-12-15), prepared 2026-12-16, NOT posted (owner replies)
+"Thanks for the kind words and for trying it. Since 1.14 it asks before recording by default (Settings can switch it to automatic), so busy days should need one click at most. If anything in detection misbehaves, please open an issue with your macOS version and the meeting app. I would also like to hear how it compares with Speechmark and Maccap for you."
