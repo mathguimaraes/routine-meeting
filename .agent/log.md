@@ -393,3 +393,15 @@ Did: new post /blog/speechmark-alternative-mac/ (answer-first, FAQ schema, sourc
 Why: a real user named Speechmark as the app he compared; new-name queries are low-competition (inference). Maccap skipped: no source.
 Next: Search Console recheck (owner Chrome); owner replies to #1; Maccap and Superwhisper/Corder vendor reads.
 Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import); new non-blocking: reply to issue #1.
+
+## 2026-12-17 (Thursday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply yet); pushed 2026-12-16T11:13Z; v1.14.0 DMG downloads 8 (GitHub API, 2026-12-17). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 14th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done.
+- WebSearch (not Google, standard, 12-17) brand query and "Maccap" query: we are absent; results were App Store listings, ScreenApp, AlternativeTo, Setapp, BuildBetter. Maccap: still no source found.
+- Superwhisper (superwhisper.com/meeting-transcription, read 2026-12-17, fetch tool, may be stored copy): no bot, mic + call audio, local or cloud models, offline speaker separation, Pro $8.49/mo or $84.99/yr, trial 3,000 words; macOS/chip/languages not stated. activepieces.com (dated 2026-11-18): free plan on-device, lifetime $249.99, Apple Silicon.
+Did (task 24, part): new post /blog/superwhisper-alternative-mac/ (answer-first, FAQ schema, sources, "did not test"); added to sitemap, llms.txt, homepage Guides list.
+Why: Superwhisper was named in the Claude and ChatGPT audits as a competitor engines list; its Meetings page now gave enough facts (inference: a comparison page can catch name queries once indexed).
+Not done: Corder and Maccap (no vendor source reached); Search Console recheck.
+Next: Search Console recheck (owner Chrome); owner replies to #1; Bitdoze pitch send.
+Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
