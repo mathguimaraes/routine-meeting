@@ -405,3 +405,15 @@ Why: Superwhisper was named in the Claude and ChatGPT audits as a competitor eng
 Not done: Corder and Maccap (no vendor source reached); Search Console recheck.
 Next: Search Console recheck (owner Chrome); owner replies to #1; Bitdoze pitch send.
 Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-18 (Friday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-17T11:13Z (my commit); v1.14.0 DMG downloads 8, .mcpb 1; v1.13.0 DMG 14 (GitHub API, 2026-12-18). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 15th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done.
+- WebSearch (not Google, standard, 12-18) brand query: we are absent; results were App Store listings, Wispr Flow notetaker pages, Setapp, Fireflies, Notta (Digital Trends), AlternativeTo "Meetings Recorder". No third-party mention seen.
+- Corder (Product Hunt listing and hunted.space, read 2026-12-18, fetch tool, stored copies): free Mac recorder, no bot, mic + system audio as two tracks, on-device transcription, speaker labels, summaries and chapters, macOS 14+, no account to start, maker says capture and transcription code is GPL. getcorder.com fetch not approved; limits, languages, chip, start behavior not stated.
+Did (task 24, part): new post /blog/corder-alternative-mac/ (answer-first, FAQ schema, table, sources, vendor site unread stated); added to sitemap, llms.txt, homepage Guides list.
+Why: Corder appeared in the 12-07 WebSearch results and is a direct no-bot, free, on-device competitor; name queries are low-competition (inference; effect once indexed unknown).
+Not done: Maccap (no source), Search Console recheck, Bitdoze pitch send (owner).
+Next: Search Console recheck (owner Chrome); owner replies to #1; Maccap if a source appears.
+Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).

@@ -30,6 +30,7 @@ permalink: /llms.txt
 - [Mumr alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/mumr-alternative-mac/)
 - [Speechmark alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/speechmark-alternative-mac/)
 - [Superwhisper alternative for Mac meetings](https://mathguimaraes.github.io/routine-meeting/blog/superwhisper-alternative-mac/)
+- [Corder alternative for Mac meetings](https://mathguimaraes.github.io/routine-meeting/blog/corder-alternative-mac/)
 - [Meetily alternative for Mac](https://mathguimaraes.github.io/routine-meeting/blog/meetily-alternative-mac/)
 - [Meeting bot vs no bot vs on-device](https://mathguimaraes.github.io/routine-meeting/blog/meeting-bot-vs-no-bot-vs-on-device/)
 - [Private meeting transcription on Mac](https://mathguimaraes.github.io/routine-meeting/blog/private-meeting-transcription-mac/)
