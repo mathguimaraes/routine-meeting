@@ -417,3 +417,22 @@ Why: Corder appeared in the 12-07 WebSearch results and is a direct no-bot, free
 Not done: Maccap (no source), Search Console recheck, Bitdoze pitch send (owner).
 Next: Search Console recheck (owner Chrome); owner replies to #1; Maccap if a source appears.
 Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-21 (Monday, includes weekly review)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-18T11:16Z (my commit); v1.14.0 DMG 8, .mcpb 1; v1.13.0 DMG 14 (GitHub API, 2026-12-21). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 16th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (11 days overdue).
+- WebSearch (not Google, standard, 12-21): brand query and 'Granola alternative Mac' query: we are absent; results were App Store listings, Wispr Flow notetaker pages, Setapp, Fireflies, AlternativeTo Granola pages (pp. 8-14), TechCrunch on Talat. 'Maccap': no source again (nearest hit is a GitHub project "MeetCap", not shown to be the same).
+- TechCrunch (2026-03-24, read 2026-12-21, stored copy): Talat pre-release $49 rising to $99 at 1.0, 10-hour trial, M-series only, no macOS version given, default local summary model Qwen3-4B-4bit. Our Talat post quotes talat.app at $89/yr or $189 once, so the price moved (inference).
+Did: added a dated independent-coverage paragraph and source line to the Talat post; lastmod 2026-12-21; sitemap lastmod set.
+Why: our comparison pages cite almost only vendor sites; a press source adds credibility and flags that prices change (inference; effect unproven).
+
+Weekly review (12-14 to 12-21):
+- Citation: no evidence we appear for generic queries; WebSearch absent on 12-15, 12-16, 12-17, 12-18, 12-21. Last clean engine read is still 12-07 (absent).
+- Indexing: unknown. 10 URLs requested 12-07 plus 4 new posts (Speechmark, Superwhisper, Corder, none requested) have no Search Console check. Not verifiable from cloud.
+- Referring domains: none known. Bitdoze pitch and submission kit unsent.
+- Traffic signals: stars 5 to 6, first outside issue (12-15), v1.14.0 DMG 7 to 8 (GitHub API).
+- Worked: three name-query comparison pages (Speechmark, Superwhisper, Corder); first real user feedback. Did not: any off-site mention, any indexing check; pages are being added faster than they are verified, so more name pages now have lower value than distribution.
+- Top 3 this week: (a) owner: Search Console recheck, request indexing for the 4 newest posts, and send the Bitdoze pitch or submit AlternativeTo; (b) owner: reply to issue #1 (draft in outreach.md); (c) stop new alternative pages; spend runs on facts upkeep, the 12 query measurement baseline and press-source corroboration for existing pages.
+Next: check for owner replies; a press-source pass on other posts (Meetily, Granola).
+Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).

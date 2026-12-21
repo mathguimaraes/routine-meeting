@@ -4,7 +4,7 @@ seo_title: "Talat alternatives for Mac in 2026: 7 compared"
 categories: [blog]
 description: "Talat is a paid, on-device Mac meeting recorder with named speakers. Seven Mac alternatives compared on price, where audio goes, how recording starts and what you give up, with dated sources."
 date: 2026-10-23
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-21
 faq:
   - q: "Is Talat free?"
     a: "Free for 10 hours of recording. After that you cannot start new recordings without a paid plan ($89 a year or $189 once, per its site)."
@@ -45,6 +45,8 @@ Be fair first. Per talat.app (2026-10-23):
 - Exports to Markdown, Obsidian, PDF and webhooks, and a Windows version.
 
 Few free alternatives match named speakers and exports.
+
+Independent coverage: TechCrunch (2026-03-24, pre-release) reported Talat as a bootstrapped two-person project with audio kept on the Mac, a 10-hour free trial, a default local summary model and no account required. It listed $49 for the pre-release, rising to $99 at 1.0; the prices on talat.app above are higher, so check the current price before you decide.
 
 ## The alternatives, step by step
 
@@ -148,6 +150,7 @@ Recording laws depend on where you and the others are, and many places require e
 ## Sources (checked 2026-10-06 to 2026-10-23)
 
 - Talat: [talat.app](https://talat.app/)
+- TechCrunch on Talat (2026-03-24, read 2026-12-21 from a stored copy): [techcrunch.com](https://techcrunch.com/2026/03/24/talats-ai-meeting-notes-stay-on-your-machine-not-in-the-cloud/)
 - Meetily: [github.com/Zackriya-Solutions/meeting-minutes](https://github.com/Zackriya-Solutions/meeting-minutes)
 - Muesli: [muesli.works](https://muesli.works)
 - Biscotti: [github.com/scosman/Biscotti](https://github.com/scosman/Biscotti)
