@@ -436,3 +436,15 @@ Weekly review (12-14 to 12-21):
 - Top 3 this week: (a) owner: Search Console recheck, request indexing for the 4 newest posts, and send the Bitdoze pitch or submit AlternativeTo; (b) owner: reply to issue #1 (draft in outreach.md); (c) stop new alternative pages; spend runs on facts upkeep, the 12 query measurement baseline and press-source corroboration for existing pages.
 Next: check for owner replies; a press-source pass on other posts (Meetily, Granola).
 Decisions open for owner: unchanged (Search Console recheck, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-22 (Tuesday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-21T11:08Z (my commit); v1.14.0 DMG 8, .mcpb 1 (GitHub API, 2026-12-22). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 17th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (12 days overdue).
+- WebSearch (not Google, standard, 12-22) brand query: we are absent; results were App Store listings, AlternativeTo, BuildBetter, Wispr Flow, Notta. No third-party mention seen.
+- Bitdoze (dated 2026-11-28, stored copy read 12-22): Meetily Community MIT, record button (manual), PRO auto-detect, PRO speaker ID, PRO $10/mo billed yearly, macOS 11+ per its downloads page, Apple Silicon only. andrew.ooo (dated 2026-07-06, internally inconsistent dates): free edition has basic diarization, PRO speaker IDs unconfirmed shipped.
+Did (press-source pass, Meetily post): replaced "page does not say how recording starts" with the Bitdoze report (hedged, untested); filled two "not stated" table cells with the sourced values; added a caveat on speaker support; added both reviews to Sources; lastmod and sitemap set to 2026-12-22.
+Why: the post had blanks and a PRO-only claim now contradicted by independent sources; sourced facts are what engines quote (inference).
+Not done: Granola press pass; Search Console recheck; Bitdoze pitch (owner). Verification of Meetily macOS 11 claim against its own page (single source).
+Next: Granola press pass; check owner replies.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
