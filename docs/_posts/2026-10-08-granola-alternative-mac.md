@@ -4,7 +4,7 @@ seo_title: "Granola alternatives for Mac (2026): 7 local, 4 free"
 categories: [blog]
 description: "Granola is bot-free and polished, but it sends audio to third-party providers and limits free history. Seven alternatives for Mac compared on where audio goes, price and what you give up, with dated sources."
 date: 2026-10-08
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-23
 faq:
   - q: "Is there a free alternative to Granola?"
     a: "Yes. Routine Meeting, Muesli, Meetily and Biscotti are free on a Mac, and Fathom has a free hosted plan."
@@ -126,7 +126,7 @@ Basil AI, Humla, Anarlog, CraftNote, Wispr Notetaker and Circleback also appear 
 | Bot in the call | No | No | No | No | No | No | No |
 | Speech recognition | Third-party providers | On your Mac | On your Mac | On your Mac | On your Mac | On your Mac | On your Mac |
 | Summary | Cloud (OpenAI, Anthropic) | Local model or your cloud API key | Not checked | Ollama or cloud | Local (Gemma) | Your keys or local | On-device (Local plan) |
-| Speaker labels | Not checked | You vs others | Not checked | Pro only | Per person | One speaker (beta docs) | Yes (Local plan) |
+| Speaker labels | Generic (Speaker A, B), per one review | You vs others | Not checked | Pro only | Per person | One speaker (beta docs) | Yes (Local plan) |
 | Detects calls automatically | Not checked | Yes, any app (asks before recording by default) | Not checked | Not checked | Not checked | Yes, listed apps | Yes, listed apps |
 | History limit | 30 days on free | None | None | None | None | None | None |
 | Price | Free; $14 Business | Free | Free | Free; Pro paid | Free | Free tier; Pro 64 EUR once | Free voice notes; 79 EUR once |
@@ -179,4 +179,5 @@ Many places require telling the other people that you are recording, and some re
 - Fathom: [fathom.ai/pricing](https://fathom.ai/pricing)
 - Fellow: [fellow.ai/pricing](https://fellow.ai/pricing)
 - Granola plan prices and the 30-day free history limit were re-checked on 2026-12-04 against Granola's own blog posts dated February 2026 ([plans](https://www.granola.ai/blog/granola-pricing-plans-features-roi), [pricing](https://www.granola.ai/blog/ai-meeting-notes-pricing-granola-costs-less-alternatives)). Other facts were not re-checked.
+- Independent re-check, 2026-12-23 (stored copies, not Granola's own pages): [The Business Dive](https://thebusinessdive.com/granola-review) (published 2026-09-22, modified 2026-11-19) lists Basic free, Business $14 and Enterprise $35 per user per month, bot-free capture of device audio, desktop app for Mac or Windows, no audio upload, and generic speaker labels (Speaker A, Speaker B). [Gappsy](https://www.gappsy.com/tools/granola/) (updated 2026-10-26) lists the same prices, a 30-day history limit on the free plan, apps for macOS, Windows, iOS, Android and Apple Watch, and says audio is deleted after transcription. Both match this post. I did not re-check Granola's current pricing page, so prices may have moved since.
 - Lawsuit reports: Computerworld and Lifehacker (Aug 6, 2026), Forbes (Aug 21, 2026)

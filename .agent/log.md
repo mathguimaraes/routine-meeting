@@ -448,3 +448,15 @@ Why: the post had blanks and a PRO-only claim now contradicted by independent so
 Not done: Granola press pass; Search Console recheck; Bitdoze pitch (owner). Verification of Meetily macOS 11 claim against its own page (single source).
 Next: Granola press pass; check owner replies.
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-23 (Wednesday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-22T11:08Z (my commit); v1.14.0 DMG 8, .mcpb 1 (GitHub API, 2026-12-23). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 18th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (13 days overdue).
+- WebSearch (not Google, standard, 12-23) brand query: we are absent; results were App Store listings, AlternativeTo, Wudpecker, Notta, BuildBetter. No third-party mention seen.
+- Granola, two independent reviews (stored copies, read 2026-12-23): The Business Dive (published 2026-09-22, modified 2026-11-19): Basic free, Business $14, Enterprise $35 per user per month, bot-free, no audio upload, Speaker A/B labels, Mac or Windows. Gappsy (updated 2026-10-26): same prices, 30-day free history, macOS/Windows/iOS/Android/Apple Watch, audio deleted after transcription. Both match our post.
+Did (press-source pass, Granola post): added the independent re-check line to Sources; filled the Granola "Speaker labels" cell (was "Not checked") with the hedged review value; lastmod and sitemap set to 2026-12-23.
+Why: the post is our main Granola-query page and cited only Granola's own pages; two dated independent sources add corroboration (inference; effect unproven).
+Not done: Search Console recheck; Bitdoze pitch (owner); Granola's own pages not re-read.
+Next: check owner replies; measurement baseline needs owner engine outputs; consider press pass on Otter/MacWhisper posts.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
