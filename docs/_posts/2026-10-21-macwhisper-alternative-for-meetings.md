@@ -4,7 +4,7 @@ seo_title: "MacWhisper alternative for meetings on Mac"
 categories: [blog]
 description: "MacWhisper detects meetings and offers to record them, and you click Record. Routine Meeting asks before recording by default too, with an optional automatic mode. How they compare, with dated sources."
 date: 2026-10-21
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-24
 faq:
   - q: "Does MacWhisper record meetings?"
     a: "Yes. Per its docs it detects meetings in a list of apps and offers to record them, and the feature is in beta."
@@ -129,4 +129,5 @@ Recording laws depend on where you and the others are, and many places require e
 - MacWhisper docs: [Automatic Meetings Recordings with MacWhisper](https://docs.macwhisper.com/article/30-record-meetings)
 - MacWhisper docs: [Automatic Speaker Recognition in MacWhisper](https://docs.macwhisper.com/article/32-automatic-speaker-recognition-in-macwhisper)
 - MacParakeet: [macparakeet.com/meetings](https://macparakeet.com/meetings)
+- Independent re-check, read 2026-12-24 (stored copies, untested by me): [Voibe pricing review](https://www.getvoibe.com/resources/macwhisper-pricing/) (published 2026-04-23, modified 2026-11-25) lists Pro at 64 EUR once on Gumroad, system audio recording and meeting detection for Zoom, Teams and Meet, and App Store plans at $29.99/year; [MakerStack review](https://makerstack.co/reviews/macwhisper-review/) (2026-03-07) lists Pro at $79.99 for up to 3 Macs. The reviews disagree on price, so check macwhisper.com before buying.
 - Google results for "macwhisper alternative" and "macwhisper alternative meeting transcription", 2026-10-11, including pages from LumeVoice and MotionObj (about 1,000 to 1,400 words, no more than one image)

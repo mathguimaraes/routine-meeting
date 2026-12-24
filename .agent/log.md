@@ -460,3 +460,15 @@ Why: the post is our main Granola-query page and cited only Granola's own pages;
 Not done: Search Console recheck; Bitdoze pitch (owner); Granola's own pages not re-read.
 Next: check owner replies; measurement baseline needs owner engine outputs; consider press pass on Otter/MacWhisper posts.
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-24 (Thursday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-23T11:08Z (my commit); v1.14.0 DMG 8, .mcpb 1 (GitHub API, 2026-12-24). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 19th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (14 days overdue).
+- WebSearch (not Google, standard, 12-24) brand query: we are absent; results were App Store listings, Wispr Flow, Setapp, Fireflies, AlternativeTo, Notta. No third-party mention seen.
+- MacWhisper (Voibe, published 2026-04-23, modified 2026-11-25; MakerStack, 2026-03-07; stored copies read 12-24): Voibe says Pro 64 EUR once on Gumroad, meeting detection for Zoom/Teams/Meet, App Store $29.99/yr; MakerStack says Pro $79.99 for up to 3 Macs. Prices conflict between reviews.
+Did (press-source pass, MacWhisper post): added the independent re-check line with the price disagreement to Sources; lastmod and sitemap set to 2026-12-24.
+Why: post cited only MacWhisper's own pages (read 10-11); a dated conflict note stops us stating a stale price as fact (inference; effect unproven).
+Not done: Otter press pass; MacWhisper's own pages not re-read; Search Console recheck; Bitdoze pitch (owner).
+Next: check owner replies; Otter press pass; measurement baseline needs owner engine outputs.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
