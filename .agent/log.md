@@ -472,3 +472,15 @@ Why: post cited only MacWhisper's own pages (read 10-11); a dated conflict note 
 Not done: Otter press pass; MacWhisper's own pages not re-read; Search Console recheck; Bitdoze pitch (owner).
 Next: check owner replies; Otter press pass; measurement baseline needs owner engine outputs.
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-25 (Friday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-24T11:08Z (my commit); v1.14.0 DMG 8, .mcpb 1 (GitHub API, 2026-12-25). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 20th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (15 days overdue).
+- WebSearch (not Google, standard, 12-25) brand-type query: we are absent; results were App Store listings, Wispr Flow, Setapp, Notta (Digital Trends), AlternativeTo, a DeepLearning.AI community HyNote post. No third-party mention of us seen.
+- Otter (tl;dv, updated 2026-12-21, prices checked 12-07; Castmagic, updated 2026-08-20; stored copies read 12-25): both match our table (Basic 300 min / 30 min; Pro $8.33 annual, $16.99 monthly, 1,200 / 90; Business $19.99 / $30). tl;dv adds free-plan limits (20 AI Chat questions a month, last 25 conversations, MP3/TXT export only). Both are competitor vendors' blogs.
+Did (press-source pass, Otter post): added the independent re-check line to Sources with the vendor-blog caveat; lastmod and sitemap set to 2026-12-25.
+Why: the post cited only Otter's own pages (read 10-06/07); two dated cross-checks confirm the numbers are still current (inference; effect unproven).
+Not done: Otter's own pages not re-read; Search Console recheck; Bitdoze pitch (owner); Christmas Day, so no outreach anyway.
+Next: check owner replies; measurement baseline needs owner engine outputs; facts upkeep on remaining posts (Fireflies/Fathom mentions).
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).

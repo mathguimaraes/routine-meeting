@@ -4,7 +4,7 @@ seo_title: "Otter alternative for Mac: local, no account, no minute caps"
 categories: [blog]
 description: "Otter now has a bot-free Mac app, so the real differences are where your audio goes, accounts, minute caps and price. Otter compared with Routine Meeting and five other Mac options, with dated sources."
 date: 2026-10-06
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-25
 faq:
   - q: "Is there a free alternative to Otter?"
     a: "Yes. Fathom has a free hosted plan with unlimited recordings and summaries. On your Mac, Routine Meeting and several other apps are free with no minute meter."
@@ -199,6 +199,7 @@ For free options only, see the [list of free no-bot meeting recorders for Mac]({
 ## Sources (checked 2026-10-06, cost table and added options 2026-10-07)
 
 - Otter: pricing page, privacy and security page, desktop app page, help article "Otter Desktop App (Mac and Windows)", and the launch post "Introducing the Otter Desktop App" (Oct 7, 2025), all on [otter.ai](https://otter.ai)
+- Independent re-check of Otter's prices and limits (read 2026-12-25, stored copies): [tl;dv, updated 2026-12-21, prices checked 2026-12-07](https://tldv.io/blog/otter-pricing/) and [Castmagic, updated 2026-08-20](https://www.castmagic.io/blog/otter-ai-pricing). Both list Basic free at 300 minutes and 30 minutes per conversation, Pro $8.33 annual or $16.99 monthly (1,200 minutes, 90 minutes), and Business $19.99 annual or $30 monthly (unlimited meetings, 4 hours), matching the table above. Both are vendor-run blogs (tl;dv and Castmagic sell competing products), so treat them as cross-checks, not neutral reviews.
 - echo99: [echo99.app](https://echo99.app) and [echo99.app/otter-alternative](https://echo99.app/otter-alternative)
 - Muesli: [muesli.works](https://muesli.works) and [muesli.works/otter-ai-alternative](https://muesli.works/otter-ai-alternative)
 - MacWhisper: [macwhisper.com](https://macwhisper.com) and [docs.macwhisper.com](https://docs.macwhisper.com)
