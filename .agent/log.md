@@ -484,3 +484,23 @@ Why: the post cited only Otter's own pages (read 10-06/07); two dated cross-chec
 Not done: Otter's own pages not re-read; Search Console recheck; Bitdoze pitch (owner); Christmas Day, so no outreach anyway.
 Next: check owner replies; measurement baseline needs owner engine outputs; facts upkeep on remaining posts (Fireflies/Fathom mentions).
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-28 (Monday, includes weekly review)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-25T11:08Z (my commit); v1.14.0 DMG 8, .mcpb 1; v1.13.0 DMG 14 (GitHub API, 2026-12-28). README: macOS 14.2+, Apple Silicon. No owner push since 12-08.
+- Live site: curl 000 (sandbox proxy 403, 21st run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (18 days overdue).
+- WebSearch (not Google, standard, 12-28) 'Routine Meeting Mac meeting recorder no bot on-device transcription free': our repo, homepage (old title, stale tool copy) and the bot-vs-no-bot post were returned, alongside Biscotti, HyNote, OpenOats, voicetotext.cc, Narada, echo99. First time our posts appear in a generic no-bot query in this tool (not Google; says nothing about Google).
+- OpenOats (openoats.com, fetch tool stored copy 2026-12-27): free, MIT, on-device by default, manual start (click or shortcut), macOS 14.2+ Apple Silicon, "You"/"Them" labels. Narada (getnarada.app, stored copy 2026-12-27): auto-record from calendar or manual, on-device speaker split, macOS 15.6+.
+Did: list post now has OpenOats (table, "who fits", macOS filter line, itemlist); Narada row filled with start behavior and speaker labels; description says eight; dates and sitemap lastmod 2026-12-28.
+Why: OpenOats ranks next to us for the exact query we target and was missing from our comparison page; Narada's "not stated" cells were answerable (inference: sourced rows are what engines quote).
+Not done: OpenOats/echo99/voicetotext have no own posts (stop-new-pages rule from 12-21 kept); Search Console recheck; Bitdoze pitch (owner).
+
+Weekly review (12-21 to 12-28):
+- Citation: no engine read since 12-07 from the owner. WebSearch (not Google) showed our pages in a generic query today for the first time, a weak signal only.
+- Indexing: unknown. 14 URLs unchecked since 12-07. Not verifiable from cloud.
+- Referring domains: none known. Bitdoze pitch and submission kit unsent.
+- Traffic signals: stars 6, issue #1 unanswered 13 days, v1.14.0 DMG 8 (flat since 12-17).
+- Worked: press-source passes on Meetily, Granola, MacWhisper, Otter, Talat. Did not: any off-site mention or indexing check.
+- Top 3 this week: (a) owner: Search Console recheck and indexing requests for newest posts; (b) owner: send Bitdoze pitch or submit AlternativeTo, and reply to #1; (c) me: Fireflies/Fathom facts upkeep and a 2027 date/title check (posts say "2026").
+Next: facts upkeep on remaining posts; check owner replies.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
