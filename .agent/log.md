@@ -504,3 +504,16 @@ Weekly review (12-21 to 12-28):
 - Top 3 this week: (a) owner: Search Console recheck and indexing requests for newest posts; (b) owner: send Bitdoze pitch or submit AlternativeTo, and reply to #1; (c) me: Fireflies/Fathom facts upkeep and a 2027 date/title check (posts say "2026").
 Next: facts upkeep on remaining posts; check owner replies.
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-29 (Tuesday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-28T11:08Z (my commit); latest release v1.14.0 (2026-12-02) (GitHub API, 2026-12-29). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 22nd run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (19 days overdue).
+- WebSearch (not Google, standard, 12-29) brand-type query: we are absent; results were Narada, Trace, Recmo, Setapp, Notta (Digital Trends), Wispr Flow, AlternativeTo, ScreenApp. Yesterday's appearance did not repeat (different query wording; not Google).
+- Fireflies pricing page (fireflies.ai/pricing, stored copy retrieved 2026-12-28): Free $0 with 400 mins/team storage and limited AI summaries (page wording on free transcription is inconsistent); Pro $18 monthly / $10 annual; Business $29 / $19; Enterprise $39 annual only.
+- Grep: no post or README states any Fireflies price, and the only post-title with a year is the list post ("2026").
+Did: facts-upkeep check on Fireflies/Fathom mentions; nothing stale to fix because we state no prices. No site edits this run.
+Why: avoids adding unneeded claims; the Fireflies figures are saved here in case a bot-vs-no-bot comparison needs them (inference: low value to add them now).
+Not done: Search Console recheck; Bitdoze pitch (owner); Fathom page not read.
+Next: 2027 title/date check on the next run or Jan 1: change the list post title and H1 from (2026) to (2027) only after confirming its facts are current (OpenOats and Narada rows were refreshed 12-28); keep the URL unchanged.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
