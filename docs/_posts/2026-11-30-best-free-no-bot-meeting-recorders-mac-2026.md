@@ -1,10 +1,10 @@
 ---
-title: "Best free no-bot meeting recorders for Mac (2026): what each one says it does and costs"
-seo_title: "Best free no-bot meeting recorders for Mac (2026)"
+title: "Best free no-bot meeting recorders for Mac (2027): what each one says it does and costs"
+seo_title: "Best free no-bot meeting recorders for Mac (2027)"
 categories: [blog]
 description: "Eight free or mostly free Mac meeting recorders that do not send a bot into your call, compared on price limits, macOS version, local transcription and source code, from each project's own page."
 date: 2026-11-30
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 faq:
   - q: "Is Routine Meeting really free, with no limits?"
     a: "Yes. Routine Meeting is free, with no caps on recordings, minutes or meetings (owner statement, 2026-11-30). It is in public beta."
@@ -29,7 +29,7 @@ itemlist:
 
 *Disclosure: I build Routine Meeting, a free macOS app in public beta (Apple Silicon, macOS 14.2+). It is in the table so you can compare it, and it is the one I know best. I did not install or test the other apps. Every fact about them is what their own page said on **2026-11-30**, with a link. Pages change, so check the link before you decide. [How I research and correct these pages](/routine-meeting/methodology/).*
 
-*Last updated: 2026-12-28 (added OpenOats; Narada start behavior and speaker labels re-read).*
+*Last updated: 2026-12-30 (title year moved to 2027; 2026-12-28: added OpenOats, Narada start behavior and speaker labels re-read).*
 
 ## The comparison
 

@@ -517,3 +517,15 @@ Why: avoids adding unneeded claims; the Fireflies figures are saved here in case
 Not done: Search Console recheck; Bitdoze pitch (owner); Fathom page not read.
 Next: 2027 title/date check on the next run or Jan 1: change the list post title and H1 from (2026) to (2027) only after confirming its facts are current (OpenOats and Narada rows were refreshed 12-28); keep the URL unchanged.
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-30 (Wednesday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1, 0 comments, no owner reply); pushed 2026-12-29T11:08Z (my commit); latest release v1.14.0 (2026-12-02) (GitHub API, 2026-12-30). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 23rd run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (20 days overdue).
+- WebSearch (not Google, standard, 12-30) brand query: our repo, 3 release pages, homepage (title shown "Routine Meeting: Automatic On-Device Meeting Recorder for Mac") and 5 posts returned. Generic Granola-alternative query: we are absent; results were Cue, thinkscribe.ai ("in 2027" title), SpeakMac (two posts), getcorder.com/granola-alternatives, barside.space, spiik.io, Meetily blog, HN Showcase.
+- Competitors publish the same kind of alternatives pages (Corder, SpeakMac, Cue, thinkscribe), one already titled 2027.
+Did: list post title and seo_title moved from (2026) to (2027), homepage Guides link text, llms.txt line; lastmod and sitemap 2026-12-30; URL unchanged. Facts in the post were re-read 12-28.
+Why: searchers in January will look for 2027 and a competitor already uses it (inference; effect unproven). Other posts with (2026) in seo_title left for now: they are name-query pages, lower year sensitivity.
+Not done: Search Console recheck; Bitdoze pitch (owner); Granola post title year not changed.
+Next: decide on year in the Granola post title next run; check owner replies.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
