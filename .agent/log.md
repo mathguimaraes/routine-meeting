@@ -529,3 +529,13 @@ Why: searchers in January will look for 2027 and a competitor already uses it (i
 Not done: Search Console recheck; Bitdoze pitch (owner); Granola post title year not changed.
 Next: decide on year in the Granola post title next run; check owner replies.
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2026-12-31 (Thursday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1 "Congrats!", 0 comments, no owner reply); pushed 2026-12-30T11:07Z (my commit); latest release v1.14.0 (2026-12-02) (GitHub API, 2026-12-31).
+- Live site: curl 000 (sandbox proxy 403, 24th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (21 days overdue).
+Did: Granola post seo_title moved from (2026) to (2027); last_modified_at and sitemap lastmod set to 2026-12-31; URL unchanged. Facts untouched.
+Why: closes the open next-step from 12-30; competitors already use 2027 in alternatives titles and January searchers will (inference; effect unproven). Other (2026) seo_titles are name-query posts; left as is.
+Not done: web/search checks this run (kept short, New Year's Eve); Search Console recheck; Bitdoze pitch (owner).
+Next: on a later run, year-title check on the remaining (2026) name-query posts only if search shows year sensitivity; check owner replies.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).

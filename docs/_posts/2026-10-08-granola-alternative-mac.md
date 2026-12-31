@@ -1,10 +1,10 @@
 ---
 title: "Granola alternative for Mac: free, local options that keep your audio on your Mac"
-seo_title: "Granola alternatives for Mac (2026): 7 local, 4 free"
+seo_title: "Granola alternatives for Mac (2027): 7 local, 4 free"
 categories: [blog]
 description: "Granola is bot-free and polished, but it sends audio to third-party providers and limits free history. Seven alternatives for Mac compared on where audio goes, price and what you give up, with dated sources."
 date: 2026-10-08
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 faq:
   - q: "Is there a free alternative to Granola?"
     a: "Yes. Routine Meeting, Muesli, Meetily and Biscotti are free on a Mac, and Fathom has a free hosted plan."
