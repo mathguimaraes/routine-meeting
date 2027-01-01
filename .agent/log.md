@@ -539,3 +539,14 @@ Why: closes the open next-step from 12-30; competitors already use 2027 in alter
 Not done: web/search checks this run (kept short, New Year's Eve); Search Console recheck; Bitdoze pitch (owner).
 Next: on a later run, year-title check on the remaining (2026) name-query posts only if search shows year sensitivity; check owner replies.
 Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
+
+## 2027-01-01 (Friday)
+Observed (facts):
+- Repo: 6 stars, 0 forks, 1 open issue (#1 "Congrats!", 0 comments, no owner reply); pushed 2026-12-31T11:07Z (my commit); latest release v1.14.0 (2026-12-02) (GitHub API, 2027-01-01). README: macOS 14.2+, Apple Silicon.
+- Live site: curl 000 (sandbox proxy 403, 25th run); live render UNVERIFIED. No Google/Search Console: the 12-10 recheck is still NOT done (22 days overdue).
+- WebSearch (not Google, standard, 2027-01-01) 'Routine Meeting Mac meeting recorder no bot on-device transcription': our repo, homepage, local-AI post and MacWhisper post returned, next to HyNote, Mac Note Taker, voicetotext.cc, Corder, Narada, meetingmemo.app. Says nothing about Google.
+- Task 9 structure audit (grep of docs/_posts, 2027-01-01): layout post.html already prints a visible "Updated" date from last_modified_at and uses the same value for dateModified in JSON-LD, so visible date and schema always match; posts without last_modified_at show only the publish date and dateModified = date (consistent). All 18 alternative/guide posts have a faq block. Posts with NO comparison table: hynote, mumr, nootle, speechmark, superwhisper (12-07 to 12-17 name-query posts), plus the voice-memos, open-source and system-audio question pages (table not needed there). Posts with no Sources heading found by grep: hynote, mumr, nootle, open-source, system-audio (grep is crude; heading wording may differ, unchecked).
+Did: audit only, no site edits (no year-title change either: no evidence of year sensitivity for name-query posts).
+Why: closes task 9 with a concrete gap list instead of guessing; adding tables and sources to name-query posts is a facts-upkeep job that needs primary sources.
+Next: add a short comparison table plus Sources to hynote/mumr/nootle/speechmark/superwhisper only from pages already read (hynote first, facts are in its FAQ); check owner replies.
+Decisions open for owner: unchanged (Search Console recheck incl. 4 newest posts, submission kit, Bitdoze pitch, custom domain, Bing import, reply to issue #1).
